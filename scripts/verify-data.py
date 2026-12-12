@@ -36,7 +36,7 @@ ELIG_CODES = {'eligible', 'unresolved', 'restricted-access', 'not-active', 'no-g
 FEDERAL_GOVERNANCE = {'veterans-affairs', 'military-dod'}
 # Program requirements that document a 24/7 ED when the campus holds the status
 # (regulatory inference). Listed here, not imported from the build.
-ED_RULE_SOURCES = ('ecfr-42-cfr-485-618', 'wa-doh-ecs-stroke-level2-application', 'ecfr-42-cfr-485-528')
+ED_RULE_SOURCES = ('ecfr-42-cfr-485-618', 'wa-doh-ecs-stroke-level2-application', 'idaho-tse-standards-stroke-level-ii-2025', 'idaho-tse-standards-stroke-level-ii-plus-2025', 'ecfr-42-cfr-485-528')
 # Capability claims, and the states with a hospital stroke designation program
 # (Washington ECS, Idaho TSE, Wyoming WDH designation; METHODOLOGY section 3),
 # where the state designation counts towards a record's capability.

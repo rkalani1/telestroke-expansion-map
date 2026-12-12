@@ -1,7 +1,7 @@
 {
  "schema_version": "4.0.0",
- "release": "4.1.1",
- "data_version": "2026.12.12.1",
+ "release": "4.2.0",
+ "data_version": "2026.12.12.2",
  "generated": "2026-12-12",
  "evidence_review_date": "2026-12-12",
  "date_semantics": {
@@ -17,7 +17,7 @@
  "scope": "Hospital campuses in Washington, Alaska, Idaho, Montana and Wyoming (WWAMI): every Medicare-certified short-term acute-care, critical-access and children's hospital in the CMS Hospital General Information October 2023 snapshot for the five states, plus curated campuses the census cannot supply (military, shared-CCN campuses, facilities identified in the evidence review), and former names of renamed or merged campuses kept as search aliases; a closure or merger is recorded when a state licensing roster, CMS, the operator or reputable news reporting documents it, with the date and source cited. Receiving centers just outside the five states are included as destinations only. The CMS snapshot is the census denominator; facilities opened after it are present only where the review identified them.",
  "eligibility_rule": {
   "label": "Adult emergency-stroke analysis set",
-  "eligible": "Active campus AND a general emergency department open 24/7 AND serving adults (all ages or adult). The emergency department may be documented for the campus or inferred from a program requirement the campus is subject to: Critical Access Hospital conditions of participation (42 CFR 485.618), Rural Emergency Hospital conditions of participation (42 CFR 485.528(a)) or Washington stroke Level II designation criteria. Each record's eligibility reason says which.",
+  "eligible": "Active campus AND a general emergency department open 24/7 AND serving adults (all ages or adult). The emergency department may be documented for the campus or inferred from a program requirement the campus is subject to: Critical Access Hospital conditions of participation (42 CFR 485.618), Rural Emergency Hospital conditions of participation (42 CFR 485.528(a)), Washington stroke Level II designation criteria or Idaho TSE stroke Level II or II+ designation criteria. Each record's eligibility reason says which.",
   "excluded": "Closed or merged campus; OR documented absence of a general 24/7 emergency department; OR a pediatric-only hospital. Each exclusion carries its reason.",
   "unknown": "Anything else: eligibility is unresolved until the missing evidence is found. Unknown is not excluded and not eligible. This includes VA and military hospitals with a 24/7 emergency department, documented or inferred from a program requirement (code restricted-access): it serves eligible beneficiaries (Veterans, TRICARE), and civilian emergency and EMS access is not documented. Such records stay searchable and can still be destinations.",
   "note": "Name alone never excludes a hospital (e.g. 'Clinic' in a name)."

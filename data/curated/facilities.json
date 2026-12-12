@@ -469,12 +469,25 @@
    }
   },
   "ed": {
-   "evidence": [],
-   "checked": null,
-   "method": null,
-   "note": null,
-   "state": "unknown",
-   "scope": "general emergency department open 24/7"
+   "scope": "general emergency department open 24/7",
+   "evidence": [
+    {
+     "src": "matsuregional-emergency-department",
+     "excerpt": "The emergency department is a full service, 22-bed unit staffed 24 hours a day",
+     "kind": "quote",
+     "supports": "Hospital emergency department page: staffed 24 hours a day"
+    }
+   ],
+   "method": "manual-review",
+   "note": "Hospital-reported: the hospital's emergency department page describes a full-service emergency department staffed 24 hours a day (read 2026-12-12).",
+   "state": "affirmative",
+   "checked": "2026-12-12",
+   "changedFrom": {
+    "state": "unknown",
+    "checked": null,
+    "method": null,
+    "edition": "v4.0.0 (data 2026.10.17.1)"
+   }
   },
   "governance": {
    "evidence": [
@@ -2283,12 +2296,24 @@
    "value": "unknown"
   },
   "system": {
-   "evidence": [],
-   "checked": null,
-   "method": null,
-   "note": "v3 guessed \"Alaska Native Tribal Health Consortium\" from the facility name",
-   "value": null,
-   "state": "unknown"
+   "evidence": [
+    {
+     "src": "alaskapublic-anmc-tribal-ownership-2026",
+     "supports": "Ownership transferred from the Indian Health Service to the Alaska Native Tribal Health Consortium, completed 2026-08-24"
+    }
+   ],
+   "method": "manual-review",
+   "note": "News report (September 2026): ownership transferred to the Alaska Native Tribal Health Consortium on 2026-08-24. Affiliation does not imply a referral, transfer or telestroke relationship.",
+   "state": "affiliated",
+   "value": "Alaska Native Tribal Health Consortium",
+   "checked": "2026-12-12",
+   "changedFrom": {
+    "state": "unknown",
+    "value": null,
+    "checked": null,
+    "method": null,
+    "edition": "v4.0.0 (data 2026.10.17.1)"
+   }
   },
   "national": {
    "evidence": [
@@ -7438,12 +7463,29 @@
    }
   },
   "ed": {
-   "evidence": [],
-   "checked": null,
-   "method": null,
-   "note": null,
-   "state": "unknown",
-   "scope": "general emergency department open 24/7"
+   "scope": "general emergency department open 24/7",
+   "evidence": [
+    {
+     "src": "idaho-tse-roster-2026-11-25",
+     "supports": "Listed as an Idaho TSE Level II Stroke Center (roster updated 2026-11-25)"
+    },
+    {
+     "src": "idaho-tse-standards-stroke-level-ii-2025",
+     "excerpt": "clinical Emergency Department (ED) personnel trained in diagnosing and treating acute stroke on-site 24/7",
+     "kind": "quote",
+     "supports": "Idaho TSE Level II criteria require a 24/7 emergency department"
+    }
+   ],
+   "method": "regulatory-inference",
+   "note": "Inferred from the Idaho TSE Level II stroke criteria (criterion 1.5: ED personnel trained in acute stroke on site 24/7), which a designated hospital must meet; not a campus-specific observation.",
+   "state": "affirmative",
+   "checked": "2026-12-12",
+   "changedFrom": {
+    "state": "unknown",
+    "checked": null,
+    "method": null,
+    "edition": "v4.0.0 (data 2026.10.17.1)"
+   }
   },
   "governance": {
    "evidence": [
@@ -7468,12 +7510,24 @@
    }
   },
   "system": {
-   "evidence": [],
-   "checked": null,
-   "method": null,
-   "note": null,
-   "value": null,
-   "state": "unknown"
+   "evidence": [
+    {
+     "src": "sjrmc-joins-lifepoint-2026",
+     "supports": "Hospital release (2026-06-02): now part of Lifepoint Health"
+    }
+   ],
+   "method": "manual-review",
+   "note": "Hospital release (June 2026): joined Lifepoint Health. Affiliation does not imply a referral, transfer or telestroke relationship.",
+   "state": "affiliated",
+   "value": "Lifepoint Health",
+   "checked": "2026-12-12",
+   "changedFrom": {
+    "state": "unknown",
+    "value": null,
+    "checked": null,
+    "method": null,
+    "edition": "v4.0.0 (data 2026.10.17.1)"
+   }
   },
   "national": {
    "evidence": [
@@ -8686,7 +8740,7 @@
    ],
    "checked": "2026-10-17",
    "method": "search-extract",
-   "note": "No JC/DNV stroke certification found; credential is Idaho TSE Level II (state). Sources searched (October 2026): State Designation Reflects Increased Level of Stroke Care in Nampa (Saint Alphonsus Health System, undated). Issuer directories (Joint Commission Quality Check, DNV) were not reachable; absence from the sources searched is not proof of absence.",
+   "note": "No JC/DNV stroke certification found; state credential is Idaho TSE Level II+ (roster updated 2026-11-25). Sources searched (October 2026): State Designation Reflects Increased Level of Stroke Care in Nampa (Saint Alphonsus Health System, undated). Issuer directories (Joint Commission Quality Check, DNV) were not reachable; absence from the sources searched is not proof of absence.",
    "state": "no-record-found",
    "body": null,
    "program": null,
@@ -8705,7 +8759,7 @@
    ],
    "checked": "2026-10-17",
    "method": "search-extract",
-   "note": "RESOLVED as Level II+ per issuer, with the hospital's own pages conflicting. Claim state on the roster: affirmative. Region 3 - Southwest (inferred: Canyon County). Row seen in at least 7 domain-restricted queries across both roster URLs, always 'Level II+' (trauma Level III, STEMI Level II). The separate 'Saint Alphonsus Nampa ER' row has no stroke level. The hospital's undated location and stroke pages still say 'Level II Stroke Center (Primary Stroke Center)'. News from about 2023 (Idaho Press, KIVI) covers the Level III to Level II upgrade (Level III dates from 2019). No 2025-2026 announcement of a II+ upgrade was found. The issuer settles its own credential, so the map value is Level II+, and the hospital self-description is logged under inconsistencies. II+ means 'mechanical thrombectomy capable' per the issuer, but 24/7 is not stated, so evt247Marker is null.",
+   "note": "RESOLVED as Level II+ per issuer, with the hospital's own pages conflicting. Claim state on the roster: affirmative. Region 3 - Southwest (inferred: Canyon County). Row seen in at least 7 domain-restricted queries across both roster URLs, always 'Level II+' (trauma Level III, STEMI Level II). The separate 'Saint Alphonsus Nampa ER' row has no stroke level. The hospital's undated location and stroke pages still say 'Level II Stroke Center (Primary Stroke Center)'. News from about 2023 (Idaho Press, KIVI) covers the Level III to Level II upgrade (Level III dates from 2019). No 2025-2026 announcement of a II+ upgrade was found. The issuer settles its own credential, so the map value is Level II+, and the hospital self-description is logged under inconsistencies. II+ means thrombectomy-capable per the issuer; its Standards Manual 2025-1 (criterion 1.7, read 2026-12-12) requires 24/7 neuro-interventional coverage, which conflicts with system materials placing interventional call at Boise (see the 24/7 thrombectomy claim).",
    "state": "affirmative",
    "authority": "Idaho DHW",
    "system": "Idaho TSE",
@@ -8753,6 +8807,16 @@
   "evt247": {
    "evidence": [
     {
+     "src": "idaho-tse-roster-2026-11-25",
+     "supports": "Listed as an Idaho TSE Level II+ Stroke Center (roster updated 2026-11-25)"
+    },
+    {
+     "src": "idaho-tse-standards-stroke-level-ii-plus-2025",
+     "excerpt": "Neuro-Interventional physicians available 24/7 that are contracted to be on-site within 30 minutes when requested",
+     "kind": "quote",
+     "supports": "Idaho TSE Level II+ criterion 1.7 requires 24/7 neuro-interventional coverage"
+    },
+    {
      "src": "jobs-scct-interventional-radiology-opportunity-83031568-0b968",
      "supports": "IRs work primarily at Boise; weekday procedures also at Nampa; weeknight/weekend interventional call handled at Boise campus"
     },
@@ -8763,24 +8827,17 @@
     {
      "src": "kivitv-new-care-level-designation-fb49c",
      "supports": "Spokesperson: neurohospitalist lets patients stay in Nampa after thrombolytics and thrombectomy - does not say Nampa performs thrombectomy"
-    },
-    {
-     "src": "prior-edition-v3",
-     "excerpt": "Idaho TSE designated Level II Stroke Center (April 2023, upgraded from Level III 2019; 3-year cycle, redesignation due ~2026). Prior editions showed \"Level II+\" with 24/7 thrombectomy; no source supports the II+ tier, and the thrombectomy claim rests on hospital materials alone while the system’s EVT hub is Saint Alphonsus Boise — withdrawn pending primary-source confirmation.",
-     "supports": "v3 record text and source list: Idaho TSE Statewide Council; Saint Alphonsus Health System website; Trinity Health/Saint Alphonsus announcement (Apr 2023): Level II designation; Idaho Press (Apr 2023) + KIVI TV: independent confirmation of Level II; hasELVO withdrawn 2026-08-15: no independent evidence of 24/7 on-site EVT"
     }
    ],
-   "checked": "2026-10-17",
-   "method": "search-extract",
-   "note": "No source documents 24/7 thrombectomy at Saint Alphonsus Nampa. An undated IR job posting says weeknight/weekend interventional call is handled at the Boise campus; 24/7 language in hospital material refers to neurology support. The Idaho TSE Level II+ designation documents thrombectomy capability; nothing found documents 24/7 thrombectomy at the Nampa campus. Sources searched (October 2026): Interventional Radiology Opportunity (Trinity Health/Saint Alphonsus) (SCCT Career Center, undated); State Designation Reflects Increased Level of Stroke Care in Nampa (Saint Alphonsus Health System, undated); Advanced stroke care available at Nampa Saint Alphonsus thanks to new care level designation (KIVI-TV, undated); the previous edition's record (data 2026.09.13.1) is cited for its earlier value. Issuer directories (Joint Commission Quality Check, DNV) were not reachable; absence from the sources searched is not proof of absence.",
-   "state": "no-record-found",
-   "basis": null,
+   "checked": "2026-12-12",
+   "method": "manual-review",
+   "note": "Conflicting: Saint Alphonsus Medical Center – Nampa is listed as an Idaho TSE Level II+ Stroke Center (roster updated 2026-11-25), and the Level II+ criteria (criterion 1.7) require neuro-interventional physicians available 24/7; but the system's own materials and an interventional radiology posting place weeknight and weekend interventional call and high-acuity neuro care at the Boise campus. Both are cited; neither settles current 24/7 thrombectomy at this campus.",
+   "state": "conflicting",
    "changedFrom": {
     "state": "no-record-found",
-    "checked": null,
-    "method": "prior-edition",
-    "edition": "v3 (data 2026.09.13.1)",
-    "editionAsOf": "2026-07-04"
+    "checked": "2026-10-17",
+    "method": "search-extract",
+    "edition": "v4.0.0 (data 2026.10.17.1)"
    }
   },
   "roadNetwork": {
@@ -8941,12 +8998,29 @@
    }
   },
   "ed": {
-   "evidence": [],
-   "checked": null,
-   "method": null,
-   "note": null,
-   "state": "unknown",
-   "scope": "general emergency department open 24/7"
+   "scope": "general emergency department open 24/7",
+   "evidence": [
+    {
+     "src": "idaho-tse-roster-2026-11-25",
+     "supports": "Listed as an Idaho TSE Level II Stroke Center (roster updated 2026-11-25)"
+    },
+    {
+     "src": "idaho-tse-standards-stroke-level-ii-2025",
+     "excerpt": "clinical Emergency Department (ED) personnel trained in diagnosing and treating acute stroke on-site 24/7",
+     "kind": "quote",
+     "supports": "Idaho TSE Level II criteria require a 24/7 emergency department"
+    }
+   ],
+   "method": "regulatory-inference",
+   "note": "Inferred from the Idaho TSE Level II stroke criteria (criterion 1.5: ED personnel trained in acute stroke on site 24/7), which a designated hospital must meet; not a campus-specific observation.",
+   "state": "affirmative",
+   "checked": "2026-12-12",
+   "changedFrom": {
+    "state": "unknown",
+    "checked": null,
+    "method": null,
+    "edition": "v4.0.0 (data 2026.10.17.1)"
+   }
   },
   "governance": {
    "evidence": [
@@ -9201,12 +9275,29 @@
    }
   },
   "ed": {
-   "evidence": [],
-   "checked": null,
-   "method": null,
-   "note": null,
-   "state": "unknown",
-   "scope": "general emergency department open 24/7"
+   "scope": "general emergency department open 24/7",
+   "evidence": [
+    {
+     "src": "idaho-tse-roster-2026-11-25",
+     "supports": "Listed as an Idaho TSE Level II+ Stroke Center (roster updated 2026-11-25)"
+    },
+    {
+     "src": "idaho-tse-standards-stroke-level-ii-plus-2025",
+     "excerpt": "clinical Emergency Department (ED) personnel trained in diagnosing and treating acute stroke on-site 24/7",
+     "kind": "quote",
+     "supports": "Idaho TSE Level II+ criteria require a 24/7 emergency department"
+    }
+   ],
+   "method": "regulatory-inference",
+   "note": "Inferred from the Idaho TSE Level II+ stroke criteria (criterion 1.11: ED personnel trained in acute stroke on site 24/7), which a designated hospital must meet; not a campus-specific observation.",
+   "state": "affirmative",
+   "checked": "2026-12-12",
+   "changedFrom": {
+    "state": "unknown",
+    "checked": null,
+    "method": null,
+    "edition": "v4.0.0 (data 2026.10.17.1)"
+   }
   },
   "governance": {
    "evidence": [
@@ -9312,30 +9403,34 @@
   "evt247": {
    "evidence": [
     {
+     "src": "idaho-tse-roster-2026-11-25",
+     "supports": "Listed as an Idaho TSE Level II+ (thrombectomy-capable) Stroke Center (roster updated 2026-11-25)"
+    },
+    {
+     "src": "idaho-tse-standards-stroke-level-ii-plus-2025",
+     "excerpt": "Neuro-Interventional physicians available 24/7 that are contracted to be on-site within 30 minutes when requested",
+     "kind": "quote",
+     "supports": "Idaho TSE Level II+ criterion 1.7 requires 24/7 neuro-interventional coverage"
+    },
+    {
      "src": "eirmc-stroke-care-at-eirmc-fac18",
      "supports": "AI LVO detection decreased arrival-to-thrombectomy time from 95 to 90 min; only PSC in Idaho Falls"
     },
     {
      "src": "eirmc-specialties-stroke-383f9",
      "supports": "Hospital stroke page describes catheter-based thrombectomy; no hours stated in the extract"
-    },
-    {
-     "src": "prior-edition-v3",
-     "excerpt": "Idaho TSE Level II+ Stroke Center (Primary with Thrombectomy); Joint Commission Primary Stroke Center",
-     "supports": "v3 record text and source list: CMS Hospital General Information (Nov 2024); CMS Hospital General Information API (CCN corrected 2026-07-03)"
     }
    ],
-   "checked": "2026-10-17",
-   "method": "search-extract",
-   "note": "Searched, unresolved. The previous edition recorded 24/7 thrombectomy (hasELVO true; \"Idaho TSE Level II+ Stroke Center (Primary with Thrombectomy); Joint Commission Primary Stroke Center\") but cited no source for it beyond CMS identity data (CMS Hospital General Information, Nov 2024). This review found that the hospital performs thrombectomy (see the evt claim) but no explicit statement of 24/7 coverage, and neither its Joint Commission Primary Stroke Center certification nor Idaho TSE Level II+ entails 24/7 thrombectomy. With the earlier value unsourced and nothing found against it, this is unknown, not no record found; a current hospital statement of 24/7 neurointerventional coverage would settle it.",
-   "state": "unknown",
-   "basis": null,
+   "method": "regulatory-inference",
+   "note": "Inferred from the Idaho TSE Level II+ criteria (criterion 1.7: neuro-interventional physicians available 24/7, on site within 30 minutes), which a Level II+ center must meet; the hospital's own pages describe thrombectomy without stating hours.",
+   "state": "affirmative",
+   "basis": "Idaho TSE Level II+ criterion 1.7 (24/7 neuro-interventional coverage)",
+   "checked": "2026-12-12",
    "changedFrom": {
-    "state": "affirmative",
-    "checked": null,
-    "method": "prior-edition",
-    "edition": "v3 (data 2026.09.13.1)",
-    "editionAsOf": "2026-07-04"
+    "state": "unknown",
+    "checked": "2026-10-17",
+    "method": "search-extract",
+    "edition": "v4.0.0 (data 2026.10.17.1)"
    }
   },
   "roadNetwork": {
@@ -9961,11 +10056,17 @@
     {
      "src": "dnv-centre-plus-psc-certification-31275",
      "supports": "DNV defines PSC+ as fully thrombectomy-capable; no text found requiring thrombectomy 24/7"
+    },
+    {
+     "src": "idaho-tse-standards-stroke-level-ii-plus-2025",
+     "excerpt": "Neuro-Interventional physicians available 24/7 that are contracted to be on-site within 30 minutes when requested",
+     "kind": "quote",
+     "supports": "Idaho TSE Level II+ criterion 1.7 requires 24/7 neuro-interventional coverage (Portneuf is listed as Level II+ on the roster updated 2026-11-25)"
     }
    ],
-   "checked": "2026-10-17",
+   "checked": "2026-12-12",
    "method": "search-extract",
-   "note": "Conflicting. The previous edition recorded 24/7 thrombectomy (\"24/7 mechanical thrombectomy for LVO\"), citing DNV certification (Primary Stroke Center Plus 2022, recertified cycle 2025), the hospital's release of 2022-05-20 and the AHA Target: Stroke Advanced Therapy award (2025-07-30). This review found no explicit 24/7 statement in the extracts of those sources, and DNV's Primary Stroke Center Plus definition requires thrombectomy capability but no text was found requiring it 24/7; the certificate's current cycle is itself unconfirmed (see the national claim). Neither side is shown as settled: the DNV directory or a current hospital statement of 24/7 neurointerventional coverage would settle it.",
+   "note": "Conflicting. The previous edition recorded 24/7 thrombectomy (\"24/7 mechanical thrombectomy for LVO\"), citing DNV certification (Primary Stroke Center Plus 2022, recertified cycle 2025), the hospital's release of 2022-05-20 and the AHA Target: Stroke Advanced Therapy award (2025-07-30). This review found no explicit 24/7 statement in the extracts of those sources, and DNV's Primary Stroke Center Plus definition requires thrombectomy capability but no text was found requiring it 24/7; the certificate's current cycle is itself unconfirmed (see the national claim). Neither side is shown as settled: the DNV directory or a current hospital statement of 24/7 neurointerventional coverage would settle it. The Idaho TSE Level II+ criteria (criterion 1.7, read 2026-12-12) require 24/7 neuro-interventional coverage, which supports 24/7 thrombectomy here; the claim stays conflicting until the DNV certification and the hospital agree.",
    "state": "conflicting",
    "basis": null,
    "changedFrom": {
@@ -11286,12 +11387,29 @@
    }
   },
   "ed": {
-   "evidence": [],
-   "checked": null,
-   "method": null,
-   "note": null,
-   "state": "unknown",
-   "scope": "general emergency department open 24/7"
+   "scope": "general emergency department open 24/7",
+   "evidence": [
+    {
+     "src": "idaho-tse-roster-2026-11-25",
+     "supports": "Listed as an Idaho TSE Level II Stroke Center (roster updated 2026-11-25)"
+    },
+    {
+     "src": "idaho-tse-standards-stroke-level-ii-2025",
+     "excerpt": "clinical Emergency Department (ED) personnel trained in diagnosing and treating acute stroke on-site 24/7",
+     "kind": "quote",
+     "supports": "Idaho TSE Level II criteria require a 24/7 emergency department"
+    }
+   ],
+   "method": "regulatory-inference",
+   "note": "Inferred from the Idaho TSE Level II stroke criteria (criterion 1.5: ED personnel trained in acute stroke on site 24/7), which a designated hospital must meet; not a campus-specific observation.",
+   "state": "affirmative",
+   "checked": "2026-12-12",
+   "changedFrom": {
+    "state": "unknown",
+    "checked": null,
+    "method": null,
+    "edition": "v4.0.0 (data 2026.10.17.1)"
+   }
   },
   "governance": {
    "evidence": [
@@ -12271,12 +12389,29 @@
    }
   },
   "ed": {
-   "evidence": [],
-   "checked": null,
-   "method": null,
-   "note": null,
-   "state": "unknown",
-   "scope": "general emergency department open 24/7"
+   "scope": "general emergency department open 24/7",
+   "evidence": [
+    {
+     "src": "idaho-tse-roster-2026-11-25",
+     "supports": "Listed as an Idaho TSE Level II Stroke Center (roster updated 2026-11-25)"
+    },
+    {
+     "src": "idaho-tse-standards-stroke-level-ii-2025",
+     "excerpt": "clinical Emergency Department (ED) personnel trained in diagnosing and treating acute stroke on-site 24/7",
+     "kind": "quote",
+     "supports": "Idaho TSE Level II criteria require a 24/7 emergency department"
+    }
+   ],
+   "method": "regulatory-inference",
+   "note": "Inferred from the Idaho TSE Level II stroke criteria (criterion 1.5: ED personnel trained in acute stroke on site 24/7), which a designated hospital must meet; not a campus-specific observation.",
+   "state": "affirmative",
+   "checked": "2026-12-12",
+   "changedFrom": {
+    "state": "unknown",
+    "checked": null,
+    "method": null,
+    "edition": "v4.0.0 (data 2026.10.17.1)"
+   }
   },
   "governance": {
    "evidence": [
@@ -12317,7 +12452,7 @@
    ],
    "checked": "2026-10-17",
    "method": "search-extract",
-   "note": "No national certification found; Idaho TSE Level III (2021) only. Sources searched (October 2026): Community hospital achieves time sensitive designations (Idaho Falls Magazine, 2021-05). Issuer directories (Joint Commission Quality Check, DNV) were not reachable; absence from the sources searched is not proof of absence.",
+   "note": "No national certification found; Idaho TSE Level II (roster updated 2026-11-25). Sources searched (October 2026): Community hospital achieves time sensitive designations (Idaho Falls Magazine, 2021-05). Issuer directories (Joint Commission Quality Check, DNV) were not reachable; absence from the sources searched is not proof of absence.",
    "state": "no-record-found",
    "body": null,
    "program": null,
@@ -13642,24 +13777,20 @@
   "status": {
    "evidence": [
     {
-     "src": "teamiha-cah-critical-access-hospital-eba95",
-     "excerpt": "Steele Memorial Medical Center (Salmon)",
-     "kind": "paraphrase",
-     "supports": "Idaho Hospital Association directory (CAH facility-type pages) lists Steele Memorial Medical Center (Salmon); page undated."
-    },
-    {
-     "src": "cms-hgi-2023-10-archive",
-     "supports": "Listed in the October 2023 snapshot"
-    },
-    {
-     "src": "shepscenter-unc-health-rural-emergency-hospitals-294aa",
-     "supports": "Not among the Rural Emergency Hospital conversions listed for WA, AK, ID, MT and WY (Cascade Medical Center, Garfield County Health Center, East Adams Rural Hospital)"
+     "src": "idaho-tse-roster-2026-11-25",
+     "supports": "Holds a current Idaho TSE trauma designation (roster updated 2026-11-25)"
     }
    ],
-   "checked": "2026-10-17",
-   "method": "search-extract",
-   "note": "Not confirmed: listed in the Idaho Hospital Association's critical access hospital directory (a live, undated page seen through a search extract; one query, October 2026) and in the CMS October 2023 snapshot, and not among the Rural Emergency Hospital conversions on the Sheps Center list. An association directory is not a state roster and does not observe operations, so it is cited as context only; the state hospital licensing roster settles whether the hospital is operating.",
-   "value": "unknown"
+   "method": "rule-based",
+   "note": "Active by rule: holds a current Idaho TSE designation on the roster updated 2026-11-25. A designation roster, not a licensing record or an observation of operations.",
+   "value": "active",
+   "checked": "2026-12-12",
+   "changedFrom": {
+    "value": "unknown",
+    "checked": "2026-10-17",
+    "method": "search-extract",
+    "edition": "v4.0.0 (data 2026.10.17.1)"
+   }
   },
   "serviceType": {
    "evidence": [
@@ -14532,14 +14663,20 @@
   "status": {
    "evidence": [
     {
-     "src": "shepscenter-unc-health-rural-emergency-hospitals-294aa",
-     "supports": "Not among the Rural Emergency Hospital conversions listed for WA, AK, ID, MT and WY (Cascade Medical Center, Garfield County Health Center, East Adams Rural Hospital)"
+     "src": "idaho-tse-roster-2026-11-25",
+     "supports": "Holds a current Idaho TSE trauma designation (roster updated 2026-11-25)"
     }
    ],
-   "checked": "2026-10-17",
-   "method": "search-extract",
-   "note": "Not enough current evidence to call active (listed in the CMS October 2023 snapshot). Needs a state licensing check. October 2026 status search (one query): no current roster entry or facility page was found, and no closure, merger or Rural Emergency Hospital conversion (not on the Sheps Center REH list).",
-   "value": "unknown"
+   "method": "rule-based",
+   "note": "Active by rule: holds a current Idaho TSE designation on the roster updated 2026-11-25. A designation roster, not a licensing record or an observation of operations.",
+   "value": "active",
+   "checked": "2026-12-12",
+   "changedFrom": {
+    "value": "unknown",
+    "checked": "2026-10-17",
+    "method": "search-extract",
+    "edition": "v4.0.0 (data 2026.10.17.1)"
+   }
   },
   "serviceType": {
    "evidence": [
@@ -16653,14 +16790,20 @@
   "status": {
    "evidence": [
     {
-     "src": "shepscenter-unc-health-rural-emergency-hospitals-294aa",
-     "supports": "Not among the Rural Emergency Hospital conversions listed for WA, AK, ID, MT and WY (Cascade Medical Center, Garfield County Health Center, East Adams Rural Hospital)"
+     "src": "idaho-tse-roster-2026-11-25",
+     "supports": "Holds a current Idaho TSE trauma designation (roster updated 2026-11-25)"
     }
    ],
-   "checked": "2026-10-17",
-   "method": "search-extract",
-   "note": "Not enough current evidence to call active (listed in the CMS October 2023 snapshot). Needs a state licensing check. October 2026 status search (one query): no current roster entry or facility page was found, and no closure, merger or Rural Emergency Hospital conversion (not on the Sheps Center REH list).",
-   "value": "unknown"
+   "method": "rule-based",
+   "note": "Active by rule: holds a current Idaho TSE designation on the roster updated 2026-11-25. A designation roster, not a licensing record or an observation of operations.",
+   "value": "active",
+   "checked": "2026-12-12",
+   "changedFrom": {
+    "value": "unknown",
+    "checked": "2026-10-17",
+    "method": "search-extract",
+    "edition": "v4.0.0 (data 2026.10.17.1)"
+   }
   },
   "serviceType": {
    "evidence": [
@@ -19062,14 +19205,20 @@
   "status": {
    "evidence": [
     {
-     "src": "shepscenter-unc-health-rural-emergency-hospitals-294aa",
-     "supports": "Not among the Rural Emergency Hospital conversions listed for WA, AK, ID, MT and WY (Cascade Medical Center, Garfield County Health Center, East Adams Rural Hospital)"
+     "src": "idaho-tse-roster-2026-11-25",
+     "supports": "Holds a current Idaho TSE trauma designation (roster updated 2026-11-25)"
     }
    ],
-   "checked": "2026-10-17",
-   "method": "search-extract",
-   "note": "Not enough current evidence to call active (listed in the CMS October 2023 snapshot). Needs a state licensing check. October 2026 status search (one query): no current roster entry or facility page was found, and no closure, merger or Rural Emergency Hospital conversion (not on the Sheps Center REH list).",
-   "value": "unknown"
+   "method": "rule-based",
+   "note": "Active by rule: holds a current Idaho TSE designation on the roster updated 2026-11-25. A designation roster, not a licensing record or an observation of operations.",
+   "value": "active",
+   "checked": "2026-12-12",
+   "changedFrom": {
+    "value": "unknown",
+    "checked": "2026-10-17",
+    "method": "search-extract",
+    "edition": "v4.0.0 (data 2026.10.17.1)"
+   }
   },
   "serviceType": {
    "evidence": [
@@ -20863,12 +21012,25 @@
    }
   },
   "ed": {
-   "evidence": [],
-   "checked": null,
-   "method": null,
-   "note": null,
-   "state": "unknown",
-   "scope": "general emergency department open 24/7"
+   "scope": "general emergency department open 24/7",
+   "evidence": [
+    {
+     "src": "billingsclinic-holiday-hours-2025",
+     "excerpt": "Our Emergency & Trauma Center is always open, always ready - 24 hours a day, 7 days a week, 365 days a year.",
+     "kind": "quote",
+     "supports": "Hospital page: Emergency & Trauma Center open 24 hours a day, every day"
+    }
+   ],
+   "method": "manual-review",
+   "note": "Hospital-reported: the hospital's 2025 holiday-hours page states the Emergency & Trauma Center is open 24 hours a day, 7 days a week (read 2026-12-12).",
+   "state": "affirmative",
+   "checked": "2026-12-12",
+   "changedFrom": {
+    "state": "unknown",
+    "checked": null,
+    "method": null,
+    "edition": "v4.0.0 (data 2026.10.17.1)"
+   }
   },
   "governance": {
    "evidence": [
@@ -20895,20 +21057,21 @@
   "system": {
    "evidence": [
     {
-     "src": "nppes-1265478291",
-     "supports": "Organization name in NPPES: BILLINGS CLINIC"
+     "src": "logan-one-sky-health-2026",
+     "supports": "Billings Clinic – Logan Health system renamed One Sky Health (November 2026)"
     }
    ],
-   "checked": "2026-10-17",
-   "method": "nppes-api",
-   "note": "Corporate affiliation shown by the legal or DBA name. Affiliation does not imply a referral, transfer or telestroke relationship.",
+   "method": "manual-review",
+   "note": "System renamed One Sky Health in November 2026 (formerly Billings Clinic); local hospital names are changing over time. Affiliation does not imply a referral, transfer or telestroke relationship.",
    "state": "affiliated",
-   "value": "Billings Clinic",
+   "value": "One Sky Health",
+   "checked": "2026-12-12",
    "changedFrom": {
-    "state": "unknown",
-    "checked": null,
-    "method": null,
-    "edition": "v3 (data 2026.09.13.1)"
+    "state": "affiliated",
+    "value": "Billings Clinic",
+    "checked": "2026-10-17",
+    "method": "nppes-api",
+    "edition": "v4.0.0 (data 2026.10.17.1)"
    }
   },
   "national": {
@@ -23018,20 +23181,21 @@
   "system": {
    "evidence": [
     {
-     "src": "nppes-1417945627",
-     "supports": "Organization name in NPPES: LOGAN HEALTH MEDICAL CENTER"
+     "src": "logan-one-sky-health-2026",
+     "supports": "Billings Clinic – Logan Health system renamed One Sky Health (November 2026)"
     }
    ],
-   "checked": "2026-10-17",
-   "method": "nppes-api",
-   "note": "Corporate affiliation shown by the legal or DBA name. Affiliation does not imply a referral, transfer or telestroke relationship.",
+   "method": "manual-review",
+   "note": "System renamed One Sky Health in November 2026 (formerly Logan Health); local hospital names are changing over time. Affiliation does not imply a referral, transfer or telestroke relationship.",
    "state": "affiliated",
-   "value": "Logan Health",
+   "value": "One Sky Health",
+   "checked": "2026-12-12",
    "changedFrom": {
-    "state": "unknown",
-    "checked": null,
-    "method": null,
-    "edition": "v3 (data 2026.09.13.1)"
+    "state": "affiliated",
+    "value": "Logan Health",
+    "checked": "2026-10-17",
+    "method": "nppes-api",
+    "edition": "v4.0.0 (data 2026.10.17.1)"
    }
   },
   "national": {
@@ -24808,14 +24972,20 @@
   "status": {
    "evidence": [
     {
-     "src": "shepscenter-unc-health-rural-emergency-hospitals-294aa",
-     "supports": "Not among the Rural Emergency Hospital conversions listed for WA, AK, ID, MT and WY (Cascade Medical Center, Garfield County Health Center, East Adams Rural Hospital)"
+     "src": "mt-dphhs-designated-trauma-facilities-2025-11",
+     "supports": "Listed on the Montana designated trauma facilities roster (November 2025), designated or not designated"
     }
    ],
-   "checked": "2026-10-17",
-   "method": "search-extract",
-   "note": "Not enough current evidence to call active (listed in the CMS October 2023 snapshot). Needs a state licensing check. October 2026 status search (one query): no current roster entry or facility page was found, and no closure, merger or Rural Emergency Hospital conversion (not on the Sheps Center REH list).",
-   "value": "unknown"
+   "method": "rule-based",
+   "note": "Active by rule: listed on the Montana DPHHS trauma facilities roster (November 2025). A state roster, not a licensing record or an observation of operations.",
+   "value": "active",
+   "checked": "2026-12-12",
+   "changedFrom": {
+    "value": "unknown",
+    "checked": "2026-10-17",
+    "method": "search-extract",
+    "edition": "v4.0.0 (data 2026.10.17.1)"
+   }
   },
   "serviceType": {
    "evidence": [
@@ -25424,14 +25594,20 @@
   "status": {
    "evidence": [
     {
-     "src": "shepscenter-unc-health-rural-emergency-hospitals-294aa",
-     "supports": "Not among the Rural Emergency Hospital conversions listed for WA, AK, ID, MT and WY (Cascade Medical Center, Garfield County Health Center, East Adams Rural Hospital)"
+     "src": "mt-dphhs-designated-trauma-facilities-2025-11",
+     "supports": "Listed on the Montana designated trauma facilities roster (November 2025), designated or not designated"
     }
    ],
-   "checked": "2026-10-17",
-   "method": "search-extract",
-   "note": "Not enough current evidence to call active (listed in the CMS October 2023 snapshot). Needs a state licensing check. October 2026 status search (one query): no current roster entry or facility page was found, and no closure, merger or Rural Emergency Hospital conversion (not on the Sheps Center REH list).",
-   "value": "unknown"
+   "method": "rule-based",
+   "note": "Active by rule: listed on the Montana DPHHS trauma facilities roster (November 2025). A state roster, not a licensing record or an observation of operations.",
+   "value": "active",
+   "checked": "2026-12-12",
+   "changedFrom": {
+    "value": "unknown",
+    "checked": "2026-10-17",
+    "method": "search-extract",
+    "edition": "v4.0.0 (data 2026.10.17.1)"
+   }
   },
   "serviceType": {
    "evidence": [
@@ -26999,14 +27175,20 @@
   "status": {
    "evidence": [
     {
-     "src": "shepscenter-unc-health-rural-emergency-hospitals-294aa",
-     "supports": "Not among the Rural Emergency Hospital conversions listed for WA, AK, ID, MT and WY (Cascade Medical Center, Garfield County Health Center, East Adams Rural Hospital)"
+     "src": "mt-dphhs-designated-trauma-facilities-2025-11",
+     "supports": "Listed on the Montana designated trauma facilities roster (November 2025), designated or not designated"
     }
    ],
-   "checked": "2026-10-17",
-   "method": "search-extract",
-   "note": "Not enough current evidence to call active (listed in the CMS October 2023 snapshot). Needs a state licensing check. October 2026 status search (one query): no current roster entry or facility page was found, and no closure, merger or Rural Emergency Hospital conversion (not on the Sheps Center REH list).",
-   "value": "unknown"
+   "method": "rule-based",
+   "note": "Active by rule: listed on the Montana DPHHS trauma facilities roster (November 2025). A state roster, not a licensing record or an observation of operations.",
+   "value": "active",
+   "checked": "2026-12-12",
+   "changedFrom": {
+    "value": "unknown",
+    "checked": "2026-10-17",
+    "method": "search-extract",
+    "edition": "v4.0.0 (data 2026.10.17.1)"
+   }
   },
   "serviceType": {
    "evidence": [
@@ -28262,14 +28444,20 @@
   "status": {
    "evidence": [
     {
-     "src": "shepscenter-unc-health-rural-emergency-hospitals-294aa",
-     "supports": "Not among the Rural Emergency Hospital conversions listed for WA, AK, ID, MT and WY (Cascade Medical Center, Garfield County Health Center, East Adams Rural Hospital)"
+     "src": "mt-dphhs-designated-trauma-facilities-2025-11",
+     "supports": "Listed on the Montana designated trauma facilities roster (November 2025), designated or not designated"
     }
    ],
-   "checked": "2026-10-17",
-   "method": "search-extract",
-   "note": "Not enough current evidence to call active (listed in the CMS October 2023 snapshot). Needs a state licensing check. October 2026 status search (one query): no current roster entry or facility page was found, and no closure, merger or Rural Emergency Hospital conversion (not on the Sheps Center REH list).",
-   "value": "unknown"
+   "method": "rule-based",
+   "note": "Active by rule: listed on the Montana DPHHS trauma facilities roster (November 2025). A state roster, not a licensing record or an observation of operations.",
+   "value": "active",
+   "checked": "2026-12-12",
+   "changedFrom": {
+    "value": "unknown",
+    "checked": "2026-10-17",
+    "method": "search-extract",
+    "edition": "v4.0.0 (data 2026.10.17.1)"
+   }
   },
   "serviceType": {
    "evidence": [
@@ -28563,24 +28751,20 @@
   "status": {
    "evidence": [
     {
-     "src": "healthinfo-montana-data-hub-index-html-c77fc",
-     "excerpt": "Pioneer Medical Center in Big Timber",
-     "kind": "paraphrase",
-     "supports": "MORH/AHEC CHSD data hub table of hospitals by location lists Pioneer Medical Center in Big Timber as a CAH."
-    },
-    {
-     "src": "cms-hgi-2023-10-archive",
-     "supports": "Listed in the October 2023 snapshot"
-    },
-    {
-     "src": "shepscenter-unc-health-rural-emergency-hospitals-294aa",
-     "supports": "Not among the Rural Emergency Hospital conversions listed for WA, AK, ID, MT and WY (Cascade Medical Center, Garfield County Health Center, East Adams Rural Hospital)"
+     "src": "mt-dphhs-designated-trauma-facilities-2025-11",
+     "supports": "Listed on the Montana designated trauma facilities roster (November 2025), designated or not designated"
     }
    ],
-   "checked": "2026-10-17",
-   "method": "search-extract",
-   "note": "Not confirmed: listed in the Montana Office of Rural Health/AHEC data hub's table of critical access hospitals (a live, undated page seen through a search extract; one query, October 2026) and in the CMS October 2023 snapshot, and not among the Rural Emergency Hospital conversions on the Sheps Center list. A rural health office data table is not a state licensing roster and does not observe operations, so it is cited as context only; the state hospital licensing roster settles whether the hospital is operating.",
-   "value": "unknown"
+   "method": "rule-based",
+   "note": "Active by rule: listed on the Montana DPHHS trauma facilities roster (November 2025). A state roster, not a licensing record or an observation of operations.",
+   "value": "active",
+   "checked": "2026-12-12",
+   "changedFrom": {
+    "value": "unknown",
+    "checked": "2026-10-17",
+    "method": "search-extract",
+    "edition": "v4.0.0 (data 2026.10.17.1)"
+   }
   },
   "serviceType": {
    "evidence": [
@@ -29869,22 +30053,20 @@
   "status": {
    "evidence": [
     {
-     "src": "mtha-member-livingston-healthcare-ce1be",
-     "supports": "MHA member page exists for Livingston HealthCare."
-    },
-    {
-     "src": "cms-hgi-2023-10-archive",
-     "supports": "Listed in the October 2023 snapshot"
-    },
-    {
-     "src": "shepscenter-unc-health-rural-emergency-hospitals-294aa",
-     "supports": "Not among the Rural Emergency Hospital conversions listed for WA, AK, ID, MT and WY (Cascade Medical Center, Garfield County Health Center, East Adams Rural Hospital)"
+     "src": "mt-dphhs-designated-trauma-facilities-2025-11",
+     "supports": "Listed on the Montana designated trauma facilities roster (November 2025), designated or not designated"
     }
    ],
-   "checked": "2026-10-17",
-   "method": "search-extract",
-   "note": "Not confirmed: listed in the Montana Hospital Association's member pages (a live, undated page seen through a search extract; one query, October 2026) and in the CMS October 2023 snapshot, and not among the Rural Emergency Hospital conversions on the Sheps Center list. An association directory is not a state roster and does not observe operations, so it is cited as context only; the state hospital licensing roster settles whether the hospital is operating.",
-   "value": "unknown"
+   "method": "rule-based",
+   "note": "Active by rule: listed on the Montana DPHHS trauma facilities roster (November 2025). A state roster, not a licensing record or an observation of operations.",
+   "value": "active",
+   "checked": "2026-12-12",
+   "changedFrom": {
+    "value": "unknown",
+    "checked": "2026-10-17",
+    "method": "search-extract",
+    "edition": "v4.0.0 (data 2026.10.17.1)"
+   }
   },
   "serviceType": {
    "evidence": [
@@ -30182,24 +30364,20 @@
   "status": {
    "evidence": [
     {
-     "src": "mtha-about-mha-mha-members-77143",
-     "excerpt": "Barrett Hospital in Dillon",
-     "kind": "paraphrase",
-     "supports": "MHA members directory tags Barrett Hospital in Dillon as a CAH member."
-    },
-    {
-     "src": "cms-hgi-2023-10-archive",
-     "supports": "Listed in the October 2023 snapshot"
-    },
-    {
-     "src": "shepscenter-unc-health-rural-emergency-hospitals-294aa",
-     "supports": "Not among the Rural Emergency Hospital conversions listed for WA, AK, ID, MT and WY (Cascade Medical Center, Garfield County Health Center, East Adams Rural Hospital)"
+     "src": "mt-dphhs-designated-trauma-facilities-2025-11",
+     "supports": "Listed on the Montana designated trauma facilities roster (November 2025), designated or not designated"
     }
    ],
-   "checked": "2026-10-17",
-   "method": "search-extract",
-   "note": "Not confirmed: listed in the Montana Hospital Association's member directory (a live, undated page seen through a search extract; one query, October 2026) and in the CMS October 2023 snapshot, and not among the Rural Emergency Hospital conversions on the Sheps Center list. An association directory is not a state roster and does not observe operations, so it is cited as context only; the state hospital licensing roster settles whether the hospital is operating.",
-   "value": "unknown"
+   "method": "rule-based",
+   "note": "Active by rule: listed on the Montana DPHHS trauma facilities roster (November 2025). A state roster, not a licensing record or an observation of operations.",
+   "value": "active",
+   "checked": "2026-12-12",
+   "changedFrom": {
+    "value": "unknown",
+    "checked": "2026-10-17",
+    "method": "search-extract",
+    "edition": "v4.0.0 (data 2026.10.17.1)"
+   }
   },
   "serviceType": {
    "evidence": [
@@ -31783,14 +31961,20 @@
   "status": {
    "evidence": [
     {
-     "src": "shepscenter-unc-health-rural-emergency-hospitals-294aa",
-     "supports": "Not among the Rural Emergency Hospital conversions listed for WA, AK, ID, MT and WY (Cascade Medical Center, Garfield County Health Center, East Adams Rural Hospital)"
+     "src": "mt-dphhs-designated-trauma-facilities-2025-11",
+     "supports": "Listed on the Montana designated trauma facilities roster (November 2025), designated or not designated"
     }
    ],
-   "checked": "2026-10-17",
-   "method": "search-extract",
-   "note": "Not enough current evidence to call active (listed in the CMS October 2023 snapshot). Needs a state licensing check. October 2026 status search (one query): no current roster entry or facility page was found, and no closure, merger or Rural Emergency Hospital conversion (not on the Sheps Center REH list).",
-   "value": "unknown"
+   "method": "rule-based",
+   "note": "Active by rule: listed on the Montana DPHHS trauma facilities roster (November 2025). A state roster, not a licensing record or an observation of operations.",
+   "value": "active",
+   "checked": "2026-12-12",
+   "changedFrom": {
+    "value": "unknown",
+    "checked": "2026-10-17",
+    "method": "search-extract",
+    "edition": "v4.0.0 (data 2026.10.17.1)"
+   }
   },
   "serviceType": {
    "evidence": [
@@ -32217,20 +32401,21 @@
   "system": {
    "evidence": [
     {
-     "src": "nppes-1467445049",
-     "supports": "Organization name in NPPES: LOGAN HEALTH - CONRAD"
+     "src": "logan-one-sky-health-2026",
+     "supports": "Billings Clinic – Logan Health system renamed One Sky Health (November 2026)"
     }
    ],
-   "checked": "2026-10-17",
-   "method": "nppes-api",
-   "note": "Corporate affiliation shown by the legal or DBA name. Affiliation does not imply a referral, transfer or telestroke relationship.",
+   "method": "manual-review",
+   "note": "System renamed One Sky Health in November 2026 (formerly Logan Health); local hospital names are changing over time. Affiliation does not imply a referral, transfer or telestroke relationship.",
    "state": "affiliated",
-   "value": "Logan Health",
+   "value": "One Sky Health",
+   "checked": "2026-12-12",
    "changedFrom": {
-    "state": "unknown",
-    "checked": null,
-    "method": null,
-    "edition": "v3 (data 2026.09.13.1)"
+    "state": "affiliated",
+    "value": "Logan Health",
+    "checked": "2026-10-17",
+    "method": "nppes-api",
+    "edition": "v4.0.0 (data 2026.10.17.1)"
    }
   },
   "national": {
@@ -32752,14 +32937,20 @@
   "status": {
    "evidence": [
     {
-     "src": "shepscenter-unc-health-rural-emergency-hospitals-294aa",
-     "supports": "Not among the Rural Emergency Hospital conversions listed for WA, AK, ID, MT and WY (Cascade Medical Center, Garfield County Health Center, East Adams Rural Hospital)"
+     "src": "mt-dphhs-designated-trauma-facilities-2025-11",
+     "supports": "Listed on the Montana designated trauma facilities roster (November 2025), designated or not designated"
     }
    ],
-   "checked": "2026-10-17",
-   "method": "search-extract",
-   "note": "Not enough current evidence to call active (listed in the CMS October 2023 snapshot). Needs a state licensing check. October 2026 status search (one query): no current roster entry or facility page was found, and no closure, merger or Rural Emergency Hospital conversion (not on the Sheps Center REH list).",
-   "value": "unknown"
+   "method": "rule-based",
+   "note": "Active by rule: listed on the Montana DPHHS trauma facilities roster (November 2025). A state roster, not a licensing record or an observation of operations.",
+   "value": "active",
+   "checked": "2026-12-12",
+   "changedFrom": {
+    "value": "unknown",
+    "checked": "2026-10-17",
+    "method": "search-extract",
+    "edition": "v4.0.0 (data 2026.10.17.1)"
+   }
   },
   "serviceType": {
    "evidence": [
@@ -32875,20 +33066,21 @@
   "system": {
    "evidence": [
     {
-     "src": "nppes-1336119338",
-     "supports": "Organization name in NPPES: BEARTOOTH BILLINGS CLINIC"
+     "src": "logan-one-sky-health-2026",
+     "supports": "Billings Clinic – Logan Health system renamed One Sky Health (November 2026)"
     }
    ],
-   "checked": "2026-10-17",
-   "method": "nppes-api",
-   "note": "Corporate affiliation shown by the legal or DBA name. Affiliation does not imply a referral, transfer or telestroke relationship.",
+   "method": "manual-review",
+   "note": "System renamed One Sky Health in November 2026 (formerly Billings Clinic); local hospital names are changing over time. Affiliation does not imply a referral, transfer or telestroke relationship.",
    "state": "affiliated",
-   "value": "Billings Clinic",
+   "value": "One Sky Health",
+   "checked": "2026-12-12",
    "changedFrom": {
-    "state": "unknown",
-    "checked": null,
-    "method": null,
-    "edition": "v3 (data 2026.09.13.1)"
+    "state": "affiliated",
+    "value": "Billings Clinic",
+    "checked": "2026-10-17",
+    "method": "nppes-api",
+    "edition": "v4.0.0 (data 2026.10.17.1)"
    }
   },
   "national": {
@@ -33078,14 +33270,20 @@
   "status": {
    "evidence": [
     {
-     "src": "shepscenter-unc-health-rural-emergency-hospitals-294aa",
-     "supports": "Not among the Rural Emergency Hospital conversions listed for WA, AK, ID, MT and WY (Cascade Medical Center, Garfield County Health Center, East Adams Rural Hospital)"
+     "src": "mt-dphhs-designated-trauma-facilities-2025-11",
+     "supports": "Listed on the Montana designated trauma facilities roster (November 2025), designated or not designated"
     }
    ],
-   "checked": "2026-10-17",
-   "method": "search-extract",
-   "note": "Not enough current evidence to call active (listed in the CMS October 2023 snapshot). Needs a state licensing check. October 2026 status search (one query): no current roster entry or facility page was found, and no closure, merger or Rural Emergency Hospital conversion (not on the Sheps Center REH list).",
-   "value": "unknown"
+   "method": "rule-based",
+   "note": "Active by rule: listed on the Montana DPHHS trauma facilities roster (November 2025). A state roster, not a licensing record or an observation of operations.",
+   "value": "active",
+   "checked": "2026-12-12",
+   "changedFrom": {
+    "value": "unknown",
+    "checked": "2026-10-17",
+    "method": "search-extract",
+    "edition": "v4.0.0 (data 2026.10.17.1)"
+   }
   },
   "serviceType": {
    "evidence": [
@@ -33512,20 +33710,21 @@
   "system": {
    "evidence": [
     {
-     "src": "nppes-1497742415",
-     "supports": "Organization name in NPPES: LOGAN HEALTH - SHELBY"
+     "src": "logan-one-sky-health-2026",
+     "supports": "Billings Clinic – Logan Health system renamed One Sky Health (November 2026)"
     }
    ],
-   "checked": "2026-10-17",
-   "method": "nppes-api",
-   "note": "Corporate affiliation shown by the legal or DBA name. Affiliation does not imply a referral, transfer or telestroke relationship.",
+   "method": "manual-review",
+   "note": "System renamed One Sky Health in November 2026 (formerly Logan Health); local hospital names are changing over time. Affiliation does not imply a referral, transfer or telestroke relationship.",
    "state": "affiliated",
-   "value": "Logan Health",
+   "value": "One Sky Health",
+   "checked": "2026-12-12",
    "changedFrom": {
-    "state": "unknown",
-    "checked": null,
-    "method": null,
-    "edition": "v3 (data 2026.09.13.1)"
+    "state": "affiliated",
+    "value": "Logan Health",
+    "checked": "2026-10-17",
+    "method": "nppes-api",
+    "edition": "v4.0.0 (data 2026.10.17.1)"
    }
   },
   "national": {
@@ -34016,14 +34215,20 @@
   "status": {
    "evidence": [
     {
-     "src": "shepscenter-unc-health-rural-emergency-hospitals-294aa",
-     "supports": "Not among the Rural Emergency Hospital conversions listed for WA, AK, ID, MT and WY (Cascade Medical Center, Garfield County Health Center, East Adams Rural Hospital)"
+     "src": "mt-dphhs-designated-trauma-facilities-2025-11",
+     "supports": "Listed on the Montana designated trauma facilities roster (November 2025), designated or not designated"
     }
    ],
-   "checked": "2026-10-17",
-   "method": "search-extract",
-   "note": "Not enough current evidence to call active (listed in the CMS October 2023 snapshot). Needs a state licensing check. October 2026 status search (one query): no current roster entry or facility page was found, and no closure, merger or Rural Emergency Hospital conversion (not on the Sheps Center REH list).",
-   "value": "unknown"
+   "method": "rule-based",
+   "note": "Active by rule: listed on the Montana DPHHS trauma facilities roster (November 2025). A state roster, not a licensing record or an observation of operations.",
+   "value": "active",
+   "checked": "2026-12-12",
+   "changedFrom": {
+    "value": "unknown",
+    "checked": "2026-10-17",
+    "method": "search-extract",
+    "edition": "v4.0.0 (data 2026.10.17.1)"
+   }
   },
   "serviceType": {
    "evidence": [
@@ -34139,20 +34344,21 @@
   "system": {
    "evidence": [
     {
-     "src": "nppes-1053488387",
-     "supports": "Organization name in NPPES: STILLWATER BILLINGS CLINIC"
+     "src": "logan-one-sky-health-2026",
+     "supports": "Billings Clinic – Logan Health system renamed One Sky Health (November 2026)"
     }
    ],
-   "checked": "2026-10-17",
-   "method": "nppes-api",
-   "note": "Corporate affiliation shown by the legal or DBA name. Affiliation does not imply a referral, transfer or telestroke relationship.",
+   "method": "manual-review",
+   "note": "System renamed One Sky Health in November 2026 (formerly Billings Clinic); local hospital names are changing over time. Affiliation does not imply a referral, transfer or telestroke relationship.",
    "state": "affiliated",
-   "value": "Billings Clinic",
+   "value": "One Sky Health",
+   "checked": "2026-12-12",
    "changedFrom": {
-    "state": "unknown",
-    "checked": null,
-    "method": null,
-    "edition": "v3 (data 2026.09.13.1)"
+    "state": "affiliated",
+    "value": "Billings Clinic",
+    "checked": "2026-10-17",
+    "method": "nppes-api",
+    "edition": "v4.0.0 (data 2026.10.17.1)"
    }
   },
   "national": {
@@ -34342,22 +34548,20 @@
   "status": {
    "evidence": [
     {
-     "src": "mtha-member-mineral-community-hospital-5eb04",
-     "supports": "MHA member page exists for Mineral Community Hospital."
-    },
-    {
-     "src": "cms-hgi-2023-10-archive",
-     "supports": "Listed in the October 2023 snapshot"
-    },
-    {
-     "src": "shepscenter-unc-health-rural-emergency-hospitals-294aa",
-     "supports": "Not among the Rural Emergency Hospital conversions listed for WA, AK, ID, MT and WY (Cascade Medical Center, Garfield County Health Center, East Adams Rural Hospital)"
+     "src": "mt-dphhs-designated-trauma-facilities-2025-11",
+     "supports": "Listed on the Montana designated trauma facilities roster (November 2025), designated or not designated"
     }
    ],
-   "checked": "2026-10-17",
-   "method": "search-extract",
-   "note": "Not confirmed: listed in the Montana Hospital Association's member pages (a live, undated page seen through a search extract; one query, October 2026) and in the CMS October 2023 snapshot, and not among the Rural Emergency Hospital conversions on the Sheps Center list. An association directory is not a state roster and does not observe operations, so it is cited as context only; the state hospital licensing roster settles whether the hospital is operating.",
-   "value": "unknown"
+   "method": "rule-based",
+   "note": "Active by rule: listed on the Montana DPHHS trauma facilities roster (November 2025). A state roster, not a licensing record or an observation of operations.",
+   "value": "active",
+   "checked": "2026-12-12",
+   "changedFrom": {
+    "value": "unknown",
+    "checked": "2026-10-17",
+    "method": "search-extract",
+    "edition": "v4.0.0 (data 2026.10.17.1)"
+   }
   },
   "serviceType": {
    "evidence": [
@@ -34651,14 +34855,20 @@
   "status": {
    "evidence": [
     {
-     "src": "shepscenter-unc-health-rural-emergency-hospitals-294aa",
-     "supports": "Not among the Rural Emergency Hospital conversions listed for WA, AK, ID, MT and WY (Cascade Medical Center, Garfield County Health Center, East Adams Rural Hospital)"
+     "src": "mt-dphhs-designated-trauma-facilities-2025-11",
+     "supports": "Listed on the Montana designated trauma facilities roster (November 2025), designated or not designated"
     }
    ],
-   "checked": "2026-10-17",
-   "method": "search-extract",
-   "note": "Not enough current evidence to call active (listed in the CMS October 2023 snapshot). Needs a state licensing check. October 2026 status search (one query): no current roster entry or facility page was found, and no closure, merger or Rural Emergency Hospital conversion (not on the Sheps Center REH list).",
-   "value": "unknown"
+   "method": "rule-based",
+   "note": "Active by rule: listed on the Montana DPHHS trauma facilities roster (November 2025). A state roster, not a licensing record or an observation of operations.",
+   "value": "active",
+   "checked": "2026-12-12",
+   "changedFrom": {
+    "value": "unknown",
+    "checked": "2026-10-17",
+    "method": "search-extract",
+    "edition": "v4.0.0 (data 2026.10.17.1)"
+   }
   },
   "serviceType": {
    "evidence": [
@@ -35436,20 +35646,21 @@
   "system": {
    "evidence": [
     {
-     "src": "nppes-1497754782",
-     "supports": "Organization name in NPPES: LOGAN HEALTH CHESTER"
+     "src": "logan-one-sky-health-2026",
+     "supports": "Billings Clinic – Logan Health system renamed One Sky Health (November 2026)"
     }
    ],
-   "checked": "2026-10-17",
-   "method": "nppes-api",
-   "note": "Corporate affiliation shown by the legal or DBA name. Affiliation does not imply a referral, transfer or telestroke relationship.",
+   "method": "manual-review",
+   "note": "System renamed One Sky Health in November 2026 (formerly Logan Health); local hospital names are changing over time. Affiliation does not imply a referral, transfer or telestroke relationship.",
    "state": "affiliated",
-   "value": "Logan Health",
+   "value": "One Sky Health",
+   "checked": "2026-12-12",
    "changedFrom": {
-    "state": "unknown",
-    "checked": null,
-    "method": null,
-    "edition": "v3 (data 2026.09.13.1)"
+    "state": "affiliated",
+    "value": "Logan Health",
+    "checked": "2026-10-17",
+    "method": "nppes-api",
+    "edition": "v4.0.0 (data 2026.10.17.1)"
    }
   },
   "national": {
@@ -35627,14 +35838,20 @@
   "status": {
    "evidence": [
     {
-     "src": "shepscenter-unc-health-rural-emergency-hospitals-294aa",
-     "supports": "Not among the Rural Emergency Hospital conversions listed for WA, AK, ID, MT and WY (Cascade Medical Center, Garfield County Health Center, East Adams Rural Hospital)"
+     "src": "mt-dphhs-designated-trauma-facilities-2025-11",
+     "supports": "Listed on the Montana designated trauma facilities roster (November 2025), designated or not designated"
     }
    ],
-   "checked": "2026-10-17",
-   "method": "search-extract",
-   "note": "Not enough current evidence to call active (listed in the CMS October 2023 snapshot). Needs a state licensing check. October 2026 status search (one query): no current roster entry or facility page was found, and no closure, merger or Rural Emergency Hospital conversion (not on the Sheps Center REH list).",
-   "value": "unknown"
+   "method": "rule-based",
+   "note": "Active by rule: listed on the Montana DPHHS trauma facilities roster (November 2025). A state roster, not a licensing record or an observation of operations.",
+   "value": "active",
+   "checked": "2026-12-12",
+   "changedFrom": {
+    "value": "unknown",
+    "checked": "2026-10-17",
+    "method": "search-extract",
+    "edition": "v4.0.0 (data 2026.10.17.1)"
+   }
   },
   "serviceType": {
    "evidence": [
@@ -36065,20 +36282,21 @@
   "system": {
    "evidence": [
     {
-     "src": "nppes-1396710851",
-     "supports": "Organization name in NPPES: LOGAN HEALTH - WHITEFISH"
+     "src": "logan-one-sky-health-2026",
+     "supports": "Billings Clinic – Logan Health system renamed One Sky Health (November 2026)"
     }
    ],
-   "checked": "2026-10-17",
-   "method": "nppes-api",
-   "note": "Corporate affiliation shown by the legal or DBA name. Affiliation does not imply a referral, transfer or telestroke relationship.",
+   "method": "manual-review",
+   "note": "System renamed One Sky Health in November 2026 (formerly Logan Health); local hospital names are changing over time. Affiliation does not imply a referral, transfer or telestroke relationship.",
    "state": "affiliated",
-   "value": "Logan Health",
+   "value": "One Sky Health",
+   "checked": "2026-12-12",
    "changedFrom": {
-    "state": "unknown",
-    "checked": null,
-    "method": null,
-    "edition": "v3 (data 2026.09.13.1)"
+    "state": "affiliated",
+    "value": "Logan Health",
+    "checked": "2026-10-17",
+    "method": "nppes-api",
+    "edition": "v4.0.0 (data 2026.10.17.1)"
    }
   },
   "national": {
@@ -36397,20 +36615,21 @@
   "system": {
    "evidence": [
     {
-     "src": "nppes-1831143080",
-     "supports": "Organization name in NPPES: LOGAN HEALTH - CUT BANK"
+     "src": "logan-one-sky-health-2026",
+     "supports": "Billings Clinic – Logan Health system renamed One Sky Health (November 2026)"
     }
    ],
-   "checked": "2026-10-17",
-   "method": "nppes-api",
-   "note": "Corporate affiliation shown by the legal or DBA name. Affiliation does not imply a referral, transfer or telestroke relationship.",
+   "method": "manual-review",
+   "note": "System renamed One Sky Health in November 2026 (formerly Logan Health); local hospital names are changing over time. Affiliation does not imply a referral, transfer or telestroke relationship.",
    "state": "affiliated",
-   "value": "Logan Health",
+   "value": "One Sky Health",
+   "checked": "2026-12-12",
    "changedFrom": {
-    "state": "unknown",
-    "checked": null,
-    "method": null,
-    "edition": "v3 (data 2026.09.13.1)"
+    "state": "affiliated",
+    "value": "Logan Health",
+    "checked": "2026-10-17",
+    "method": "nppes-api",
+    "edition": "v4.0.0 (data 2026.10.17.1)"
    }
   },
   "national": {
@@ -36591,14 +36810,20 @@
   "status": {
    "evidence": [
     {
-     "src": "shepscenter-unc-health-rural-emergency-hospitals-294aa",
-     "supports": "Not among the Rural Emergency Hospital conversions listed for WA, AK, ID, MT and WY (Cascade Medical Center, Garfield County Health Center, East Adams Rural Hospital)"
+     "src": "mt-dphhs-designated-trauma-facilities-2025-11",
+     "supports": "Listed on the Montana designated trauma facilities roster (November 2025), designated or not designated"
     }
    ],
-   "checked": "2026-10-17",
-   "method": "search-extract",
-   "note": "Not enough current evidence to call active (listed in the CMS October 2023 snapshot). Needs a state licensing check. October 2026 status search (one query): no current roster entry or facility page was found, and no closure, merger or Rural Emergency Hospital conversion (not on the Sheps Center REH list).",
-   "value": "unknown"
+   "method": "rule-based",
+   "note": "Active by rule: listed on the Montana DPHHS trauma facilities roster (November 2025). A state roster, not a licensing record or an observation of operations.",
+   "value": "active",
+   "checked": "2026-12-12",
+   "changedFrom": {
+    "value": "unknown",
+    "checked": "2026-10-17",
+    "method": "search-extract",
+    "edition": "v4.0.0 (data 2026.10.17.1)"
+   }
   },
   "serviceType": {
    "evidence": [
@@ -39166,14 +39391,20 @@
   "status": {
    "evidence": [
     {
-     "src": "shepscenter-unc-health-rural-emergency-hospitals-294aa",
-     "supports": "Not among the Rural Emergency Hospital conversions listed for WA, AK, ID, MT and WY (Cascade Medical Center, Garfield County Health Center, East Adams Rural Hospital)"
+     "src": "mt-dphhs-designated-trauma-facilities-2025-11",
+     "supports": "Listed on the Montana designated trauma facilities roster (November 2025), designated or not designated"
     }
    ],
-   "checked": "2026-10-17",
-   "method": "search-extract",
-   "note": "Not enough current evidence to call active (listed in the CMS October 2023 snapshot). Needs a state licensing check. October 2026 status search (one query): no current roster entry or facility page was found, and no closure, merger or Rural Emergency Hospital conversion (not on the Sheps Center REH list).",
-   "value": "unknown"
+   "method": "rule-based",
+   "note": "Active by rule: listed on the Montana DPHHS trauma facilities roster (November 2025). A state roster, not a licensing record or an observation of operations.",
+   "value": "active",
+   "checked": "2026-12-12",
+   "changedFrom": {
+    "value": "unknown",
+    "checked": "2026-10-17",
+    "method": "search-extract",
+    "edition": "v4.0.0 (data 2026.10.17.1)"
+   }
   },
   "serviceType": {
    "evidence": [
@@ -39802,14 +40033,20 @@
   "status": {
    "evidence": [
     {
-     "src": "shepscenter-unc-health-rural-emergency-hospitals-294aa",
-     "supports": "Not among the Rural Emergency Hospital conversions listed for WA, AK, ID, MT and WY (Cascade Medical Center, Garfield County Health Center, East Adams Rural Hospital)"
+     "src": "mt-dphhs-designated-trauma-facilities-2025-11",
+     "supports": "Listed on the Montana designated trauma facilities roster (November 2025), designated or not designated"
     }
    ],
-   "checked": "2026-10-17",
-   "method": "search-extract",
-   "note": "Not enough current evidence to call active (listed in the CMS October 2023 snapshot). Needs a state licensing check. October 2026 status search (one query): no current roster entry or facility page was found, and no closure, merger or Rural Emergency Hospital conversion (not on the Sheps Center REH list).",
-   "value": "unknown"
+   "method": "rule-based",
+   "note": "Active by rule: listed on the Montana DPHHS trauma facilities roster (November 2025). A state roster, not a licensing record or an observation of operations.",
+   "value": "active",
+   "checked": "2026-12-12",
+   "changedFrom": {
+    "value": "unknown",
+    "checked": "2026-10-17",
+    "method": "search-extract",
+    "edition": "v4.0.0 (data 2026.10.17.1)"
+   }
   },
   "serviceType": {
    "evidence": [
@@ -41635,7 +41872,11 @@
   "officialName": null,
   "formerNames": [],
   "aliases": [
-   "UMCM"
+   "UMCM",
+   "UWMC",
+   "UWMC Montlake",
+   "UW Montlake",
+   "University of Washington Medical Center"
   ],
   "ccn": {
    "value": "500008",
@@ -49011,12 +49252,24 @@
    }
   },
   "system": {
-   "evidence": [],
-   "checked": null,
-   "method": null,
-   "note": "v3 guessed \"Overlake Medical Center\" from the facility name",
-   "value": null,
-   "state": "unknown"
+   "evidence": [
+    {
+     "src": "overlake-multicare-affiliation-2024",
+     "supports": "Affiliation with MultiCare Health System finalized 2024-10-01"
+    }
+   ],
+   "method": "manual-review",
+   "note": "Hospital release (October 2024): affiliation with MultiCare finalized. Affiliation does not imply a referral, transfer or telestroke relationship.",
+   "state": "affiliated",
+   "value": "MultiCare",
+   "checked": "2026-12-12",
+   "changedFrom": {
+    "state": "unknown",
+    "value": null,
+    "checked": null,
+    "method": null,
+    "edition": "v4.0.0 (data 2026.10.17.1)"
+   }
   },
   "national": {
    "evidence": [
@@ -68570,18 +68823,20 @@
   "status": {
    "evidence": [
     {
-     "src": "health-wyo-officeofruralhealth-critical-access-hospitals-5fc2f",
-     "supports": "Wyoming Department of Health critical access hospital page; no facility list in the extract (context only; not evidence of current operation)"
-    },
-    {
-     "src": "shepscenter-unc-health-rural-emergency-hospitals-294aa",
-     "supports": "Not among the Rural Emergency Hospital conversions listed for WA, AK, ID, MT and WY (Cascade Medical Center, Garfield County Health Center, East Adams Rural Hospital)"
+     "src": "wdh-hls-facility-directory-2025-2026",
+     "supports": "Listed as a licensed hospital or Critical Access Hospital (November 2025)"
     }
    ],
-   "checked": "2026-10-17",
-   "method": "search-extract",
-   "note": "Not enough current evidence to call active (listed in the CMS October 2023 snapshot). Needs a state licensing check. October 2026 status search (one query): no current roster entry or facility page was found, and no closure, merger or Rural Emergency Hospital conversion (not on the Sheps Center REH list). Wyoming Department of Health critical access hospital pages were found but showed no facility list.",
-   "value": "unknown"
+   "method": "rule-based",
+   "note": "Active by rule: listed on the Wyoming Department of Health licensing directory (November 2025). A licensing roster, not an observation of operations.",
+   "value": "active",
+   "checked": "2026-12-12",
+   "changedFrom": {
+    "value": "unknown",
+    "checked": "2026-10-17",
+    "method": "search-extract",
+    "edition": "v4.0.0 (data 2026.10.17.1)"
+   }
   },
   "serviceType": {
    "evidence": [
@@ -69657,32 +69912,43 @@
   "cah": {
    "evidence": [
     {
-     "src": "cms-hgi-2023-10-archive",
-     "supports": "Hospital type \"Acute Care\" (2023-10); CCN 530011"
-    },
-    {
-     "src": "nppes-1558361949",
-     "supports": "Primary taxonomy 282NC0060X General Acute Care Hospital, Critical Access"
+     "src": "wdh-hls-facility-directory-2025-2026",
+     "supports": "Listed as a Critical Access Hospital, 25 beds, Medicare number 531318, effective 2024-12-06"
     }
    ],
-   "checked": "2026-10-17",
-   "method": "cms-dataset",
-   "note": "CMS Hospital General Information, 2023-10 snapshot: Acute Care hospital, not a CAH. NPPES lists a Critical Access taxonomy (self-reported); a conversion after the snapshot is possible.",
-   "state": "conflicting",
+   "method": "manual-review",
+   "note": "Wyoming licensing directory (November 2025) lists the hospital as a Critical Access Hospital with a new Medicare number 531318 effective 2024-12-06; this record keeps its earlier CMS number as its identifier.",
+   "state": "affirmative",
+   "checked": "2026-12-12",
+   "changedFrom": {
+    "state": "conflicting",
+    "checked": "2026-10-17",
+    "method": "cms-dataset",
+    "edition": "v4.0.0 (data 2026.10.17.1)"
+   }
+  },
+  "ed": {
+   "scope": "general emergency department open 24/7",
+   "evidence": [
+    {
+     "src": "wdh-hls-facility-directory-2025-2026",
+     "supports": "Critical Access Hospital (state licensing directory)"
+    },
+    {
+     "src": "ecfr-42-cfr-485-618",
+     "supports": "CAHs must make emergency services available 24 hours a day"
+    }
+   ],
+   "method": "regulatory-inference",
+   "note": "Inferred: a Critical Access Hospital must provide emergency services 24 hours a day (42 CFR 485.618(a)); on-site physician staffing is not required at all hours. CAH status is from the Wyoming licensing directory (November 2025).",
+   "state": "affirmative",
+   "checked": "2026-12-12",
    "changedFrom": {
     "state": "unknown",
     "checked": null,
     "method": null,
-    "edition": "v3 (data 2026.09.13.1)"
+    "edition": "v4.0.0 (data 2026.10.17.1)"
    }
-  },
-  "ed": {
-   "evidence": [],
-   "checked": null,
-   "method": null,
-   "note": null,
-   "state": "unknown",
-   "scope": "general emergency department open 24/7"
   },
   "governance": {
    "evidence": [
@@ -71300,32 +71566,51 @@
   "cah": {
    "evidence": [
     {
-     "src": "cms-hgi-2023-10-archive",
-     "supports": "Hospital type \"Acute Care\" (2023-10); CCN 530032"
+     "src": "wdh-hls-facility-directory-2025-2026",
+     "supports": "Listed as a Critical Access Hospital, 25 beds, Medicare number 531319, effective 2025-02-07"
     },
     {
-     "src": "nppes-1639140015",
-     "supports": "Primary taxonomy 282N00000X General Acute Care Hospital"
+     "src": "evanstonregional-cah-designation-2025",
+     "supports": "Hospital release (May 2025): Critical Access Hospital designation from CMS; continued 24/7 emergency care"
     }
    ],
-   "checked": "2026-10-17",
-   "method": "cms-dataset",
-   "note": "CMS Hospital General Information, 2023-10 snapshot: Acute Care hospital, not a CAH.",
-   "state": "negative",
+   "method": "manual-review",
+   "note": "Wyoming licensing directory (November 2025) lists the hospital as a Critical Access Hospital with a new Medicare number 531319 effective 2025-02-07; this record keeps its earlier CMS number as its identifier.",
+   "state": "affirmative",
+   "checked": "2026-12-12",
+   "changedFrom": {
+    "state": "negative",
+    "checked": "2026-10-17",
+    "method": "cms-dataset",
+    "edition": "v4.0.0 (data 2026.10.17.1)"
+   }
+  },
+  "ed": {
+   "scope": "general emergency department open 24/7",
+   "evidence": [
+    {
+     "src": "wdh-hls-facility-directory-2025-2026",
+     "supports": "Critical Access Hospital (state licensing directory)"
+    },
+    {
+     "src": "ecfr-42-cfr-485-618",
+     "supports": "CAHs must make emergency services available 24 hours a day"
+    },
+    {
+     "src": "evanstonregional-cah-designation-2025",
+     "supports": "Hospital release (May 2025): Critical Access Hospital designation from CMS; continued 24/7 emergency care"
+    }
+   ],
+   "method": "regulatory-inference",
+   "note": "Inferred: a Critical Access Hospital must provide emergency services 24 hours a day (42 CFR 485.618(a)); on-site physician staffing is not required at all hours. CAH status is from the Wyoming licensing directory (November 2025).",
+   "state": "affirmative",
+   "checked": "2026-12-12",
    "changedFrom": {
     "state": "unknown",
     "checked": null,
     "method": null,
-    "edition": "v3 (data 2026.09.13.1)"
+    "edition": "v4.0.0 (data 2026.10.17.1)"
    }
-  },
-  "ed": {
-   "evidence": [],
-   "checked": null,
-   "method": null,
-   "note": null,
-   "state": "unknown",
-   "scope": "general emergency department open 24/7"
   },
   "governance": {
    "evidence": [
@@ -71874,22 +72159,20 @@
   "status": {
    "evidence": [
     {
-     "src": "douglas-budget-million-deal-on-friday-b7be6",
-     "supports": "MHCC buys Summit building in $29.6 million deal (context only; not evidence of current operation)"
-    },
-    {
-     "src": "douglas-budget-summit-property-in-casper-eb52a",
-     "supports": "Douglas hospital closes deal on Summit property in Casper; MHCC already owns surgery center operations (context only; not evidence of current operation)"
-    },
-    {
-     "src": "yourwyominglink-4d1f-8d89-a8e870c05b8d-html-fa507",
-     "supports": "New emergency room opens at Summit Medical Center following MHCC's purchase (context only; not evidence of current operation)"
+     "src": "wdh-hls-facility-directory-2025-2026",
+     "supports": "Listed as a licensed hospital or Critical Access Hospital (November 2025)"
     }
    ],
-   "checked": "2026-10-17",
-   "method": "search-extract",
-   "note": "Not enough current evidence to call active (listed in the CMS October 2023 snapshot). Needs a state licensing check. October 2026: undated news coverage (the related deal was reported in 2022) says Memorial Hospital of Converse County's subsidiary bought the Summit Medical Center building and opened an emergency room there; no 2025–2026 source.",
-   "value": "unknown"
+   "method": "rule-based",
+   "note": "Active by rule: listed on the Wyoming Department of Health licensing directory (November 2025). A licensing roster, not an observation of operations.",
+   "value": "active",
+   "checked": "2026-12-12",
+   "changedFrom": {
+    "value": "unknown",
+    "checked": "2026-10-17",
+    "method": "search-extract",
+    "edition": "v4.0.0 (data 2026.10.17.1)"
+   }
   },
   "serviceType": {
    "evidence": [
@@ -72208,18 +72491,20 @@
   "status": {
    "evidence": [
     {
-     "src": "ahd-center-rock-springs-wyoming-184fc",
-     "supports": "Total staffed beds 0"
-    },
-    {
-     "src": "sweetwaternow-9674f",
-     "supports": "Orthopedic care continues at the same location under a new clinic name"
+     "src": "wdh-hls-facility-directory-2025-2026",
+     "supports": "Listed as a licensed hospital or Critical Access Hospital (November 2025)"
     }
    ],
-   "checked": "2026-10-17",
-   "method": "search-extract",
-   "note": "Not checked in v3 beyond presence in the CMS census snapshot. October 2026: no closure announcement found. An American Hospital Directory profile (updated 2024-02) lists 0 staffed beds, and a local report says orthopedic care continues at 4401 College Dr under a new clinic name, which may mean it no longer operates as a hospital; not confirmed. CMS last lists CCN 530035 in October 2020. Not to be treated as an operating emergency department without confirmation.",
-   "value": "unknown"
+   "method": "rule-based",
+   "note": "Active by rule: listed on the Wyoming Department of Health licensing directory (November 2025). A licensing roster, not an observation of operations.",
+   "value": "active",
+   "checked": "2026-12-12",
+   "changedFrom": {
+    "value": "unknown",
+    "checked": "2026-10-17",
+    "method": "search-extract",
+    "edition": "v4.0.0 (data 2026.10.17.1)"
+   }
   },
   "serviceType": {
    "evidence": [
@@ -72529,16 +72814,20 @@
   "status": {
    "evidence": [
     {
-     "src": "hospitalinspections-state-wy-131c2",
-     "excerpt": "South Big Horn County Critical Access Hospital (Basin)",
-     "kind": "paraphrase",
-     "supports": "Inspection aggregator lists South Big Horn County Critical Access Hospital (Basin) (context only; not evidence of current operation)"
+     "src": "wdh-hls-facility-directory-2025-2026",
+     "supports": "Listed as a licensed hospital or Critical Access Hospital (November 2025)"
     }
    ],
-   "checked": "2026-10-17",
-   "method": "search-extract",
-   "note": "Not enough current evidence to call active (listed in the CMS October 2023 snapshot). Needs a state licensing check. October 2026: a CMS inspection-report aggregator lists it; such listings include historical facilities, so it does not show current operation.",
-   "value": "unknown"
+   "method": "rule-based",
+   "note": "Active by rule: listed on the Wyoming Department of Health licensing directory (November 2025). A licensing roster, not an observation of operations.",
+   "value": "active",
+   "checked": "2026-12-12",
+   "changedFrom": {
+    "value": "unknown",
+    "checked": "2026-10-17",
+    "method": "search-extract",
+    "edition": "v4.0.0 (data 2026.10.17.1)"
+   }
   },
   "serviceType": {
    "evidence": [
@@ -72851,14 +73140,20 @@
   "status": {
    "evidence": [
     {
-     "src": "douglas-budget-summit-property-in-casper-eb52a",
-     "supports": "MHCC (Douglas) closed purchase of Summit property in Casper, implying an operating hospital at the time (context only; not evidence of current operation)"
+     "src": "wdh-hls-facility-directory-2025-2026",
+     "supports": "Listed as a licensed hospital or Critical Access Hospital (November 2025)"
     }
    ],
-   "checked": "2026-10-17",
-   "method": "search-extract",
-   "note": "Not enough current evidence to call active (listed in the CMS October 2023 snapshot). Needs a state licensing check. October 2026: undated news coverage (the related property deal was reported in 2022) describes it operating and buying the Summit Medical Center property in Casper; no 2025–2026 source.",
-   "value": "unknown"
+   "method": "rule-based",
+   "note": "Active by rule: listed on the Wyoming Department of Health licensing directory (November 2025). A licensing roster, not an observation of operations.",
+   "value": "active",
+   "checked": "2026-12-12",
+   "changedFrom": {
+    "value": "unknown",
+    "checked": "2026-10-17",
+    "method": "search-extract",
+    "edition": "v4.0.0 (data 2026.10.17.1)"
+   }
   },
   "serviceType": {
    "evidence": [
@@ -73513,20 +73808,20 @@
   "status": {
    "evidence": [
     {
-     "src": "rhtcompass-wy-afd9f",
-     "excerpt": "Hot Springs County Memorial Hospital (Thermopolis)",
-     "kind": "paraphrase",
-     "supports": "Directory lists Hot Springs County Memorial Hospital (Thermopolis) as a rural CAH (context only; not evidence of current operation)"
-    },
-    {
-     "src": "shepscenter-unc-health-rural-emergency-hospitals-294aa",
-     "supports": "Not among the Rural Emergency Hospital conversions listed for WA, AK, ID, MT and WY (Cascade Medical Center, Garfield County Health Center, East Adams Rural Hospital)"
+     "src": "wdh-hls-facility-directory-2025-2026",
+     "supports": "Listed as a licensed hospital or Critical Access Hospital (November 2025)"
     }
    ],
-   "checked": "2026-10-17",
-   "method": "search-extract",
-   "note": "Not enough current evidence to call active (listed in the CMS October 2023 snapshot). Needs a state licensing check. October 2026: an undated third-party directory (rhtcompass.com) lists it as a rural critical access hospital; such directories are typically compiled from CMS files, so it is not an independent current signal.",
-   "value": "unknown"
+   "method": "rule-based",
+   "note": "Active by rule: listed on the Wyoming Department of Health licensing directory (November 2025). A licensing roster, not an observation of operations.",
+   "value": "active",
+   "checked": "2026-12-12",
+   "changedFrom": {
+    "value": "unknown",
+    "checked": "2026-10-17",
+    "method": "search-extract",
+    "edition": "v4.0.0 (data 2026.10.17.1)"
+   }
   },
   "serviceType": {
    "evidence": [
@@ -73841,18 +74136,20 @@
   "status": {
    "evidence": [
     {
-     "src": "health-wyo-officeofruralhealth-critical-access-hospitals-5fc2f",
-     "supports": "Wyoming Department of Health critical access hospital page; no facility list in the extract (context only; not evidence of current operation)"
-    },
-    {
-     "src": "shepscenter-unc-health-rural-emergency-hospitals-294aa",
-     "supports": "Not among the Rural Emergency Hospital conversions listed for WA, AK, ID, MT and WY (Cascade Medical Center, Garfield County Health Center, East Adams Rural Hospital)"
+     "src": "wdh-hls-facility-directory-2025-2026",
+     "supports": "Listed as a licensed hospital or Critical Access Hospital (November 2025)"
     }
    ],
-   "checked": "2026-10-17",
-   "method": "search-extract",
-   "note": "Not enough current evidence to call active (listed in the CMS October 2023 snapshot). Needs a state licensing check. October 2026 status search (one query): no current roster entry or facility page was found, and no closure, merger or Rural Emergency Hospital conversion (not on the Sheps Center REH list). Wyoming Department of Health critical access hospital pages were found but showed no facility list.",
-   "value": "unknown"
+   "method": "rule-based",
+   "note": "Active by rule: listed on the Wyoming Department of Health licensing directory (November 2025). A licensing roster, not an observation of operations.",
+   "value": "active",
+   "checked": "2026-12-12",
+   "changedFrom": {
+    "value": "unknown",
+    "checked": "2026-10-17",
+    "method": "search-extract",
+    "edition": "v4.0.0 (data 2026.10.17.1)"
+   }
   },
   "serviceType": {
    "evidence": [
@@ -75493,18 +75790,20 @@
   "status": {
    "evidence": [
     {
-     "src": "health-wyo-officeofruralhealth-critical-access-hospitals-5fc2f",
-     "supports": "Wyoming Department of Health critical access hospital page; no facility list in the extract (context only; not evidence of current operation)"
-    },
-    {
-     "src": "shepscenter-unc-health-rural-emergency-hospitals-294aa",
-     "supports": "Not among the Rural Emergency Hospital conversions listed for WA, AK, ID, MT and WY (Cascade Medical Center, Garfield County Health Center, East Adams Rural Hospital)"
+     "src": "wdh-hls-facility-directory-2025-2026",
+     "supports": "Listed as a licensed hospital or Critical Access Hospital (November 2025)"
     }
    ],
-   "checked": "2026-10-17",
-   "method": "search-extract",
-   "note": "Not enough current evidence to call active (listed in the CMS October 2023 snapshot). Needs a state licensing check. October 2026 status search (one query): no current roster entry or facility page was found, and no closure, merger or Rural Emergency Hospital conversion (not on the Sheps Center REH list). Wyoming Department of Health critical access hospital pages were found but showed no facility list.",
-   "value": "unknown"
+   "method": "rule-based",
+   "note": "Active by rule: listed on the Wyoming Department of Health licensing directory (November 2025). A licensing roster, not an observation of operations.",
+   "value": "active",
+   "checked": "2026-12-12",
+   "changedFrom": {
+    "value": "unknown",
+    "checked": "2026-10-17",
+    "method": "search-extract",
+    "edition": "v4.0.0 (data 2026.10.17.1)"
+   }
   },
   "serviceType": {
    "evidence": [
@@ -75819,20 +76118,20 @@
   "status": {
    "evidence": [
     {
-     "src": "rhtcompass-wy-afd9f",
-     "excerpt": "Crook County Hospital (Sundance)",
-     "kind": "paraphrase",
-     "supports": "Directory lists Crook County Hospital (Sundance) as a rural CAH (context only; not evidence of current operation)"
-    },
-    {
-     "src": "shepscenter-unc-health-rural-emergency-hospitals-294aa",
-     "supports": "Not among the Rural Emergency Hospital conversions listed for WA, AK, ID, MT and WY (Cascade Medical Center, Garfield County Health Center, East Adams Rural Hospital)"
+     "src": "wdh-hls-facility-directory-2025-2026",
+     "supports": "Listed as a licensed hospital or Critical Access Hospital (November 2025)"
     }
    ],
-   "checked": "2026-10-17",
-   "method": "search-extract",
-   "note": "Not enough current evidence to call active (listed in the CMS October 2023 snapshot). Needs a state licensing check. October 2026: an undated third-party directory (rhtcompass.com) lists it as a rural critical access hospital; such directories are typically compiled from CMS files, so it is not an independent current signal.",
-   "value": "unknown"
+   "method": "rule-based",
+   "note": "Active by rule: listed on the Wyoming Department of Health licensing directory (November 2025). A licensing roster, not an observation of operations.",
+   "value": "active",
+   "checked": "2026-12-12",
+   "changedFrom": {
+    "value": "unknown",
+    "checked": "2026-10-17",
+    "method": "search-extract",
+    "edition": "v4.0.0 (data 2026.10.17.1)"
+   }
   },
   "serviceType": {
    "evidence": [
@@ -76821,16 +77120,20 @@
   "status": {
    "evidence": [
     {
-     "src": "hospitalinspections-state-wy-131c2",
-     "excerpt": "Niobrara Health & Life Center (Lusk)",
-     "kind": "paraphrase",
-     "supports": "Inspection aggregator lists Niobrara Health & Life Center (Lusk) (context only; not evidence of current operation)"
+     "src": "wdh-hls-facility-directory-2025-2026",
+     "supports": "Listed as a licensed hospital or Critical Access Hospital (November 2025)"
     }
    ],
-   "checked": "2026-10-17",
-   "method": "search-extract",
-   "note": "Not enough current evidence to call active (listed in the CMS October 2023 snapshot). Needs a state licensing check. October 2026: a CMS inspection-report aggregator lists it; such listings include historical facilities, so it does not show current operation.",
-   "value": "unknown"
+   "method": "rule-based",
+   "note": "Active by rule: listed on the Wyoming Department of Health licensing directory (November 2025). A licensing roster, not an observation of operations.",
+   "value": "active",
+   "checked": "2026-12-12",
+   "changedFrom": {
+    "value": "unknown",
+    "checked": "2026-10-17",
+    "method": "search-extract",
+    "edition": "v4.0.0 (data 2026.10.17.1)"
+   }
   },
   "serviceType": {
    "evidence": [

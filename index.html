@@ -19,13 +19,13 @@
     "@context": "https://schema.org",
     "@type": "Dataset",
     "name": "Regional Hospital Stroke Capabilities (WWAMI)",
-    "description": "Public-source reference dataset: 262 facility records (WA 97, AK 24, ID 47, MT 63, WY 31): 166 in the adult emergency-stroke analysis set, 9 excluded with a documented reason, 87 with eligibility unresolved; 1 not yet located. Stroke capability: 235 assessed, 10 partly assessed, 7 not assessed, 10 with conflicting evidence; 19 with documented 24/7 thrombectomy. 8 receiving centers outside the five states are included as destinations only. Data 2026.12.12.1, evidence review 2026-12-12.",
+    "description": "Public-source reference dataset: 262 facility records (WA 97, AK 24, ID 47, MT 63, WY 31): 203 in the adult emergency-stroke analysis set, 9 excluded with a documented reason, 50 with eligibility unresolved; 1 not yet located. Stroke capability: 235 assessed, 9 partly assessed, 7 not assessed, 11 with conflicting evidence; 20 with documented 24/7 thrombectomy. 8 receiving centers outside the five states are included as destinations only. Data 2026.12.12.2, evidence review 2026-12-12.",
     "url": "https://rkalani1.github.io/telestroke-expansion-map/",
     "sameAs": "https://github.com/rkalani1/telestroke-expansion-map",
     "license": "https://opensource.org/licenses/MIT",
     "isAccessibleForFree": true,
-    "version": "4.1.1",
-    "dateModified": "2026-10-17",
+    "version": "4.2.0",
+    "dateModified": "2026-12-12",
     "spatialCoverage": "Washington, Alaska, Idaho, Montana, Wyoming (United States)",
     "distribution": [{
       "@type": "DataDownload",
@@ -40,10 +40,10 @@
        and a blocked leaflet.js would leave the map blank. No web fonts and no
        other third-party scripts are loaded. See vendor/leaflet/README.md. -->
   <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
-  <link rel="stylesheet" href="app.css?v=4.1.1">
+  <link rel="stylesheet" href="app.css?v=4.2.0">
   <script defer src="vendor/leaflet/leaflet.js"></script>
-  <script defer src="core.js?v=4.1.1"></script>
-  <script defer src="app.js?v=4.1.1"></script>
+  <script defer src="core.js?v=4.2.0"></script>
+  <script defer src="app.js?v=4.2.0"></script>
 </head>
 <body>
   <a class="skip-link" href="#search">Skip to hospital search</a>
@@ -122,7 +122,7 @@
                   <button type="button" class="chip" data-tier="none" aria-pressed="false"><span class="swatch sw-NONE" aria-hidden="true"></span>None found <span class="count"></span></button>
                   <button type="button" class="chip" data-tier="partial" aria-pressed="false"><span class="swatch sw-PARTIAL" aria-hidden="true"></span>Partly assessed, no tier yet <span class="count"></span></button>
                   <button type="button" class="chip" data-tier="unassessed" aria-pressed="false"><span class="swatch sw-UNASSESSED" aria-hidden="true"></span>Not assessed <span class="count"></span></button>
-                  <button type="button" class="chip" data-tier="conflicting" aria-pressed="false"><span class="swatch sw-CONFLICT" aria-hidden="true"></span>Conflicting <span class="count"></span></button>
+                  <button type="button" class="chip" data-tier="conflicting" aria-pressed="false"><span class="swatch sw-CONFLICT" aria-hidden="true"></span>Conflicting, no tier <span class="count"></span></button>
                 </div>
                 <label class="check"><input type="checkbox" id="f-evt"> Documented 24/7 thrombectomy (EVT) <span class="count" data-count="evt"></span></label>
                 <p class="hint">Counts are five-state records within the current scope and other filters; neighboring-state destinations are counted apart. EVT overlaps the tiers: a PSC can document 24/7 EVT.</p>

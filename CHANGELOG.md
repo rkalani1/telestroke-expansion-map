@@ -2,6 +2,24 @@
 
 All notable changes to the Regional Hospital Stroke Capabilities reference.
 
+## [4.2.0] - 2026-12-12
+
+Data update and app fixes from a multi-agent review of every Washington, Montana, Wyoming, Idaho and Alaska record against current state rosters and operator pages, and a hands-on usability review at nine screen sizes. At release: 262 facility records (WA 97, AK 24, ID 47, MT 63, WY 31): 203 in the adult emergency-stroke analysis set, 9 excluded with a documented reason, 50 with eligibility unresolved; 1 not yet located. Stroke capability: 235 assessed, 9 partly assessed, 7 not assessed, 11 with conflicting evidence; 20 with documented 24/7 thrombectomy.
+
+### Data
+- **Status from current state rosters:** 31 hospitals whose status was unknown are now active by rule, listed on the Wyoming licensing directory (November 2025; 10), the Montana DPHHS trauma facilities roster (November 2025; 17) or the Idaho TSE roster (updated 2026-11-25; 4). Most are Critical Access Hospitals with an inferred 24/7 emergency department, so the analysis set grows from 166 to 203.
+- **Idaho TSE criteria read directly:** the Standards Manual 2025-1 requires emergency-department personnel trained in acute stroke on site 24/7 at Level II and II+ centers, and 24/7 neuro-interventional coverage at Level II+ (and Level I). Five Idaho Level II/II+ centers now have an inferred 24/7 emergency department; Eastern Idaho Regional Medical Center has documented 24/7 thrombectomy (Level II+ criterion 1.7); Saint Alphonsus Medical Center – Nampa's 24/7 thrombectomy is now *conflicting* (Level II+ rule versus system materials placing interventional call at Boise).
+- **Billings Clinic** and **Mat-Su Regional**: 24/7 emergency departments documented from the hospitals' own pages.
+- **Critical Access conversions:** Memorial Hospital of Sweetwater County (Medicare number 531318, December 2024) and Evanston Regional Hospital (531319, February 2025) are Critical Access Hospitals per the Wyoming licensing directory; the records keep their earlier numbers as identifiers.
+- **Health systems:** Billings Clinic and Logan Health hospitals renamed One Sky Health (November 2026); Overlake joined MultiCare (October 2024); Alaska Native Medical Center transferred to the Alaska Native Tribal Health Consortium (August 2026); St. Joseph Regional Medical Center joined Lifepoint Health (June 2026).
+- Search aliases "UWMC" and "UW Montlake" for UW Medical Center – Montlake.
+
+### App
+- **Detail panel:** the Thrombectomy row is tagged from the EVT claim when EVT is documented and 24/7 coverage is not (it could read "No record found" beside "Documented"); an emergency department inferred from a program rule is labelled *Inferred*, not *Documented*; a documented health system no longer shows *Not assessed*; closed, merged and out-of-region records no longer print a long note as the state-designation value; labels sit above values at every width (the value column was 153 px on tablets).
+- **Map:** the overlapping-markers chooser opens clear of the search card, status bar and legend, and lists the same hospitals the stack badge counts; on portrait phones the status bar sits above the map attribution (short landscape screens keep the map space), and the search card height is re-measured after the summary wraps.
+- **Clarity:** an Abbreviations section in Data & methods (CSC, TSC, PSC, ASR, EVT, ELVO, DIDO, JC, DNV, CAH, REH, ECS, TSE, P1–P3); "Conflicting, no tier" filter chip with a diamond swatch; 12 px minimum for tags, legend headings and tie markers; closed campuses no longer show a transfer scenario; keyboard focus follows the selected tab; a plain browser print shows the map without its on-screen controls; on 320 px phones the detail actions scroll in one row.
+- Methodology header and JSON-LD date now match the release.
+
 ## [4.1.1] - 2026-12-12
 
 Layout and touch fixes from a review at eight screen sizes (320 px phone to 1920 px desktop, phone landscape, tablet portrait and landscape). Data unchanged (2026.12.12.1); no console errors or automated accessibility violations were found at any size.
