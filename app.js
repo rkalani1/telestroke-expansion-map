@@ -296,7 +296,7 @@ function stateLabel(h) {
     const lvl = `${s.system} Level ${s.level}`;
     return s.status && s.status !== 'designated' ? `${lvl} (${s.status})` : lvl;
   }
-  if (st === 'not-applicable') return s.note || 'No state stroke-designation program identified for this state';
+  if (st === 'not-applicable') return isOOR(h) ? 'Not recorded for out-of-region destinations' : 'Not applicable' + closedNote(h);
   // Wyoming designation requires national accreditation and has no public
   // roster: its no-record-found is inferred from the national claim, not read off a roster.
   if (st === 'no-record-found' && s.method === 'regulatory-inference') return `None found (inferred from the ${s.system || 'state'} rule; see the note — no roster was available)`;
@@ -786,6 +786,7 @@ function renderStatus() {
   appendAll(summary, [el('strong', { text: String(shown - nb) }), ` of ${total} records${nb ? ` + ${nb} neighboring-state destination${nb === 1 ? '' : 's'}` : ''} · ${scopeLabel()}`,
     C.tokenize(S.ui.q).length && fparts.length ? ` (${fparts.join(', ')})` : '',
     unloc ? ` · ${unloc} without a map location` : '']);
+  if (S.booted) requestAnimationFrame(measureSheetTop);
   const toggle = $('#sheet-toggle');
   if (toggle) toggle.textContent = document.body.classList.contains('sheet-open') ? 'Show map' : `Show list (${shown})`;
   const ms = $('#map-status');
@@ -1108,7 +1109,7 @@ function computeOffsets(records) {
 // Markers that sit on, or nearly on, each other at the current zoom get a
 // count badge on the one drawn on top, so a marker hiding others says so; a
 // click there opens the chooser. Recomputed after every render and zoom.
-const STACK_PX = 10;
+const STACK_PX = 13;
 function renderStackBadges() {
   if (!S.map) return;
   if (!S.badgeLayer) S.badgeLayer = L.layerGroup().addTo(S.map);
@@ -1238,7 +1239,7 @@ function onMarkerClick(h, e) {
       const off = S.offsets.get(id) || [0, 0];
       const dx = p.x + off[0] - (at.x + own[0]);
       const dy = p.y + off[1] - (at.y + own[1]);
-      if (dx * dx + dy * dy <= 13 * 13) near.push(S.byId.get(id));
+      if (dx * dx + dy * dy <= STACK_PX * STACK_PX) near.push(S.byId.get(id));
     }
     if (near.length > 1) { openChooser(near, mk => mk, e.latlng); return; }
   }
@@ -1253,7 +1254,9 @@ function openChooser(records, _unused, latlng) {
       svgEl(glyphSvg(glyphModel(h, { forList: true }))), el('span', { text: h.name }),
     ])),
   ]);
-  const pop = L.popup({ maxWidth: 320, autoPan: true }).setLatLng(latlng).setContent(box).openOn(S.map);
+  const pad = mapPadding();
+  for (const [, mk] of S.markers) if (mk.isTooltipOpen && mk.isTooltipOpen()) mk.closeTooltip();
+  const pop = L.popup({ maxWidth: 320, autoPan: true, autoPanPaddingTopLeft: pad.tl, autoPanPaddingBottomRight: pad.br }).setLatLng(latlng).setContent(box).openOn(S.map);
   setTimeout(() => { const b = box.querySelector('button'); if (b) b.focus(); }, 0);
   pop.on('remove', () => {});
 }
@@ -1581,7 +1584,7 @@ function fitConnections(closeOnMobile) {
   fitPoints(pts, 11, setShort);
 }
 
-function claimRow(label, valueNodes, claim, extra) {
+function claimRow(label, valueNodes, claim, extra, tag) {
   const st = claim ? stOf(claim) : null;
   const meta = [];
   if (claim) {
@@ -1594,7 +1597,8 @@ function claimRow(label, valueNodes, claim, extra) {
   return el('div', { class: 'claim' }, [
     el('dt', { text: label }),
     el('dd', null, [
-      st && claim.state !== undefined ? el('span', { class: 'state-tag st-' + st, text: C.CLAIM_LABELS[st] }) : null,
+      tag ? el('span', { class: 'state-tag st-' + tag.cls, text: tag.text })
+        : st && claim.state !== undefined ? el('span', { class: 'state-tag st-' + st, text: C.CLAIM_LABELS[st] }) : null,
       el('span', { class: 'c-value' }, valueNodes),
       extra ? el('div', { class: 'c-meta', text: extra }) : null,
       claim && claim.note ? el('div', { class: 'c-meta', text: claim.note }) : null,
@@ -1644,8 +1648,12 @@ function renderDetail() {
   const dl = el('dl', { class: 'claims' });
   dl.appendChild(claimRow('National certification', nationalLabel(h), h.national));
   dl.appendChild(claimRow('State designation', stateLabel(h), h.stateDesignation));
-  dl.appendChild(claimRow('Thrombectomy (EVT)', evtLabel(h), h.evt247 && stOf(h.evt247) !== 'unknown' ? h.evt247 : h.evt,
-    h.evt247 && h.evt247.basis ? 'Basis for 24/7: ' + h.evt247.basis : null));
+  // The tag follows the 24/7 claim only when that claim is documented or EVT itself is not:
+  // a documented EVT with 24/7 not found must never read as "no thrombectomy".
+  const evtOnly = h.evt && stOf(h.evt) === 'affirmative' && !(h.evt247 && stOf(h.evt247) === 'affirmative');
+  dl.appendChild(claimRow('Thrombectomy (EVT)', evtLabel(h), evtOnly ? h.evt : h.evt247 && stOf(h.evt247) !== 'unknown' ? h.evt247 : h.evt,
+    evtOnly ? ['24/7 coverage: ' + C.CLAIM_LABELS[stOf(h.evt247)], h.evt247 && h.evt247.note].filter(Boolean).join(' · ')
+      : h.evt247 && h.evt247.basis ? 'Basis for 24/7: ' + h.evt247.basis : null));
   const tier = tierOf(h);
   // Without a tier, the same words as the list badge and the comparison (tierText).
   dl.appendChild(claimRow('Tier shown on map', tier ? `${tier} — ${C.TIER_NAMES[tier]}` : isOOR(h) ? 'None shown (destination only)' : tierText(h), null,
@@ -1654,7 +1662,8 @@ function renderDetail() {
   body.appendChild(capSec);
 
   // 3. Access
-  if (!isOOR(h)) body.appendChild(renderAccessSection(h));
+  const gone = h.status && ['closed', 'merged'].includes(h.status.value);
+  if (!isOOR(h) && !gone) body.appendChild(renderAccessSection(h));
 
   // 4. Identity and campus
   const idSec = el('section', { class: 'd-section', 'aria-labelledby': 'd-id' }, [el('h3', { id: 'd-id', text: 'Identity and campus' })]);
@@ -1670,13 +1679,16 @@ function renderDetail() {
       loc.conflict ? `A second source puts it at ${loc.conflict.lat.toFixed(4)}, ${loc.conflict.lng.toFixed(4)} (${loc.conflict.distanceMi} mi away).` : null,
       h.derived.cityDistanceMi != null ? `${h.derived.cityDistanceMi} mi from the centre of ${addr.city}.` : null].filter(Boolean).join(' · ') : null));
   if (!isOOR(h)) {
-    idl.appendChild(claimRow('Emergency department', h.ed ? (stOf(h.ed) === 'affirmative' ? 'Documented: ' + (h.ed.scope || '24/7 general ED') : C.CLAIM_LABELS[stOf(h.ed)]) : '—', h.ed));
+    const edInferred = h.ed && stOf(h.ed) === 'affirmative' && h.ed.method === 'regulatory-inference';
+    idl.appendChild(claimRow('Emergency department', h.ed ? (stOf(h.ed) === 'affirmative' ? (edInferred ? 'Inferred: ' : 'Documented: ') + (h.ed.scope || '24/7 general ED') : C.CLAIM_LABELS[stOf(h.ed)]) : '—', h.ed, null,
+      edInferred ? { cls: 'affirmative', text: 'Inferred (program requirement)' } : null));
     idl.appendChild(claimRow('Population served', valueClaimText(h.population, { 'all-ages': 'All ages', adult: 'Adults', pediatric: 'Pediatric' }), h.population));
     idl.appendChild(claimRow('Service type', valueClaimText(h.serviceType, { 'general-acute': 'General acute care', 'specialty-surgical': 'Specialty surgical', 'specialty-cancer': 'Specialty cancer', 'specialty-other': 'Specialty', 'rural-emergency-hospital': 'Rural Emergency Hospital' }), h.serviceType));
     idl.appendChild(claimRow('Critical Access Hospital', stOf(h.cah) === 'affirmative' ? 'Yes' : stOf(h.cah) === 'negative' ? 'No' : C.CLAIM_LABELS[stOf(h.cah)], h.cah));
     idl.appendChild(claimRow('Ownership / governance', valueClaimText(h.governance, { nonprofit: 'Nonprofit', proprietary: 'Proprietary', 'government-local': 'Local government / hospital district', 'government-state': 'State government', 'federal-ihs': 'Indian Health Service (federal)', tribal: 'Tribal', 'military-dod': 'Military (DoD)', 'veterans-affairs': 'Veterans Affairs' }), h.governance));
     idl.appendChild(claimRow('Health system', h.system && h.system.value ? h.system.value : h.system && h.system.state === 'independent' ? 'Independent' : 'Not documented', h.system,
-      'Public affiliation only — it does not establish telestroke, referral or contract relationships.'));
+      'Public affiliation only — it does not establish telestroke, referral or contract relationships.',
+      h.system && ['affiliated', 'independent'].includes(h.system.state) ? { cls: 'affirmative', text: 'Documented' } : null));
     const ccn = h.ccn || {};
     idl.appendChild(claimRow('CMS Certification Number', ccn.value ? ccn.value + (ccn.relation === 'shared' ? ' (shared with another campus)' : '') : ccn.relation === 'none' ? 'None (not a Medicare-certified provider)' : 'Unknown', null,
       [ccn.note, ccn.correctedFrom ? 'Corrected from ' + ccn.correctedFrom : null,
@@ -1969,7 +1981,7 @@ function clearPreset() {
 }
 
 const TRANSPORT_FIELDS = [
-  ['didoMin', 'DIDO at sending hospital (min)'], ['roadFactor', 'Road / straight-line factor'], ['groundMph', 'Ground speed (mph)'],
+  ['didoMin', 'DIDO (door-in-door-out) at sending hospital (min)'], ['roadFactor', 'Road / straight-line factor'], ['groundMph', 'Ground speed (mph)'],
   ['groundHandoffMin', 'Ground handover at arrival (min)'],
   ['rotorMph', 'Rotor-wing speed (mph)'], ['rotorHandoffMin', 'Rotor-wing lift-off, pad and handover (min)'], ['rotorMaxMi', 'Rotor-wing range (mi)'],
   ['fixedMph', 'Fixed-wing speed (mph)'], ['fixedGroundLegsMin', 'Fixed-wing ground legs to and from airports (min)'], ['fixedHandoffMin', 'Fixed-wing taxi, loading and handover (min)'],
@@ -2586,6 +2598,13 @@ function buildMethods() {
   const ul = items => el('ul', null, items.map(t => el('li', { text: t })));
   appendAll(body, [
     p('A public-source reference and planning tool. It is not an official product of any health department or accreditor, not a clinical decision aid, and not dispatch or patient-routing guidance. It does not represent institutional approval, affiliation, referral agreements or real-time availability.'),
+    h2('Abbreviations'), ul([
+      'CSC — Comprehensive Stroke Center; TSC — Thrombectomy-Capable Stroke Center; PSC — Primary Stroke Center; ASR — Acute Stroke Ready hospital.',
+      'EVT — endovascular thrombectomy; ELVO — emergent large-vessel occlusion; DIDO — door-in-door-out time at the sending hospital.',
+      'JC — The Joint Commission; DNV — DNV Healthcare (certifiers). CAH — Critical Access Hospital; REH — Rural Emergency Hospital.',
+      'ECS — Washington Emergency Cardiac and Stroke system (state stroke levels I–III, shown as LI–LIII); TSE — Idaho Time Sensitive Emergency system (levels I, II+, II, III).',
+      'P1, P2, P3 — priority of an open verification item (P1 most important).',
+    ]),
     h2('What the dates mean'), ul(Object.entries(m.date_semantics).map(([k, v]) => `${k}: ${v}`)),
     h2('Scope'), p(m.scope),
     h2('Adult emergency-stroke analysis set'), ul([m.eligibility_rule.eligible, 'Excluded: ' + m.eligibility_rule.excluded, 'Unknown: ' + m.eligibility_rule.unknown, m.eligibility_rule.note]),
@@ -3231,7 +3250,7 @@ function switchView(view, opts) {
   // A switch can hide or make inert what had focus (the phone detail sheet put
   // away by a shortcut, the map under a sheet): focus the active tab instead.
   const ae = document.activeElement;
-  if (S.booted && (!ae || ae === document.body || !ae.getClientRects().length || ae.closest('[inert]'))) $('#tab-' + view).focus({ preventScroll: true });
+  if (S.booted && (!ae || ae === document.body || !ae.getClientRects().length || ae.closest('[inert]') || ae.closest('#view-tabs'))) $('#tab-' + view).focus({ preventScroll: true });
   scheduleUrlSave();
   if (opts && opts.focus) requestAnimationFrame(() => { const n = $(opts.focus); if (n) n.focus(); });
 }

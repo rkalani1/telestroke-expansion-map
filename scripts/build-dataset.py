@@ -293,6 +293,8 @@ def tier_class(r, tier, cap):
 ED_RULE_SOURCES = (
     ('ecfr-42-cfr-485-618', 'Critical Access Hospital conditions of participation (42 CFR 485.618)'),
     ('wa-doh-ecs-stroke-level2-application', 'Washington stroke Level II designation criteria'),
+    ('idaho-tse-standards-stroke-level-ii-2025', 'Idaho TSE stroke Level II designation criteria'),
+    ('idaho-tse-standards-stroke-level-ii-plus-2025', 'Idaho TSE stroke Level II+ designation criteria'),
     ('ecfr-42-cfr-485-528', 'Rural Emergency Hospital conditions of participation (42 CFR 485.528(a))'),
 )
 
@@ -623,6 +625,11 @@ def audit_outcome(name, c):
     # earlier step of this review (always so on a record the previous edition did not
     # contain) records no previous-edition value, so the documented value is established.
     if prev.get('edition') == EARLIER_STEP:
+        return 'established'
+    # A value documented in release 4.0.0 and updated since (a rename, an ownership
+    # change) is an update to this review's own value, not a correction of the
+    # previous edition: established from the new source.
+    if prev.get('edition') == 'v4.0.0 (data 2026.10.17.1)':
         return 'established'
     if name == 'address' and not before[0] and before[1] == after[1]:
         return 'established'   # a street added to the town already recorded

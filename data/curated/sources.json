@@ -7423,5 +7423,137 @@
   "accessed": "2026-12-12",
   "access": "search-extract",
   "note": "Observed through a web-search extract; the page was not opened directly."
+ },
+ "idaho-tse-standards-stroke-level-ii-2025": {
+  "type": "government",
+  "title": "Idaho TSE Standards Manual 2025-1, Appendix C: Level II Stroke Center criteria",
+  "publisher": "Idaho Time Sensitive Emergency System (Idaho EMS)",
+  "url": "https://ems.idaho.gov/wp-content/uploads/2026/07/Stroke-Level-II-2025.pdf",
+  "published": null,
+  "effective": null,
+  "accessed": "2026-12-12",
+  "access": "direct",
+  "note": "PDF read directly. Criterion 1.5: clinical Emergency Department personnel trained in diagnosing and treating acute stroke on-site 24/7."
+ },
+ "idaho-tse-standards-stroke-level-ii-plus-2025": {
+  "type": "government",
+  "title": "Idaho TSE Standards Manual 2025-1, Appendix C: Level II+ (thrombectomy-capable) Stroke Center criteria",
+  "publisher": "Idaho Time Sensitive Emergency System (Idaho EMS)",
+  "url": "https://ems.idaho.gov/wp-content/uploads/2026/07/Stroke-Level-II-2025-1.pdf",
+  "published": null,
+  "effective": null,
+  "accessed": "2026-12-12",
+  "access": "direct",
+  "note": "PDF read directly. Criterion 1.7: neuro-interventional physicians available 24/7, contracted to be on site within 30 minutes; criterion 1.11: Emergency Department personnel trained in acute stroke on-site 24/7."
+ },
+ "idaho-tse-roster-2026-11-25": {
+  "type": "issuer-registry",
+  "title": "Idaho TSE System — Facility Designations (roster last updated 2026-11-25)",
+  "publisher": "Idaho Time Sensitive Emergency System (Idaho EMS)",
+  "url": "https://ems.idaho.gov/idaho-tse-system/tse-facility-designations/",
+  "published": null,
+  "effective": "2026-11-25",
+  "accessed": "2026-12-12",
+  "access": "direct",
+  "note": "Page read directly 2026-12-12; trauma, stroke and STEMI columns by region."
+ },
+ "wdh-hls-facility-directory-2025-2026": {
+  "type": "government",
+  "title": "Wyoming Department of Health, Healthcare Licensing and Surveys — Healthcare Facility Directory 2025–2026",
+  "publisher": "Wyoming Department of Health",
+  "url": "https://health.wyo.gov/wp-content/uploads/2025/11/2025-2026-Facility-Directory.pdf",
+  "published": "2025-11-24",
+  "effective": null,
+  "accessed": "2026-12-12",
+  "access": "direct",
+  "note": "PDF read directly; the state licensing roster with facility type (hospital or CAH), beds and Medicare number."
+ },
+ "mt-dphhs-designated-trauma-facilities-2025-11": {
+  "type": "government",
+  "title": "Montana Designated Trauma Facilities (DPHHS EMS & Trauma Systems), November 2025",
+  "publisher": "Montana DPHHS",
+  "url": "https://dphhs.mt.gov/assets/publichealth/EMSTS/Trauma/MTDesignatedFacilityListNov2025.pdf",
+  "published": "2025-11",
+  "effective": null,
+  "accessed": "2026-12-12",
+  "access": "direct",
+  "note": "PDF read directly; lists each facility by name and town, designated or Not Designated."
+ },
+ "billingsclinic-holiday-hours-2025": {
+  "type": "official-facility",
+  "title": "Billings Clinic Holiday Hours – 2025",
+  "publisher": "Billings Clinic",
+  "url": "https://www.billingsclinic.com/holiday-hours/",
+  "published": "2025-11",
+  "effective": null,
+  "accessed": "2026-12-12",
+  "access": "direct",
+  "note": "Page read 2026-12-12 through a page reader."
+ },
+ "matsuregional-emergency-department": {
+  "type": "official-facility",
+  "title": "Emergency Department — Mat-Su Regional Medical Center",
+  "publisher": "Mat-Su Regional Medical Center",
+  "url": "https://www.matsuregional.com/emergency-department",
+  "published": null,
+  "effective": null,
+  "accessed": "2026-12-12",
+  "access": "direct",
+  "note": "Page read directly."
+ },
+ "evanstonregional-cah-designation-2025": {
+  "type": "official-facility",
+  "title": "Evanston Regional Hospital Achieves Critical Access Hospital Designation",
+  "publisher": "Evanston Regional Hospital",
+  "url": "https://evanstonregionalhospital.com/evanston-regional-hospital-achieves-critical-access-hospital-designation-enhancing-healthcare-access-in-uinta-county",
+  "published": "2025-05",
+  "effective": null,
+  "accessed": "2026-12-12",
+  "access": "direct",
+  "note": "Page read directly."
+ },
+ "overlake-multicare-affiliation-2024": {
+  "type": "official-facility",
+  "title": "Overlake and MultiCare Health System Finalize Affiliation",
+  "publisher": "Overlake Medical Center & Clinics",
+  "url": "https://www.overlakehospital.org/news/2024-10/overlake-medical-center-clinics-and-multicare-health-system-finalize-affiliation",
+  "published": "2024-10-01",
+  "effective": null,
+  "accessed": "2026-12-12",
+  "access": "direct",
+  "note": "Page read directly."
+ },
+ "alaskapublic-anmc-tribal-ownership-2026": {
+  "type": "news",
+  "title": "Federal government transfers ANMC to tribal ownership",
+  "publisher": "Alaska Public Media",
+  "url": "https://alaskapublic.org/news/health/2026-09-04/federal-government-transfers-anmc-to-tribal-ownership-after-decades-long-advocacy",
+  "published": "2026-09-04",
+  "effective": null,
+  "accessed": "2026-12-12",
+  "access": "direct",
+  "note": "Page read directly."
+ },
+ "sjrmc-joins-lifepoint-2026": {
+  "type": "official-facility",
+  "title": "St. Joseph Regional Medical Center Joins Lifepoint Health",
+  "publisher": "St. Joseph Regional Medical Center",
+  "url": "https://www.sjrmc.org/news/2026/06/02/st-joseph-regional-joins-lifepoint-health",
+  "published": "2026-06-02",
+  "effective": null,
+  "accessed": "2026-12-12",
+  "access": "direct",
+  "note": "Page read directly."
+ },
+ "logan-one-sky-health-2026": {
+  "type": "official-facility",
+  "title": "Billings Clinic – Logan Health Becomes One Sky Health",
+  "publisher": "One Sky Health (formerly Logan Health)",
+  "url": "https://www.logan.org/billings-clinic-logan-health-becomes-one-sky-health/",
+  "published": "2026-11-10",
+  "effective": null,
+  "accessed": "2026-12-12",
+  "access": "direct",
+  "note": "Page read directly."
  }
 }
