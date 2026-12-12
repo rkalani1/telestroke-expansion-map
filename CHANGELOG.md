@@ -16,7 +16,7 @@ Data update and app fixes from a multi-agent review of every Washington, Montana
 
 ### App
 - **Detail panel:** the Thrombectomy row is tagged from the EVT claim when EVT is documented and 24/7 coverage is not (it could read "No record found" beside "Documented"); an emergency department inferred from a program rule is labelled *Inferred*, not *Documented*; a documented health system no longer shows *Not assessed*; closed, merged and out-of-region records no longer print a long note as the state-designation value; labels sit above values at every width (the value column was 153 px on tablets).
-- **Map:** the overlapping-markers chooser opens clear of the search card, status bar and legend, and lists the same hospitals the stack badge counts; on phones the status bar sits above the map attribution, and the search card height is re-measured after the summary wraps.
+- **Map:** the overlapping-markers chooser opens clear of the search card, status bar and legend, and lists the same hospitals the stack badge counts; on portrait phones the status bar sits above the map attribution (short landscape screens keep the map space), and the search card height is re-measured after the summary wraps.
 - **Clarity:** an Abbreviations section in Data & methods (CSC, TSC, PSC, ASR, EVT, ELVO, DIDO, JC, DNV, CAH, REH, ECS, TSE, P1–P3); "Conflicting, no tier" filter chip with a diamond swatch; 12 px minimum for tags, legend headings and tie markers; closed campuses no longer show a transfer scenario; keyboard focus follows the selected tab; a plain browser print shows the map without its on-screen controls; on 320 px phones the detail actions scroll in one row.
 - Methodology header and JSON-LD date now match the release.
 

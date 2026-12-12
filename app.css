@@ -737,12 +737,11 @@ table.scenario { font-size: var(--fs-xs); }
   body.sheet-open #panel-explore .panel-body, body.sheet-open #panel-compare .panel-body, body.sheet-open #panel-data .panel-body { display: grid; }
   /* Phone map chrome: jump control under the search bar, status along the
      bottom edge clear of the zoom buttons, legend above the status. */
-  /* Clear of the map attribution line along the bottom edge. */
-  .map-status { top: auto; bottom: calc(var(--sp-2) + 18px); left: var(--sp-2); right: 52px; max-width: none; padding: 4px 8px; }
+  .map-status { top: auto; bottom: var(--sp-2); left: var(--sp-2); right: 52px; max-width: none; padding: 4px 8px; }
   .map-jump { top: calc(var(--sheet-top, 132px) + 4px); right: var(--sp-2); }
   .jump-select { width: 132px; }
   /* The status bar wraps on narrow screens: its measured height (--status-h, app.js) places the legend. */
-  .legend { left: var(--sp-2); right: auto; bottom: calc(var(--sp-2) + 18px + var(--status-h, 56px) + 6px); width: min(260px, calc(100% - 72px));
+  .legend { left: var(--sp-2); right: auto; bottom: calc(var(--sp-2) + var(--status-lift, 0px) + var(--status-h, 56px) + 6px); width: min(260px, calc(100% - 72px));
     /* Never shorter than its own toggle, even when a tall status bar leaves little room. */
     min-height: 46px;
     max-height: max(46px, min(42%, calc(100% - var(--sheet-top, 132px) - var(--status-h, 56px) - 6px - 2 * var(--sp-2)))); }
@@ -755,6 +754,13 @@ table.scenario { font-size: var(--fs-xs); }
   .dlg, .dlg-wide { width: 100vw; max-width: 100vw; max-height: 100dvh; height: 100dvh; border-radius: 0; margin: 0; }
   .toasts { left: var(--sp-3); right: var(--sp-3); bottom: calc(var(--tabs-h) + var(--sp-3)); justify-items: stretch; }
   .result { padding: 10px var(--sp-3); }
+}
+
+/* Portrait phones: lift the status bar clear of the map attribution line (short
+   landscape screens keep the map space instead). */
+@media (max-width: 767px) and (min-height: 481px) {
+  :root { --status-lift: 18px; }
+  .map-status { bottom: calc(var(--sp-2) + var(--status-lift)); }
 }
 
 /* Short landscape phones: keep the sheet usable. */
