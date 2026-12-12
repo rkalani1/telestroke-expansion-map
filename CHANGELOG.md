@@ -2,6 +2,19 @@
 
 All notable changes to the Regional Hospital Stroke Capabilities reference.
 
+## [4.1.0] - 2026-12-12
+
+Emergency-department evidence pass for the certified stroke centers, and two display fixes. Capability claims are unchanged. At release: 262 facility records (WA 97, AK 24, ID 47, MT 63, WY 31): 166 in the adult emergency-stroke analysis set, 9 excluded with a documented reason, 87 with eligibility unresolved; 1 not yet located. Stroke capability: 235 assessed, 10 partly assessed, 7 not assessed, 10 with conflicting evidence; 19 with documented 24/7 thrombectomy. Data 2026.12.12.1, evidence review 2026-12-12.
+
+### Data
+- **24/7 emergency department documented for 24 certified stroke centers** whose `ed` claim was not assessed, so each was badged *eligibility unresolved*: Harborview, UW Medical Center – Montlake, Swedish Cherry Hill, Virginia Mason, MultiCare Tacoma General and Allenmore, St. Joseph (Tacoma), Providence Sacred Heart, PeaceHealth Southwest, Alaska Regional, Providence Alaska, St. Luke's Boise, Meridian and Magic Valley, Saint Alphonsus Boise and Nampa, Portneuf, Kootenai, Providence St. Patrick, Intermountain St. Vincent, Logan Health, Bozeman Health Deaconess, Banner Wyoming and Cheyenne Regional. Each cites the operator's emergency page or, in Washington, the state Department of Health directory listing (data from Washington 211), with the quoted hours, checked 2026-12-12 through a search extract (one query each). The analysis set grows from 142 to 166.
+- **Billings Clinic** stays *not assessed*: no operator or government source in two queries states its emergency department's hours.
+- A value changed after release 4.0.0 records its earlier state under the label `v4.0.0 (data 2026.10.17.1)` (schema and verifier updated).
+
+### App
+- **First map view:** the opening fit now waits for the first render, so the open legend has its full height and the markers are fitted clear of it. Before, at 1024–1366 px wide the legend covered western Washington (about 80 markers under it at 1366 × 900).
+- **View tabs:** on desktop the four tabs size to their labels, so "Compare" no longer breaks mid-word ("Compar|e") at common laptop widths; the phone tab bar keeps equal columns.
+
 ## [4.0.0] - 2026-10-17
 
 Schema 4: claim-level evidence, a rebuilt app and a full census reconciliation. Every material

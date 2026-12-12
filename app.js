@@ -3614,14 +3614,18 @@ async function boot() {
   syncControls();
   // On phones a restored non-Find view is shown as the open sheet, so what it covers is inert.
   switchView(S.ui.view, { sheet: MOBILE_Q.matches && S.ui.view !== 'find' ? true : false });
-  if (mapOk) {
-    if (S.explicit.viewport) S.map.setView([S.ui.view_lat, S.ui.view_lng], S.ui.view_z);
-    // No explicit view: show what the link filters to (a one-state filter fits
-    // that state, Alaska included) before falling back to the contiguous states.
-    else fitTo(S.ui.state !== 'ALL' ? jumpBounds(S.ui.state) : jumpBounds('contig'), 7);
-  }
+  // No explicit view: show what the link filters to (a one-state filter fits
+  // that state, Alaska included) before falling back to the contiguous states.
+  const fitStart = () => fitTo(S.ui.state !== 'ALL' ? jumpBounds(S.ui.state) : jumpBounds('contig'), 7);
+  if (mapOk && S.explicit.viewport) S.map.setView([S.ui.view_lat, S.ui.view_lng], S.ui.view_z);
+  else if (mapOk) fitStart();
   S.booted = true;
   update();
+  // That first fit gives the map a view to render into, but the legend, status
+  // bar and jump menu are still empty, so it cannot keep markers clear of them
+  // (the open legend covered western Washington at 1024-1366 px wide). Without a
+  // selection, fit again once they are drawn; the first render is queued above.
+  if (mapOk && !S.explicit.viewport && !S.ui.selected) requestAnimationFrame(() => { renderLegend(); renderStatus(); fitStart(); });
   if (S.ui.selected) {
     const keepView = !!S.explicit.viewport;
     selectHospital(S.ui.selected, { source: keepView ? 'url-keep-view' : 'url', focusDetail: false });

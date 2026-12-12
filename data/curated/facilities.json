@@ -145,12 +145,25 @@
    }
   },
   "ed": {
-   "evidence": [],
-   "checked": null,
-   "method": null,
-   "note": null,
-   "state": "unknown",
-   "scope": "general emergency department open 24/7"
+   "evidence": [
+    {
+     "src": "providence-locations-ak-alaska-medical-center-em-999c0",
+     "excerpt": "We’re here for you, 24 hours a day, every day of the year.",
+     "kind": "quote",
+     "supports": "Hospital emergency services page: open 24 hours, every day of the year"
+    }
+   ],
+   "checked": "2026-12-12",
+   "method": "search-extract",
+   "note": "Hospital-reported: the hospital’s emergency services page states a general emergency department open 24 hours (one query, December 2026 emergency-department pass; seen through a search extract, the page not opened directly).",
+   "state": "affirmative",
+   "scope": "general emergency department open 24/7",
+   "changedFrom": {
+    "state": "unknown",
+    "checked": null,
+    "method": null,
+    "edition": "v4.0.0 (data 2026.10.17.1)"
+   }
   },
   "governance": {
    "evidence": [
@@ -1303,12 +1316,25 @@
    }
   },
   "ed": {
-   "evidence": [],
-   "checked": null,
-   "method": null,
-   "note": null,
-   "state": "unknown",
-   "scope": "general emergency department open 24/7"
+   "evidence": [
+    {
+     "src": "alaskaregional-specialties-emergency-care-33f95",
+     "excerpt": "Our emergency room (ER) is open 24/7",
+     "kind": "quote",
+     "supports": "Hospital emergency care page: emergency room open 24/7"
+    }
+   ],
+   "checked": "2026-12-12",
+   "method": "search-extract",
+   "note": "Hospital-reported: the hospital’s emergency care page states a general emergency department open 24 hours (one query, December 2026 emergency-department pass; seen through a search extract, the page not opened directly).",
+   "state": "affirmative",
+   "scope": "general emergency department open 24/7",
+   "changedFrom": {
+    "state": "unknown",
+    "checked": null,
+    "method": null,
+    "edition": "v4.0.0 (data 2026.10.17.1)"
+   }
   },
   "governance": {
    "evidence": [
@@ -7103,12 +7129,25 @@
    }
   },
   "ed": {
-   "evidence": [],
-   "checked": null,
-   "method": null,
-   "note": null,
-   "state": "unknown",
-   "scope": "general emergency department open 24/7"
+   "evidence": [
+    {
+     "src": "stlukesonline-en-get-care-locations-emergency-ca-aadd5",
+     "excerpt": "Our emergency care departments are open 24/7",
+     "kind": "quote",
+     "supports": "System emergency care directory: Emergency Care at St. Luke’s Magic Valley, 801 Pole Line Road W., listed as open 24/7"
+    }
+   ],
+   "checked": "2026-12-12",
+   "method": "search-extract",
+   "note": "Hospital-reported: St. Luke’s emergency care directory, which lists the Magic Valley department at 801 Pole Line Road W. states a general emergency department open 24 hours (one query, December 2026 emergency-department pass; seen through a search extract, the page not opened directly).",
+   "state": "affirmative",
+   "scope": "general emergency department open 24/7",
+   "changedFrom": {
+    "state": "unknown",
+    "checked": null,
+    "method": null,
+    "edition": "v4.0.0 (data 2026.10.17.1)"
+   }
   },
   "governance": {
    "evidence": [
@@ -7661,12 +7700,25 @@
    }
   },
   "ed": {
-   "evidence": [],
-   "checked": null,
-   "method": null,
-   "note": null,
-   "state": "unknown",
-   "scope": "general emergency department open 24/7"
+   "evidence": [
+    {
+     "src": "stlukesonline-en-get-care-locations-emergency-ca-0d221",
+     "excerpt": "Open 24 hours a day, 7 days a week",
+     "kind": "quote",
+     "supports": "Emergency care location page for 190 E. Bannock Street: open 24 hours a day, 7 days a week"
+    }
+   ],
+   "checked": "2026-12-12",
+   "method": "search-extract",
+   "note": "Hospital-reported: St. Luke’s emergency care location page states a general emergency department open 24 hours (one query, December 2026 emergency-department pass; seen through a search extract, the page not opened directly).",
+   "state": "affirmative",
+   "scope": "general emergency department open 24/7",
+   "changedFrom": {
+    "state": "unknown",
+    "checked": null,
+    "method": null,
+    "edition": "v4.0.0 (data 2026.10.17.1)"
+   }
   },
   "governance": {
    "evidence": [
@@ -7961,12 +8013,25 @@
    }
   },
   "ed": {
-   "evidence": [],
-   "checked": null,
-   "method": null,
-   "note": null,
-   "state": "unknown",
-   "scope": "general emergency department open 24/7"
+   "evidence": [
+    {
+     "src": "stlukesonline-en-get-care-locations-emergency-ca-14d4a",
+     "excerpt": "Open 24 hours a day, 7 days a week",
+     "kind": "quote",
+     "supports": "Emergency care location page for 520 S. Eagle Road: open 24 hours a day, 7 days a week"
+    }
+   ],
+   "checked": "2026-12-12",
+   "method": "search-extract",
+   "note": "Hospital-reported: St. Luke’s emergency care location page states a general emergency department open 24 hours (one query, December 2026 emergency-department pass; seen through a search extract, the page not opened directly).",
+   "state": "affirmative",
+   "scope": "general emergency department open 24/7",
+   "changedFrom": {
+    "state": "unknown",
+    "checked": null,
+    "method": null,
+    "edition": "v4.0.0 (data 2026.10.17.1)"
+   }
   },
   "governance": {
    "evidence": [
@@ -8250,12 +8315,25 @@
    }
   },
   "ed": {
-   "evidence": [],
-   "checked": null,
-   "method": null,
-   "note": null,
-   "state": "unknown",
-   "scope": "general emergency department open 24/7"
+   "evidence": [
+    {
+     "src": "saintalphonsus-node-6938-8a652",
+     "excerpt": "Open 24 hours",
+     "kind": "quote",
+     "supports": "Emergency department location page for 1055 N. Curtis Rd.: open 24 hours every day listed"
+    }
+   ],
+   "checked": "2026-12-12",
+   "method": "search-extract",
+   "note": "Hospital-reported: the Boise emergency department location page states a general emergency department open 24 hours (one query, December 2026 emergency-department pass; seen through a search extract, the page not opened directly).",
+   "state": "affirmative",
+   "scope": "general emergency department open 24/7",
+   "changedFrom": {
+    "state": "unknown",
+    "checked": null,
+    "method": null,
+    "edition": "v4.0.0 (data 2026.10.17.1)"
+   }
   },
   "governance": {
    "evidence": [
@@ -8538,12 +8616,25 @@
    }
   },
   "ed": {
-   "evidence": [],
-   "checked": null,
-   "method": null,
-   "note": null,
-   "state": "unknown",
-   "scope": "general emergency department open 24/7"
+   "evidence": [
+    {
+     "src": "saintalphonsus-sites-default-files-2025-08-occ-m-b1c5e",
+     "excerpt": "Saint Alphonsus 24-Hour Emergency Departments",
+     "kind": "quote",
+     "supports": "Employer poster (August 2025) listing the Nampa 24-hour emergency department at 4300 E Flamingo Ave."
+    }
+   ],
+   "checked": "2026-12-12",
+   "method": "search-extract",
+   "note": "Hospital-reported: a Saint Alphonsus employer poster (August 2025) that lists the 24-hour emergency department at 4300 E Flamingo Ave. states a general emergency department open 24 hours (one query, December 2026 emergency-department pass; seen through a search extract, the page not opened directly).",
+   "state": "affirmative",
+   "scope": "general emergency department open 24/7",
+   "changedFrom": {
+    "state": "unknown",
+    "checked": null,
+    "method": null,
+    "edition": "v4.0.0 (data 2026.10.17.1)"
+   }
   },
   "governance": {
    "evidence": [
@@ -9700,12 +9791,25 @@
    }
   },
   "ed": {
-   "evidence": [],
-   "checked": null,
-   "method": null,
-   "note": null,
-   "state": "unknown",
-   "scope": "general emergency department open 24/7"
+   "evidence": [
+    {
+     "src": "portneuf-services-emergency-care-67a26",
+     "excerpt": "24 hours a day, 7 days a week, 365 days a year",
+     "kind": "quote",
+     "supports": "Hospital emergency care page: emergency department care 24 hours a day, 7 days a week, 365 days a year"
+    }
+   ],
+   "checked": "2026-12-12",
+   "method": "search-extract",
+   "note": "Hospital-reported: the hospital’s emergency care page states a general emergency department open 24 hours (one query, December 2026 emergency-department pass; seen through a search extract, the page not opened directly).",
+   "state": "affirmative",
+   "scope": "general emergency department open 24/7",
+   "changedFrom": {
+    "state": "unknown",
+    "checked": null,
+    "method": null,
+    "edition": "v4.0.0 (data 2026.10.17.1)"
+   }
   },
   "governance": {
    "evidence": [
@@ -10029,12 +10133,25 @@
    }
   },
   "ed": {
-   "evidence": [],
-   "checked": null,
-   "method": null,
-   "note": null,
-   "state": "unknown",
-   "scope": "general emergency department open 24/7"
+   "evidence": [
+    {
+     "src": "kh-emergency-d1ef8",
+     "excerpt": "24/7 emergency expertise for North Idaho and the Inland Northwest.",
+     "kind": "quote",
+     "supports": "Hospital emergency department page: 24/7 emergency department for patients of all ages"
+    }
+   ],
+   "checked": "2026-12-12",
+   "method": "search-extract",
+   "note": "Hospital-reported: the hospital’s emergency department page states a general emergency department open 24 hours (one query, December 2026 emergency-department pass; seen through a search extract, the page not opened directly).",
+   "state": "affirmative",
+   "scope": "general emergency department open 24/7",
+   "changedFrom": {
+    "state": "unknown",
+    "checked": null,
+    "method": null,
+    "edition": "v4.0.0 (data 2026.10.17.1)"
+   }
   },
   "governance": {
    "evidence": [
@@ -21342,12 +21459,25 @@
    }
   },
   "ed": {
-   "evidence": [],
-   "checked": null,
-   "method": null,
-   "note": null,
-   "state": "unknown",
-   "scope": "general emergency department open 24/7"
+   "evidence": [
+    {
+     "src": "providence-locations-mt-st-patrick-hospital-emer-9f114",
+     "excerpt": "Open 24 hours a day, 7 days a week",
+     "kind": "quote",
+     "supports": "Hospital emergency department page: open 24 hours a day, 7 days a week"
+    }
+   ],
+   "checked": "2026-12-12",
+   "method": "search-extract",
+   "note": "Hospital-reported: the hospital’s emergency department page states a general emergency department open 24 hours (one query, December 2026 emergency-department pass; seen through a search extract, the page not opened directly).",
+   "state": "affirmative",
+   "scope": "general emergency department open 24/7",
+   "changedFrom": {
+    "state": "unknown",
+    "checked": null,
+    "method": null,
+    "edition": "v4.0.0 (data 2026.10.17.1)"
+   }
   },
   "governance": {
    "evidence": [
@@ -22514,12 +22644,25 @@
    }
   },
   "ed": {
-   "evidence": [],
-   "checked": null,
-   "method": null,
-   "note": null,
-   "state": "unknown",
-   "scope": "general emergency department open 24/7"
+   "evidence": [
+    {
+     "src": "intermountainhealthcare-locations-intermountain-db7f6",
+     "excerpt": "Intermountain provides emergency services 24/7.",
+     "kind": "quote",
+     "supports": "Hospital emergency and trauma page: emergency services 24/7"
+    }
+   ],
+   "checked": "2026-12-12",
+   "method": "search-extract",
+   "note": "Hospital-reported: the hospital’s emergency and trauma page states a general emergency department open 24 hours (one query, December 2026 emergency-department pass; seen through a search extract, the page not opened directly).",
+   "state": "affirmative",
+   "scope": "general emergency department open 24/7",
+   "changedFrom": {
+    "state": "unknown",
+    "checked": null,
+    "method": null,
+    "edition": "v4.0.0 (data 2026.10.17.1)"
+   }
   },
   "governance": {
    "evidence": [
@@ -22830,12 +22973,25 @@
    }
   },
   "ed": {
-   "evidence": [],
-   "checked": null,
-   "method": null,
-   "note": null,
-   "state": "unknown",
-   "scope": "general emergency department open 24/7"
+   "evidence": [
+    {
+     "src": "logan-services-emergency-services-66a01",
+     "excerpt": "We have a board-certified emergency room physician on 24/7.",
+     "kind": "quote",
+     "supports": "Emergency services page naming the Logan Health Medical Center emergency department: board-certified emergency physician on 24/7"
+    }
+   ],
+   "checked": "2026-12-12",
+   "method": "search-extract",
+   "note": "Hospital-reported: the Logan Health emergency services page (it names the Logan Health Medical Center emergency department) states a general emergency department open 24 hours (one query, December 2026 emergency-department pass; seen through a search extract, the page not opened directly).",
+   "state": "affirmative",
+   "scope": "general emergency department open 24/7",
+   "changedFrom": {
+    "state": "unknown",
+    "checked": null,
+    "method": null,
+    "edition": "v4.0.0 (data 2026.10.17.1)"
+   }
   },
   "governance": {
    "evidence": [
@@ -23126,12 +23282,25 @@
    }
   },
   "ed": {
-   "evidence": [],
-   "checked": null,
-   "method": null,
-   "note": null,
-   "state": "unknown",
-   "scope": "general emergency department open 24/7"
+   "evidence": [
+    {
+     "src": "bozemanhealth-services-emergency-and-trauma-care-620dc",
+     "excerpt": "Our emergency departments are always open",
+     "kind": "quote",
+     "supports": "Emergency and trauma page: the system’s two full-service emergency departments, including Deaconess Regional Medical Center, staffed 24/7/365"
+    }
+   ],
+   "checked": "2026-12-12",
+   "method": "search-extract",
+   "note": "Hospital-reported: the Bozeman Health emergency and trauma page (Deaconess Regional Medical Center is one of its two emergency departments) states a general emergency department open 24 hours (one query, December 2026 emergency-department pass; seen through a search extract, the page not opened directly).",
+   "state": "affirmative",
+   "scope": "general emergency department open 24/7",
+   "changedFrom": {
+    "state": "unknown",
+    "checked": null,
+    "method": null,
+    "edition": "v4.0.0 (data 2026.10.17.1)"
+   }
   },
   "governance": {
    "evidence": [
@@ -40995,12 +41164,25 @@
    }
   },
   "ed": {
-   "evidence": [],
-   "checked": null,
-   "method": null,
-   "note": null,
-   "state": "unknown",
-   "scope": "general emergency department open 24/7"
+   "evidence": [
+    {
+     "src": "vmfh-our-hospitals-virginia-mason-medical-center-4d3f6",
+     "excerpt": "open 24 hours a day",
+     "kind": "quote",
+     "supports": "Hospital visitor page: the Emergency Services department doors are open 24 hours a day"
+    }
+   ],
+   "checked": "2026-12-12",
+   "method": "search-extract",
+   "note": "Hospital-reported: the hospital’s visitor page (the Emergency Services doors at Spring Street and Terry Avenue are open 24 hours a day) states a general emergency department open 24 hours (one query, December 2026 emergency-department pass; seen through a search extract, the page not opened directly).",
+   "state": "affirmative",
+   "scope": "general emergency department open 24/7",
+   "changedFrom": {
+    "state": "unknown",
+    "checked": null,
+    "method": null,
+    "edition": "v4.0.0 (data 2026.10.17.1)"
+   }
   },
   "governance": {
    "evidence": [
@@ -41594,12 +41776,25 @@
    }
   },
   "ed": {
-   "evidence": [],
-   "checked": null,
-   "method": null,
-   "note": null,
-   "state": "unknown",
-   "scope": "general emergency department open 24/7"
+   "evidence": [
+    {
+     "src": "uwmedicine-locations-emergency-department-uwmc-0b017",
+     "excerpt": "This location is open 24 hours a day, 7 days a week.",
+     "kind": "quote",
+     "supports": "Emergency department location page: open 24 hours a day, 7 days a week"
+    }
+   ],
+   "checked": "2026-12-12",
+   "method": "search-extract",
+   "note": "Hospital-reported: the UW Medicine emergency department location page states a general emergency department open 24 hours (one query, December 2026 emergency-department pass; seen through a search extract, the page not opened directly).",
+   "state": "affirmative",
+   "scope": "general emergency department open 24/7",
+   "changedFrom": {
+    "state": "unknown",
+    "checked": null,
+    "method": null,
+    "edition": "v4.0.0 (data 2026.10.17.1)"
+   }
   },
   "governance": {
    "evidence": [
@@ -44489,12 +44684,25 @@
    }
   },
   "ed": {
-   "evidence": [],
-   "checked": null,
-   "method": null,
-   "note": null,
-   "state": "unknown",
-   "scope": "general emergency department open 24/7"
+   "evidence": [
+    {
+     "src": "wa-search-70607690-6d13-5a5e-b35a-a182ccd31c60-238b8",
+     "excerpt": "24 hours daily.",
+     "kind": "quote",
+     "supports": "State-hosted directory listing for 500 17th Avenue: hours 24 hours daily"
+    }
+   ],
+   "checked": "2026-12-12",
+   "method": "search-extract",
+   "note": "Directory-reported: a Washington DOH Community Connections listing (data from Washington 211) states a general emergency department open 24 hours (one query, December 2026 emergency-department pass; seen through a search extract, the page not opened directly).",
+   "state": "affirmative",
+   "scope": "general emergency department open 24/7",
+   "changedFrom": {
+    "state": "unknown",
+    "checked": null,
+    "method": null,
+    "edition": "v4.0.0 (data 2026.10.17.1)"
+   }
   },
   "governance": {
    "evidence": [
@@ -48442,12 +48650,25 @@
    }
   },
   "ed": {
-   "evidence": [],
-   "checked": null,
-   "method": null,
-   "note": null,
-   "state": "unknown",
-   "scope": "general emergency department open 24/7"
+   "evidence": [
+    {
+     "src": "peacehealth-locations-vancouver-emergency-depart-0566b",
+     "excerpt": "care 24-hours a day, seven days a week, 365 days year",
+     "kind": "quote",
+     "supports": "Emergency department and trauma center page: open 24 hours; care 24 hours a day, seven days a week"
+    }
+   ],
+   "checked": "2026-12-12",
+   "method": "search-extract",
+   "note": "Hospital-reported: the hospital’s emergency department and trauma center page states a general emergency department open 24 hours (one query, December 2026 emergency-department pass; seen through a search extract, the page not opened directly).",
+   "state": "affirmative",
+   "scope": "general emergency department open 24/7",
+   "changedFrom": {
+    "state": "unknown",
+    "checked": null,
+    "method": null,
+    "edition": "v4.0.0 (data 2026.10.17.1)"
+   }
   },
   "governance": {
    "evidence": [
@@ -49639,12 +49860,25 @@
    }
   },
   "ed": {
-   "evidence": [],
-   "checked": null,
-   "method": null,
-   "note": null,
-   "state": "unknown",
-   "scope": "general emergency department open 24/7"
+   "evidence": [
+    {
+     "src": "wa-search-22da089e-b9d4-57f1-a6ac-01fcb5f2fc0e-5ce0b",
+     "excerpt": "24 hours daily.",
+     "kind": "quote",
+     "supports": "State-hosted directory listing for 101 West 8th Avenue: hours 24 hours daily"
+    }
+   ],
+   "checked": "2026-12-12",
+   "method": "search-extract",
+   "note": "Directory-reported: a Washington DOH Community Connections listing (data from Washington 211) states a general emergency department open 24 hours (one query, December 2026 emergency-department pass; seen through a search extract, the page not opened directly).",
+   "state": "affirmative",
+   "scope": "general emergency department open 24/7",
+   "changedFrom": {
+    "state": "unknown",
+    "checked": null,
+    "method": null,
+    "edition": "v4.0.0 (data 2026.10.17.1)"
+   }
   },
   "governance": {
    "evidence": [
@@ -50539,12 +50773,25 @@
    }
   },
   "ed": {
-   "evidence": [],
-   "checked": null,
-   "method": null,
-   "note": null,
-   "state": "unknown",
-   "scope": "general emergency department open 24/7"
+   "evidence": [
+    {
+     "src": "kingcounty-search-21da972b-7b11-5029-9bb5-48765f-6ad17",
+     "excerpt": "24 hours daily.",
+     "kind": "quote",
+     "supports": "County human-services listing for the Emergency & Trauma Center at 325 9th Avenue: hours 24 hours daily"
+    }
+   ],
+   "checked": "2026-12-12",
+   "method": "search-extract",
+   "note": "Directory-reported: a King County human-services listing (data from Washington 211) states a general emergency department open 24 hours (one query, December 2026 emergency-department pass; seen through a search extract, the page not opened directly).",
+   "state": "affirmative",
+   "scope": "general emergency department open 24/7",
+   "changedFrom": {
+    "state": "unknown",
+    "checked": null,
+    "method": null,
+    "edition": "v4.0.0 (data 2026.10.17.1)"
+   }
   },
   "governance": {
    "evidence": [
@@ -52325,12 +52572,25 @@
    }
   },
   "ed": {
-   "evidence": [],
-   "checked": null,
-   "method": null,
-   "note": null,
-   "state": "unknown",
-   "scope": "general emergency department open 24/7"
+   "evidence": [
+    {
+     "src": "wa-search-b0a8dc56-ce0f-511b-aa7f-600cc57d5195-922b1",
+     "excerpt": "24 hours daily.",
+     "kind": "quote",
+     "supports": "State-hosted directory listing for the 24 Hour Emergency Center at 1717 South J Street: hours 24 hours daily"
+    }
+   ],
+   "checked": "2026-12-12",
+   "method": "search-extract",
+   "note": "Directory-reported: a Washington DOH Community Connections listing (data from Washington 211) states a general emergency department open 24 hours (one query, December 2026 emergency-department pass; seen through a search extract, the page not opened directly).",
+   "state": "affirmative",
+   "scope": "general emergency department open 24/7",
+   "changedFrom": {
+    "state": "unknown",
+    "checked": null,
+    "method": null,
+    "edition": "v4.0.0 (data 2026.10.17.1)"
+   }
   },
   "governance": {
    "evidence": [
@@ -53243,12 +53503,25 @@
    }
   },
   "ed": {
-   "evidence": [],
-   "checked": null,
-   "method": null,
-   "note": null,
-   "state": "unknown",
-   "scope": "general emergency department open 24/7"
+   "evidence": [
+    {
+     "src": "wa-search-34533f1d-42e3-53dc-9362-8f24aa83a7a3-20fee",
+     "excerpt": "Provides 24 hour emergency care.",
+     "kind": "quote",
+     "supports": "State-hosted directory listing for 1901 South Union Avenue: 24-hour emergency care, hours 24 hours daily"
+    }
+   ],
+   "checked": "2026-12-12",
+   "method": "search-extract",
+   "note": "Directory-reported: a Washington DOH Community Connections listing (data from Washington 211) states a general emergency department open 24 hours (one query, December 2026 emergency-department pass; seen through a search extract, the page not opened directly).",
+   "state": "affirmative",
+   "scope": "general emergency department open 24/7",
+   "changedFrom": {
+    "state": "unknown",
+    "checked": null,
+    "method": null,
+    "edition": "v4.0.0 (data 2026.10.17.1)"
+   }
   },
   "governance": {
    "evidence": [
@@ -53534,12 +53807,25 @@
    }
   },
   "ed": {
-   "evidence": [],
-   "checked": null,
-   "method": null,
-   "note": null,
-   "state": "unknown",
-   "scope": "general emergency department open 24/7"
+   "evidence": [
+    {
+     "src": "wa-search-31ff1498-81bd-5803-8684-ceb1ae5749c7-e2e8b",
+     "excerpt": "Emergencies: 24 hours daily",
+     "kind": "quote",
+     "supports": "State-hosted directory listing for 315 Martin Luther King Jr Way: emergencies 24 hours daily"
+    }
+   ],
+   "checked": "2026-12-12",
+   "method": "search-extract",
+   "note": "Directory-reported: a Washington DOH Community Connections listing (data from Washington 211) states a general emergency department open 24 hours (one query, December 2026 emergency-department pass; seen through a search extract, the page not opened directly).",
+   "state": "affirmative",
+   "scope": "general emergency department open 24/7",
+   "changedFrom": {
+    "state": "unknown",
+    "checked": null,
+    "method": null,
+    "edition": "v4.0.0 (data 2026.10.17.1)"
+   }
   },
   "governance": {
    "evidence": [
@@ -69725,12 +70011,25 @@
    }
   },
   "ed": {
-   "evidence": [],
-   "checked": null,
-   "method": null,
-   "note": null,
-   "state": "unknown",
-   "scope": "general emergency department open 24/7"
+   "evidence": [
+    {
+     "src": "bannerhealth-locations-casper-banner-wyoming-med-f18d9",
+     "excerpt": "Monday Open 24 hours",
+     "kind": "quote",
+     "supports": "Emergency room location page for 1233 E. Second St.: open 24 hours every day of the week"
+    }
+   ],
+   "checked": "2026-12-12",
+   "method": "search-extract",
+   "note": "Hospital-reported: the Banner emergency room location page states a general emergency department open 24 hours (one query, December 2026 emergency-department pass; seen through a search extract, the page not opened directly).",
+   "state": "affirmative",
+   "scope": "general emergency department open 24/7",
+   "changedFrom": {
+    "state": "unknown",
+    "checked": null,
+    "method": null,
+    "edition": "v4.0.0 (data 2026.10.17.1)"
+   }
   },
   "governance": {
    "evidence": [
@@ -70035,12 +70334,25 @@
    }
   },
   "ed": {
-   "evidence": [],
-   "checked": null,
-   "method": null,
-   "note": null,
-   "state": "unknown",
-   "scope": "general emergency department open 24/7"
+   "evidence": [
+    {
+     "src": "cheyenneregional-f8d20",
+     "excerpt": "The Emergency Department is located here.",
+     "kind": "quote",
+     "supports": "West Campus location page (214 E. 23rd St.): Emergency Department located here; 24 hours a day, 7 days a week"
+    }
+   ],
+   "checked": "2026-12-12",
+   "method": "search-extract",
+   "note": "Hospital-reported: the West Campus location page (214 E. 23rd St.), which houses the Emergency Department and lists 24 hours a day, 7 days a week states a general emergency department open 24 hours (one query, December 2026 emergency-department pass; seen through a search extract, the page not opened directly).",
+   "state": "affirmative",
+   "scope": "general emergency department open 24/7",
+   "changedFrom": {
+    "state": "unknown",
+    "checked": null,
+    "method": null,
+    "edition": "v4.0.0 (data 2026.10.17.1)"
+   }
   },
   "governance": {
    "evidence": [

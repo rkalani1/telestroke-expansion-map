@@ -4,7 +4,7 @@ A public-source reference and planning atlas of hospital stroke capability acros
 
 **Live site:** https://rkalani1.github.io/telestroke-expansion-map/
 
-<!-- counts:start -->262 facility records (WA 97, AK 24, ID 47, MT 63, WY 31): 142 in the adult emergency-stroke analysis set, 9 excluded with a documented reason, 111 with eligibility unresolved; 1 not yet located. Stroke capability: 235 assessed, 10 partly assessed, 7 not assessed, 10 with conflicting evidence; 19 with documented 24/7 thrombectomy. 8 receiving centers outside the five states are included as destinations only. Data 2026.10.17.1, evidence review 2026-10-17.<!-- counts:end -->
+<!-- counts:start -->262 facility records (WA 97, AK 24, ID 47, MT 63, WY 31): 166 in the adult emergency-stroke analysis set, 9 excluded with a documented reason, 87 with eligibility unresolved; 1 not yet located. Stroke capability: 235 assessed, 10 partly assessed, 7 not assessed, 10 with conflicting evidence; 19 with documented 24/7 thrombectomy. 8 receiving centers outside the five states are included as destinations only. Data 2026.12.12.1, evidence review 2026-12-12.<!-- counts:end -->
 
 > Public-source planning reference. Not a clinical decision aid, not dispatch or patient-routing guidance, and not an official product of any health department or accreditor. It records no institutional approval, affiliation, referral agreement, contract or real-time availability. Unknown means not assessed, or searched and still unresolved — never "none" or "no".
 

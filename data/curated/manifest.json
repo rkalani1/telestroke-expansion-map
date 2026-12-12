@@ -1,9 +1,9 @@
 {
  "schema_version": "4.0.0",
- "release": "4.0.0",
- "data_version": "2026.10.17.1",
- "generated": "2026-10-17",
- "evidence_review_date": "2026-10-17",
+ "release": "4.1.0",
+ "data_version": "2026.12.12.1",
+ "generated": "2026-12-12",
+ "evidence_review_date": "2026-12-12",
  "date_semantics": {
   "release": "Application and dataset release version (semantic versioning). Changes with code or data.",
   "data_version": "Version of the dataset content, YYYY.MM.DD.n by the date the curated inputs were last changed.",
