@@ -3625,7 +3625,14 @@ async function boot() {
   // bar and jump menu are still empty, so it cannot keep markers clear of them
   // (the open legend covered western Washington at 1024-1366 px wide). Without a
   // selection, fit again once they are drawn; the first render is queued above.
-  if (mapOk && !S.explicit.viewport && !S.ui.selected) requestAnimationFrame(() => { renderLegend(); renderStatus(); fitStart(); });
+  // Where the open legend would leave too little clear map (a portrait tablet:
+  // a 250 px legend over a 416 px map), it starts collapsed for this view unless
+  // the user chose it open; the saved choice is not changed.
+  if (mapOk && !S.explicit.viewport && !S.ui.selected) requestAnimationFrame(() => {
+    renderLegend(); renderStatus();
+    if (!S.prefs.legendChosen && legendExpanded() && mapPadding().cramped) { S.legendAuto = false; renderLegend(); }
+    fitStart();
+  });
   if (S.ui.selected) {
     const keepView = !!S.explicit.viewport;
     selectHospital(S.ui.selected, { source: keepView ? 'url-keep-view' : 'url', focusDetail: false });

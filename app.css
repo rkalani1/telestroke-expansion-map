@@ -393,7 +393,7 @@ input[type="range"] { accent-color: var(--accent); min-height: 28px; width: 100%
 .badge {
   display: inline-flex; align-items: center; gap: 3px;
   padding: 1px 6px; border-radius: 4px; border: 1px solid transparent;
-  font-size: 11.5px; font-weight: 650; line-height: 1.5; white-space: nowrap;
+  font-size: var(--fs-xs); font-weight: 650; line-height: 1.5; white-space: nowrap;
   background: var(--surface-3); color: var(--text-2);
 }
 .b-CSC { background: color-mix(in srgb, var(--c-csc) 14%, var(--surface)); color: var(--t-csc); }
@@ -586,7 +586,7 @@ html[data-theme="dark"] .map.bm-standard .leaflet-tile-pane { filter: invert(1) 
 
 .line-label {
   background: var(--surface); color: var(--text); border: 1px solid var(--border-strong);
-  border-radius: 4px; padding: 1px 6px; font-size: 11.5px; font-weight: 600;
+  border-radius: 4px; padding: 1px 6px; font-size: var(--fs-xs); font-weight: 600;
   box-shadow: var(--shadow-1); white-space: nowrap; font-variant-numeric: tabular-nums;
 }
 .line-label::before { display: none; }
@@ -765,6 +765,17 @@ table.scenario { font-size: var(--fs-xs); }
   .chip, .btn, select, .link-btn { min-height: var(--target); }
   .icon-btn { width: var(--target); height: var(--target); }
   .result { min-height: 56px; }
+}
+
+/* Touch screens: every control at least 44 px tall (iOS and Android guidance; WCAG 2.5.8 asks only 24 px).
+   The rules above size these for a mouse and are more specific than the generic select/.link-btn rule. */
+@media (pointer: coarse) {
+  .list-tools select, .transport-form input, .jump-select, .details-card > summary, .radio-row label,
+  .detail-actions .btn, .sheet-toggle,
+  .link-btn, .nv-list .link-btn, .map-status .link-btn { min-height: var(--target); }
+  /* The distance table stays dense so several rows are in view on a phone; 32 px clears the 24 px minimum with room. */
+  .th-sort, table.matrix .link-btn { min-height: 32px; }
+  .leaflet-bar a, .leaflet-bar a:hover, .leaflet-touch .leaflet-bar a { width: var(--target); height: var(--target); line-height: var(--target); }
 }
 
 @media (prefers-reduced-motion: reduce) {

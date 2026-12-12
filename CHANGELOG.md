@@ -2,6 +2,15 @@
 
 All notable changes to the Regional Hospital Stroke Capabilities reference.
 
+## [4.1.1] - 2026-12-12
+
+Layout and touch fixes from a review at eight screen sizes (320 px phone to 1920 px desktop, phone landscape, tablet portrait and landscape). Data unchanged (2026.12.12.1); no console errors or automated accessibility violations were found at any size.
+
+### App
+- **Portrait tablets:** the legend now starts collapsed when, open, it would leave too little clear map (at 768 px wide it covered half the map and pushed the markers to its edge). A legend you opened yourself stays open.
+- **Touch screens:** controls that were sized for a mouse are now at least 44 px tall on touch screens: the sort and jump menus, transport-scenario fields, the "Show" buttons in Data & methods, detail actions and the map zoom buttons; in the dense distance table, sort headers and hospital names are 32 px so several rows stay in view on a phone.
+- **Badges:** list and detail badges use the 12 px type size instead of 11.5 px.
+
 ## [4.1.0] - 2026-12-12
 
 Emergency-department evidence pass for the certified stroke centers, and two display fixes. Capability claims are unchanged. At release: 262 facility records (WA 97, AK 24, ID 47, MT 63, WY 31): 166 in the adult emergency-stroke analysis set, 9 excluded with a documented reason, 87 with eligibility unresolved; 1 not yet located. Stroke capability: 235 assessed, 10 partly assessed, 7 not assessed, 10 with conflicting evidence; 19 with documented 24/7 thrombectomy. Data 2026.12.12.1, evidence review 2026-12-12.
