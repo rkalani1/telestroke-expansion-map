@@ -8,7 +8,7 @@ Layout and touch fixes from a review at eight screen sizes (320 px phone to 1920
 
 ### App
 - **Portrait tablets:** the legend now starts collapsed when, open, it would leave too little clear map (at 768 px wide it covered half the map and pushed the markers to its edge). A legend you opened yourself stays open.
-- **Touch screens:** controls that were sized for a mouse are now at least 44 px tall on touch screens: the sort and jump menus, transport-scenario fields, the "Show" buttons in Data & methods, table sort headers, detail actions and the map zoom buttons.
+- **Touch screens:** controls that were sized for a mouse are now at least 44 px tall on touch screens: the sort and jump menus, transport-scenario fields, the "Show" buttons in Data & methods, detail actions and the map zoom buttons; in the dense distance table, sort headers and hospital names are 32 px so several rows stay in view on a phone.
 - **Badges:** list and detail badges use the 12 px type size instead of 11.5 px.
 
 ## [4.1.0] - 2026-12-12
