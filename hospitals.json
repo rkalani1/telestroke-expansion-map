@@ -1,9 +1,9 @@
 {
  "schema_version": "4.0.0",
- "release": "4.0.0",
- "data_version": "2026.10.17.1",
- "generated": "2026-10-17",
- "evidence_review_date": "2026-10-17",
+ "release": "4.1.0",
+ "data_version": "2026.12.12.1",
+ "generated": "2026-12-12",
+ "evidence_review_date": "2026-12-12",
  "date_semantics": {
   "release": "Application and dataset release version (semantic versioning). Changes with code or data.",
   "data_version": "Version of the dataset content, YYYY.MM.DD.n by the date the curated inputs were last changed.",
@@ -190,9 +190,9 @@
   "active": 211,
   "closed_or_merged": 4,
   "status_unknown": 47,
-  "eligible": 142,
+  "eligible": 166,
   "excluded": 9,
-  "eligibility_unknown": 111,
+  "eligibility_unknown": 87,
   "unlocated": 1,
   "capability": {
    "assessed": 235,
@@ -210,7 +210,7 @@
   "state_only_tier": 74,
   "national_certified": 44,
   "eligible_ed_basis": {
-   "documented": 10,
+   "documented": 34,
    "inferred": 132,
    "inferred_by_rule": {
     "ecfr-42-cfr-485-618": 97,
@@ -297,6 +297,17 @@
    "access": "search-extract",
    "note": "Observed through a web-search extract; the page was not opened directly. Document date as reported: 2026-05-29 (published)."
   },
+  "alaskaregional-specialties-emergency-care-33f95": {
+   "type": "official-facility",
+   "title": "24-hour emergency room in Anchorage, Alaska",
+   "publisher": "Alaska Regional Hospital",
+   "url": "https://alaskaregional.com/specialties/emergency-care",
+   "published": null,
+   "effective": null,
+   "accessed": "2026-12-12",
+   "access": "search-extract",
+   "note": "Observed through a web-search extract; the page was not opened directly."
+  },
   "alaskaregional-us-awards-and-recognition-baf88": {
    "type": "official-facility",
    "title": "Awards and recognition",
@@ -338,6 +349,17 @@
    "published": null,
    "effective": null,
    "accessed": "2026-10-17",
+   "access": "search-extract",
+   "note": "Observed through a web-search extract; the page was not opened directly."
+  },
+  "bannerhealth-locations-casper-banner-wyoming-med-f18d9": {
+   "type": "official-facility",
+   "title": "Banner Wyoming Medical Center Emergency Room",
+   "publisher": "Banner Health",
+   "url": "https://www.bannerhealth.com/locations/casper/banner-wyoming-medical-center-er",
+   "published": null,
+   "effective": null,
+   "accessed": "2026-12-12",
    "access": "search-extract",
    "note": "Observed through a web-search extract; the page was not opened directly."
   },
@@ -781,6 +803,17 @@
    "access": "search-extract",
    "note": "Observed through a web-search extract; the page was not opened directly."
   },
+  "bozemanhealth-services-emergency-and-trauma-care-620dc": {
+   "type": "official-facility",
+   "title": "Emergency & Trauma Care — Bozeman Health",
+   "publisher": "Bozeman Health",
+   "url": "https://bozemanhealth.org/services/emergency-and-trauma-care/",
+   "published": null,
+   "effective": null,
+   "accessed": "2026-12-12",
+   "access": "search-extract",
+   "note": "Observed through a web-search extract; the page was not opened directly."
+  },
   "bozemanhealth-us-awards-and-accreditations-ce126": {
    "type": "official-facility",
    "title": "Awards & Accreditations",
@@ -888,6 +921,17 @@
    "published": null,
    "effective": null,
    "accessed": "2026-10-17",
+   "access": "search-extract",
+   "note": "Observed through a web-search extract; the page was not opened directly."
+  },
+  "cheyenneregional-f8d20": {
+   "type": "official-facility",
+   "title": "Cheyenne Regional Medical Center – West Campus",
+   "publisher": "Cheyenne Regional Medical Center",
+   "url": "https://cheyenneregional.org/?p=40040",
+   "published": null,
+   "effective": null,
+   "accessed": "2026-12-12",
    "access": "search-extract",
    "note": "Observed through a web-search extract; the page was not opened directly."
   },
@@ -2068,6 +2112,17 @@
    "access": "search-extract",
    "note": "Observed through a web-search extract; the page was not opened directly. Document date as reported: 2026 (published)."
   },
+  "intermountainhealthcare-locations-intermountain-db7f6": {
+   "type": "official-facility",
+   "title": "Emergency & Trauma Center — Intermountain Health St. Vincent Regional Hospital",
+   "publisher": "Intermountain Health",
+   "url": "https://intermountainhealthcare.org/locations/intermountain-health-st-vincent-regional-hospital/emergency",
+   "published": null,
+   "effective": null,
+   "accessed": "2026-12-12",
+   "access": "search-extract",
+   "note": "Observed through a web-search extract; the page was not opened directly."
+  },
   "intermountainhealthcare-regional-hospital-stroke-care-04a1f": {
    "type": "official-facility",
    "title": "St. Vincent Regional Hospital - Stroke Care",
@@ -2189,6 +2244,17 @@
    "access": "search-extract",
    "note": "Observed through a web-search extract; the page was not opened directly. Document date as reported: 2019-06-03 (published)."
   },
+  "kh-emergency-d1ef8": {
+   "type": "official-facility",
+   "title": "Emergency Department — Kootenai Health",
+   "publisher": "Kootenai Health",
+   "url": "https://www.kh.org/emergency/",
+   "published": null,
+   "effective": null,
+   "accessed": "2026-12-12",
+   "access": "search-extract",
+   "note": "Observed through a web-search extract; the page was not opened directly."
+  },
   "kh-level-ii-stroke-center-40542": {
    "type": "official-facility",
    "title": "Kootenai Health earns designation as a Level II Stroke Center",
@@ -2208,6 +2274,17 @@
    "published": null,
    "effective": null,
    "accessed": "2026-10-17",
+   "access": "search-extract",
+   "note": "Observed through a web-search extract; the page was not opened directly."
+  },
+  "kingcounty-search-21da972b-7b11-5029-9bb5-48765f-6ad17": {
+   "type": "government",
+   "title": "Emergency & Trauma Center offered at Harborview Medical Center",
+   "publisher": "King County (Find Human Services directory)",
+   "url": "https://find-human-services.kingcounty.gov/search/21da972b-7b11-5029-9bb5-48765f10b9e1",
+   "published": null,
+   "effective": null,
+   "accessed": "2026-12-12",
    "access": "search-extract",
    "note": "Observed through a web-search extract; the page was not opened directly."
   },
@@ -2386,6 +2463,17 @@
    "accessed": "2026-10-17",
    "access": "search-extract",
    "note": "Observed through a web-search extract; the page was not opened directly. Document date as reported: 2026-05 (published)."
+  },
+  "logan-services-emergency-services-66a01": {
+   "type": "official-facility",
+   "title": "Emergency Services — Logan Health",
+   "publisher": "Logan Health",
+   "url": "https://www.logan.org/services/emergency-services/",
+   "published": null,
+   "effective": null,
+   "accessed": "2026-12-12",
+   "access": "search-extract",
+   "note": "Observed through a web-search extract; the page was not opened directly."
   },
   "madisonhealth-dnv-accreditation-cert-pdf-08d5b": {
    "type": "official-facility",
@@ -5830,6 +5918,17 @@
    "access": "search-extract",
    "note": "Observed through a web-search extract; the page was not opened directly."
   },
+  "peacehealth-locations-vancouver-emergency-depart-0566b": {
+   "type": "official-facility",
+   "title": "Emergency Department and Trauma Center at PeaceHealth Southwest Medical Center",
+   "publisher": "PeaceHealth",
+   "url": "https://www.peacehealth.org/locations/vancouver/emergency-department-and-trauma-center-peacehealth-southwest-medical-center",
+   "published": null,
+   "effective": null,
+   "accessed": "2026-12-12",
+   "access": "search-extract",
+   "note": "Observed through a web-search extract; the page was not opened directly."
+  },
   "peacehealth-professionals-resources-bellingham-cardiovas-477db": {
    "type": "official-facility",
    "title": "Transfer Center Cardiovascular Protocols",
@@ -5951,6 +6050,17 @@
    "access": "search-extract",
    "note": "Observed through a web-search extract; the page was not opened directly. Document date as reported: 2025-07-30 (published)."
   },
+  "portneuf-services-emergency-care-67a26": {
+   "type": "official-facility",
+   "title": "Emergency Care — Portneuf Medical Center",
+   "publisher": "Portneuf Medical Center",
+   "url": "https://www.portneuf.org/services/emergency-care/",
+   "published": null,
+   "effective": null,
+   "accessed": "2026-12-12",
+   "access": "search-extract",
+   "note": "Observed through a web-search extract; the page was not opened directly."
+  },
   "ports-marinelink-ports-port-kotzebue-4f6bc": {
    "type": "other",
    "title": "Port of Kotzebue",
@@ -6036,6 +6146,28 @@
    "published": null,
    "effective": null,
    "accessed": "2026-10-17",
+   "access": "search-extract",
+   "note": "Observed through a web-search extract; the page was not opened directly."
+  },
+  "providence-locations-ak-alaska-medical-center-em-999c0": {
+   "type": "official-facility",
+   "title": "Emergency Services — Providence Alaska Medical Center",
+   "publisher": "Providence",
+   "url": "https://www.providence.org/locations/ak/alaska-medical-center/emergency-services",
+   "published": null,
+   "effective": null,
+   "accessed": "2026-12-12",
+   "access": "search-extract",
+   "note": "Observed through a web-search extract; the page was not opened directly."
+  },
+  "providence-locations-mt-st-patrick-hospital-emer-9f114": {
+   "type": "official-facility",
+   "title": "Emergency Department — Providence St. Patrick Hospital",
+   "publisher": "Providence",
+   "url": "https://www.providence.org/locations/mt/st-patrick-hospital/emergency-department",
+   "published": null,
+   "effective": null,
+   "accessed": "2026-12-12",
    "access": "search-extract",
    "note": "Observed through a web-search extract; the page was not opened directly."
   },
@@ -6215,6 +6347,17 @@
    "access": "search-extract",
    "note": "Observed through a web-search extract; the page was not opened directly."
   },
+  "saintalphonsus-node-6938-8a652": {
+   "type": "official-facility",
+   "title": "Saint Alphonsus Emergency - Boise",
+   "publisher": "Saint Alphonsus Health System",
+   "url": "https://www.saintalphonsus.org/node/6938",
+   "published": null,
+   "effective": null,
+   "accessed": "2026-12-12",
+   "access": "search-extract",
+   "note": "Observed through a web-search extract; the page was not opened directly."
+  },
   "saintalphonsus-on-nampa-neighborhood-hospital-74fca": {
    "type": "official-facility",
    "title": "Saint Alphonsus Breaks Ground on Nampa Neighborhood Hospital",
@@ -6234,6 +6377,17 @@
    "published": null,
    "effective": null,
    "accessed": "2026-10-17",
+   "access": "search-extract",
+   "note": "Observed through a web-search extract; the page was not opened directly."
+  },
+  "saintalphonsus-sites-default-files-2025-08-occ-m-b1c5e": {
+   "type": "official-facility",
+   "title": "Occupational Medicine location posters for employers (2025)",
+   "publisher": "Saint Alphonsus Health System",
+   "url": "https://www.saintalphonsus.org/sites/default/files/2025-08/Occ-Med-Location-Posters-for-Employers_%202025.pdf",
+   "published": "2025-08",
+   "effective": null,
+   "accessed": "2026-12-12",
    "access": "search-extract",
    "note": "Observed through a web-search extract; the page was not opened directly."
   },
@@ -6567,6 +6721,39 @@
    "access": "search-extract",
    "note": "Observed through a web-search extract; the page was not opened directly."
   },
+  "stlukesonline-en-get-care-locations-emergency-ca-0d221": {
+   "type": "official-facility",
+   "title": "Emergency Care at St. Luke’s Boise",
+   "publisher": "St. Luke’s Health System",
+   "url": "https://stlukesonline.org/en/get-care/locations/emergency-care/emergency-care-at-st-lukes-boise/",
+   "published": null,
+   "effective": null,
+   "accessed": "2026-12-12",
+   "access": "search-extract",
+   "note": "Observed through a web-search extract; the page was not opened directly."
+  },
+  "stlukesonline-en-get-care-locations-emergency-ca-14d4a": {
+   "type": "official-facility",
+   "title": "Emergency Care at St. Luke’s Meridian",
+   "publisher": "St. Luke’s Health System",
+   "url": "https://stlukesonline.org/en/get-care/locations/emergency-care/emergency-care-at-st-lukes-meridian/",
+   "published": null,
+   "effective": null,
+   "accessed": "2026-12-12",
+   "access": "search-extract",
+   "note": "Observed through a web-search extract; the page was not opened directly."
+  },
+  "stlukesonline-en-get-care-locations-emergency-ca-aadd5": {
+   "type": "official-facility",
+   "title": "Emergency Care locations",
+   "publisher": "St. Luke’s Health System",
+   "url": "https://stlukesonline.org/en/get-care/locations/emergency-care/",
+   "published": null,
+   "effective": null,
+   "accessed": "2026-12-12",
+   "access": "search-extract",
+   "note": "Observed through a web-search extract; the page was not opened directly."
+  },
   "stlukesonline-en-specialties-services-stroke-22d10": {
    "type": "official-facility",
    "title": "Stroke Care at St. Luke's",
@@ -6864,6 +7051,17 @@
    "access": "search-extract",
    "note": "Observed through a web-search extract; the page was not opened directly."
   },
+  "uwmedicine-locations-emergency-department-uwmc-0b017": {
+   "type": "official-facility",
+   "title": "Emergency Department at UW Medical Center – Montlake",
+   "publisher": "UW Medicine",
+   "url": "https://www.uwmedicine.org/locations/emergency-department-uwmc",
+   "published": null,
+   "effective": null,
+   "accessed": "2026-12-12",
+   "access": "search-extract",
+   "note": "Observed through a web-search extract; the page was not opened directly."
+  },
   "uwmedicine-neurosciences-institute-stroke-care-41494": {
    "type": "official-facility",
    "title": "Stroke Care",
@@ -7095,6 +7293,17 @@
    "access": "search-extract",
    "note": "Observed through a web-search extract; the page was not opened directly."
   },
+  "vmfh-our-hospitals-virginia-mason-medical-center-4d3f6": {
+   "type": "official-facility",
+   "title": "Patients and visitors — Virginia Mason Medical Center",
+   "publisher": "Virginia Mason Franciscan Health",
+   "url": "https://www.vmfh.org/our-hospitals/virginia-mason-medical-center/patient-visitors",
+   "published": null,
+   "effective": null,
+   "accessed": "2026-12-12",
+   "access": "search-extract",
+   "note": "Observed through a web-search extract; the page was not opened directly."
+  },
   "vmfh-pharmacy-residency-overview-pdf-65e30": {
    "type": "official-facility",
    "title": "RESIDENCY YEAR 2025-2026 (SMMC PGY1 Pharmacy Residency Overview)",
@@ -7149,6 +7358,61 @@
    "accessed": "2026-10-17",
    "access": "search-extract",
    "note": "Criteria checklist read through search extracts. The hospital attests it \"meets the criteria to be categorized as a Level II Stroke Center ... and provides these services 24/7\", including \"Emergency Department personnel trained in diagnosing and treating acute stroke 24 hours a day, seven days a week\". The 2026-02 path is an upload folder; the form shows no revision date. The Department of Health's categorization criteria and application form, not the list of categorized hospitals (that is DOH 345-299)."
+  },
+  "wa-search-22da089e-b9d4-57f1-a6ac-01fcb5f2fc0e-5ce0b": {
+   "type": "government",
+   "title": "Emergency and Trauma Services offered at Sacred Heart Medical Center",
+   "publisher": "Washington State Department of Health (Community Connections)",
+   "url": "https://ccwa.doh.wa.gov/search/22da089e-b9d4-57f1-a6ac-01fcb5f2fc0e",
+   "published": null,
+   "effective": null,
+   "accessed": "2026-12-12",
+   "access": "search-extract",
+   "note": "Washington State Department of Health Community Connections directory; listings are supplied by Washington 211. Observed through a web-search extract; the page was not opened directly."
+  },
+  "wa-search-31ff1498-81bd-5803-8684-ceb1ae5749c7-e2e8b": {
+   "type": "government",
+   "title": "Emergency Room offered at MultiCare - Tacoma General Hospital",
+   "publisher": "Washington State Department of Health (Community Connections)",
+   "url": "https://ccwa.doh.wa.gov/search/31ff1498-81bd-5803-8684-ceb1ae5749c7",
+   "published": null,
+   "effective": null,
+   "accessed": "2026-12-12",
+   "access": "search-extract",
+   "note": "Washington State Department of Health Community Connections directory; listings are supplied by Washington 211. Observed through a web-search extract; the page was not opened directly."
+  },
+  "wa-search-34533f1d-42e3-53dc-9362-8f24aa83a7a3-20fee": {
+   "type": "government",
+   "title": "Emergency Services offered at MultiCare - Allenmore Hospital",
+   "publisher": "Washington State Department of Health (Community Connections)",
+   "url": "https://ccwa.doh.wa.gov/search/34533f1d-42e3-53dc-9362-8f24aa83a7a3",
+   "published": null,
+   "effective": null,
+   "accessed": "2026-12-12",
+   "access": "search-extract",
+   "note": "Washington State Department of Health Community Connections directory; listings are supplied by Washington 211. Observed through a web-search extract; the page was not opened directly."
+  },
+  "wa-search-70607690-6d13-5a5e-b35a-a182ccd31c60-238b8": {
+   "type": "government",
+   "title": "Emergency Department offered by Swedish Medical Center in Cherry Hill",
+   "publisher": "Washington State Department of Health (Community Connections)",
+   "url": "https://ccwa.doh.wa.gov/search/70607690-6d13-5a5e-b35a-a182ccd31c60",
+   "published": null,
+   "effective": null,
+   "accessed": "2026-12-12",
+   "access": "search-extract",
+   "note": "Washington State Department of Health Community Connections directory; listings are supplied by Washington 211. Observed through a web-search extract; the page was not opened directly."
+  },
+  "wa-search-b0a8dc56-ce0f-511b-aa7f-600cc57d5195-922b1": {
+   "type": "government",
+   "title": "24 Hour Emergency Center offered at Virginia Mason Franciscan Health - Saint Joseph Medical Center",
+   "publisher": "Washington State Department of Health (Community Connections)",
+   "url": "https://ccwa.doh.wa.gov/search/b0a8dc56-ce0f-511b-aa7f-600cc57d5195",
+   "published": null,
+   "effective": null,
+   "accessed": "2026-12-12",
+   "access": "search-extract",
+   "note": "Washington State Department of Health Community Connections directory; listings are supplied by Washington 211. Observed through a web-search extract; the page was not opened directly."
   },
   "wcgazette-ready-recertification-43179-html-34e0a": {
    "type": "news",
@@ -8100,12 +8364,25 @@
     }
    },
    "ed": {
-    "evidence": [],
-    "checked": null,
-    "method": null,
-    "note": null,
-    "state": "unknown",
-    "scope": "general emergency department open 24/7"
+    "evidence": [
+     {
+      "src": "alaskaregional-specialties-emergency-care-33f95",
+      "excerpt": "Our emergency room (ER) is open 24/7",
+      "kind": "quote",
+      "supports": "Hospital emergency care page: emergency room open 24/7"
+     }
+    ],
+    "checked": "2026-12-12",
+    "method": "search-extract",
+    "note": "Hospital-reported: the hospital’s emergency care page states a general emergency department open 24 hours (one query, December 2026 emergency-department pass; seen through a search extract, the page not opened directly).",
+    "state": "affirmative",
+    "scope": "general emergency department open 24/7",
+    "changedFrom": {
+     "state": "unknown",
+     "checked": null,
+     "method": null,
+     "edition": "v4.0.0 (data 2026.10.17.1)"
+    }
    },
    "governance": {
     "evidence": [
@@ -8259,9 +8536,9 @@
     "capabilityOldest": null,
     "capabilityUndated": true,
     "eligibility": {
-     "value": "unknown",
-     "code": "unresolved",
-     "reason": "Eligibility unresolved — not yet documented: 24/7 emergency department"
+     "value": "eligible",
+     "code": "eligible",
+     "reason": "Active campus with a general 24/7 emergency department serving adults (documented for this campus)"
     },
     "located": true,
     "county": "Anchorage",
@@ -8271,7 +8548,6 @@
     "geoFlags": [],
     "needsVerification": [
      "evidence-undated",
-     "eligibility-unresolved",
      "location-unverified"
     ]
    }
@@ -8422,12 +8698,25 @@
     }
    },
    "ed": {
-    "evidence": [],
-    "checked": null,
-    "method": null,
-    "note": null,
-    "state": "unknown",
-    "scope": "general emergency department open 24/7"
+    "evidence": [
+     {
+      "src": "providence-locations-ak-alaska-medical-center-em-999c0",
+      "excerpt": "We’re here for you, 24 hours a day, every day of the year.",
+      "kind": "quote",
+      "supports": "Hospital emergency services page: open 24 hours, every day of the year"
+     }
+    ],
+    "checked": "2026-12-12",
+    "method": "search-extract",
+    "note": "Hospital-reported: the hospital’s emergency services page states a general emergency department open 24 hours (one query, December 2026 emergency-department pass; seen through a search extract, the page not opened directly).",
+    "state": "affirmative",
+    "scope": "general emergency department open 24/7",
+    "changedFrom": {
+     "state": "unknown",
+     "checked": null,
+     "method": null,
+     "edition": "v4.0.0 (data 2026.10.17.1)"
+    }
    },
    "governance": {
     "evidence": [
@@ -8606,9 +8895,9 @@
     "capabilityOldest": "2026-10-17",
     "capabilityUndated": false,
     "eligibility": {
-     "value": "unknown",
-     "code": "unresolved",
-     "reason": "Eligibility unresolved — not yet documented: 24/7 emergency department"
+     "value": "eligible",
+     "code": "eligible",
+     "reason": "Active campus with a general 24/7 emergency department serving adults (documented for this campus)"
     },
     "located": true,
     "county": "Anchorage",
@@ -8617,10 +8906,9 @@
     "nearestTown": null,
     "geoFlags": [],
     "needsVerification": [
-     "eligibility-unresolved",
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -8982,7 +9270,7 @@
      "eligibility-unresolved",
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -9344,7 +9632,7 @@
      "status-unknown",
      "near-county-boundary"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -9699,7 +9987,7 @@
      "location-unverified",
      "status-unknown"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -10662,7 +10950,7 @@
      "location-unverified",
      "near-county-boundary"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -11734,7 +12022,7 @@
     "needsVerification": [
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -12094,7 +12382,7 @@
      "status-unknown",
      "near-county-boundary"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -12460,7 +12748,7 @@
      "status-unknown",
      "near-county-boundary"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -12769,7 +13057,7 @@
      "eligibility-unresolved",
      "location-unverified"
     ],
-    "capabilityAgeDays": 35
+    "capabilityAgeDays": 91
    }
   },
   {
@@ -13462,7 +13750,7 @@
      "location-unverified",
      "near-county-boundary"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -14226,7 +14514,7 @@
     "needsVerification": [
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -14576,7 +14864,7 @@
      "eligibility-unresolved",
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -14950,7 +15238,7 @@
      "location-unverified",
      "near-county-boundary"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -15329,7 +15617,7 @@
      "location-unverified",
      "near-county-boundary"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -16019,7 +16307,7 @@
      "location-unverified",
      "status-unknown"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -16350,7 +16638,7 @@
      "location-unverified",
      "status-unknown"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -16715,7 +17003,7 @@
     "needsVerification": [
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -17119,7 +17407,7 @@
     "needsVerification": [
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -17347,7 +17635,7 @@
      "federal-ed-access",
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -17496,12 +17784,25 @@
     }
    },
    "ed": {
-    "evidence": [],
-    "checked": null,
-    "method": null,
-    "note": null,
-    "state": "unknown",
-    "scope": "general emergency department open 24/7"
+    "evidence": [
+     {
+      "src": "saintalphonsus-node-6938-8a652",
+      "excerpt": "Open 24 hours",
+      "kind": "quote",
+      "supports": "Emergency department location page for 1055 N. Curtis Rd.: open 24 hours every day listed"
+     }
+    ],
+    "checked": "2026-12-12",
+    "method": "search-extract",
+    "note": "Hospital-reported: the Boise emergency department location page states a general emergency department open 24 hours (one query, December 2026 emergency-department pass; seen through a search extract, the page not opened directly).",
+    "state": "affirmative",
+    "scope": "general emergency department open 24/7",
+    "changedFrom": {
+     "state": "unknown",
+     "checked": null,
+     "method": null,
+     "edition": "v4.0.0 (data 2026.10.17.1)"
+    }
    },
    "governance": {
     "evidence": [
@@ -17654,9 +17955,9 @@
     "capabilityOldest": "2026-10-17",
     "capabilityUndated": false,
     "eligibility": {
-     "value": "unknown",
-     "code": "unresolved",
-     "reason": "Eligibility unresolved — not yet documented: 24/7 emergency department"
+     "value": "eligible",
+     "code": "eligible",
+     "reason": "Active campus with a general 24/7 emergency department serving adults (documented for this campus)"
     },
     "located": true,
     "county": "Ada",
@@ -17665,10 +17966,9 @@
     "nearestTown": null,
     "geoFlags": [],
     "needsVerification": [
-     "eligibility-unresolved",
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -17821,12 +18121,25 @@
     }
    },
    "ed": {
-    "evidence": [],
-    "checked": null,
-    "method": null,
-    "note": null,
-    "state": "unknown",
-    "scope": "general emergency department open 24/7"
+    "evidence": [
+     {
+      "src": "stlukesonline-en-get-care-locations-emergency-ca-0d221",
+      "excerpt": "Open 24 hours a day, 7 days a week",
+      "kind": "quote",
+      "supports": "Emergency care location page for 190 E. Bannock Street: open 24 hours a day, 7 days a week"
+     }
+    ],
+    "checked": "2026-12-12",
+    "method": "search-extract",
+    "note": "Hospital-reported: St. Luke’s emergency care location page states a general emergency department open 24 hours (one query, December 2026 emergency-department pass; seen through a search extract, the page not opened directly).",
+    "state": "affirmative",
+    "scope": "general emergency department open 24/7",
+    "changedFrom": {
+     "state": "unknown",
+     "checked": null,
+     "method": null,
+     "edition": "v4.0.0 (data 2026.10.17.1)"
+    }
    },
    "governance": {
     "evidence": [
@@ -17997,9 +18310,9 @@
     "capabilityOldest": "2026-10-17",
     "capabilityUndated": false,
     "eligibility": {
-     "value": "unknown",
-     "code": "unresolved",
-     "reason": "Eligibility unresolved — not yet documented: 24/7 emergency department"
+     "value": "eligible",
+     "code": "eligible",
+     "reason": "Active campus with a general 24/7 emergency department serving adults (documented for this campus)"
     },
     "located": true,
     "county": "Ada",
@@ -18009,10 +18322,9 @@
     "geoFlags": [],
     "needsVerification": [
      "conflicting-evidence",
-     "eligibility-unresolved",
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -18374,7 +18686,7 @@
      "location-unverified",
      "status-unknown"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -19798,12 +20110,25 @@
     }
    },
    "ed": {
-    "evidence": [],
-    "checked": null,
-    "method": null,
-    "note": null,
-    "state": "unknown",
-    "scope": "general emergency department open 24/7"
+    "evidence": [
+     {
+      "src": "kh-emergency-d1ef8",
+      "excerpt": "24/7 emergency expertise for North Idaho and the Inland Northwest.",
+      "kind": "quote",
+      "supports": "Hospital emergency department page: 24/7 emergency department for patients of all ages"
+     }
+    ],
+    "checked": "2026-12-12",
+    "method": "search-extract",
+    "note": "Hospital-reported: the hospital’s emergency department page states a general emergency department open 24 hours (one query, December 2026 emergency-department pass; seen through a search extract, the page not opened directly).",
+    "state": "affirmative",
+    "scope": "general emergency department open 24/7",
+    "changedFrom": {
+     "state": "unknown",
+     "checked": null,
+     "method": null,
+     "edition": "v4.0.0 (data 2026.10.17.1)"
+    }
    },
    "governance": {
     "evidence": [
@@ -19932,9 +20257,9 @@
     "capabilityOldest": null,
     "capabilityUndated": true,
     "eligibility": {
-     "value": "unknown",
-     "code": "unresolved",
-     "reason": "Eligibility unresolved — not yet documented: 24/7 emergency department"
+     "value": "eligible",
+     "code": "eligible",
+     "reason": "Active campus with a general 24/7 emergency department serving adults (documented for this campus)"
     },
     "located": true,
     "county": "Kootenai",
@@ -19944,7 +20269,6 @@
     "geoFlags": [],
     "needsVerification": [
      "evidence-undated",
-     "eligibility-unresolved",
      "location-unverified"
     ]
    }
@@ -20940,7 +21264,7 @@
     "needsVerification": [
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -21277,7 +21601,7 @@
      "location-unverified",
      "status-unknown"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -21912,7 +22236,7 @@
      "eligibility-unresolved",
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -22532,7 +22856,7 @@
      "eligibility-unresolved",
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -22932,7 +23256,7 @@
     "needsVerification": [
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -23592,7 +23916,7 @@
     "needsVerification": [
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -24242,7 +24566,7 @@
      "location-unverified",
      "status-unknown"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -24705,12 +25029,25 @@
     }
    },
    "ed": {
-    "evidence": [],
-    "checked": null,
-    "method": null,
-    "note": null,
-    "state": "unknown",
-    "scope": "general emergency department open 24/7"
+    "evidence": [
+     {
+      "src": "stlukesonline-en-get-care-locations-emergency-ca-14d4a",
+      "excerpt": "Open 24 hours a day, 7 days a week",
+      "kind": "quote",
+      "supports": "Emergency care location page for 520 S. Eagle Road: open 24 hours a day, 7 days a week"
+     }
+    ],
+    "checked": "2026-12-12",
+    "method": "search-extract",
+    "note": "Hospital-reported: St. Luke’s emergency care location page states a general emergency department open 24 hours (one query, December 2026 emergency-department pass; seen through a search extract, the page not opened directly).",
+    "state": "affirmative",
+    "scope": "general emergency department open 24/7",
+    "changedFrom": {
+     "state": "unknown",
+     "checked": null,
+     "method": null,
+     "edition": "v4.0.0 (data 2026.10.17.1)"
+    }
    },
    "governance": {
     "evidence": [
@@ -24867,9 +25204,9 @@
     "capabilityOldest": null,
     "capabilityUndated": true,
     "eligibility": {
-     "value": "unknown",
-     "code": "unresolved",
-     "reason": "Eligibility unresolved — not yet documented: 24/7 emergency department"
+     "value": "eligible",
+     "code": "eligible",
+     "reason": "Active campus with a general 24/7 emergency department serving adults (documented for this campus)"
     },
     "located": true,
     "county": "Ada",
@@ -24879,7 +25216,6 @@
     "geoFlags": [],
     "needsVerification": [
      "evidence-undated",
-     "eligibility-unresolved",
      "location-unverified",
      "address-unverified"
     ]
@@ -25221,7 +25557,7 @@
      "location-unverified",
      "status-unknown"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -25917,7 +26253,7 @@
     "needsVerification": [
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -26069,12 +26405,25 @@
     }
    },
    "ed": {
-    "evidence": [],
-    "checked": null,
-    "method": null,
-    "note": null,
-    "state": "unknown",
-    "scope": "general emergency department open 24/7"
+    "evidence": [
+     {
+      "src": "saintalphonsus-sites-default-files-2025-08-occ-m-b1c5e",
+      "excerpt": "Saint Alphonsus 24-Hour Emergency Departments",
+      "kind": "quote",
+      "supports": "Employer poster (August 2025) listing the Nampa 24-hour emergency department at 4300 E Flamingo Ave."
+     }
+    ],
+    "checked": "2026-12-12",
+    "method": "search-extract",
+    "note": "Hospital-reported: a Saint Alphonsus employer poster (August 2025) that lists the 24-hour emergency department at 4300 E Flamingo Ave. states a general emergency department open 24 hours (one query, December 2026 emergency-department pass; seen through a search extract, the page not opened directly).",
+    "state": "affirmative",
+    "scope": "general emergency department open 24/7",
+    "changedFrom": {
+     "state": "unknown",
+     "checked": null,
+     "method": null,
+     "edition": "v4.0.0 (data 2026.10.17.1)"
+    }
    },
    "governance": {
     "evidence": [
@@ -26249,9 +26598,9 @@
     "capabilityOldest": "2026-10-17",
     "capabilityUndated": false,
     "eligibility": {
-     "value": "unknown",
-     "code": "unresolved",
-     "reason": "Eligibility unresolved — not yet documented: 24/7 emergency department"
+     "value": "eligible",
+     "code": "eligible",
+     "reason": "Active campus with a general 24/7 emergency department serving adults (documented for this campus)"
     },
     "located": true,
     "county": "Canyon",
@@ -26260,10 +26609,9 @@
     "nearestTown": null,
     "geoFlags": [],
     "needsVerification": [
-     "eligibility-unresolved",
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -26635,7 +26983,7 @@
      "location-unverified",
      "status-unknown"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -27413,12 +27761,25 @@
     }
    },
    "ed": {
-    "evidence": [],
-    "checked": null,
-    "method": null,
-    "note": null,
-    "state": "unknown",
-    "scope": "general emergency department open 24/7"
+    "evidence": [
+     {
+      "src": "portneuf-services-emergency-care-67a26",
+      "excerpt": "24 hours a day, 7 days a week, 365 days a year",
+      "kind": "quote",
+      "supports": "Hospital emergency care page: emergency department care 24 hours a day, 7 days a week, 365 days a year"
+     }
+    ],
+    "checked": "2026-12-12",
+    "method": "search-extract",
+    "note": "Hospital-reported: the hospital’s emergency care page states a general emergency department open 24 hours (one query, December 2026 emergency-department pass; seen through a search extract, the page not opened directly).",
+    "state": "affirmative",
+    "scope": "general emergency department open 24/7",
+    "changedFrom": {
+     "state": "unknown",
+     "checked": null,
+     "method": null,
+     "edition": "v4.0.0 (data 2026.10.17.1)"
+    }
    },
    "governance": {
     "evidence": [
@@ -27611,9 +27972,9 @@
     "capabilityOldest": "2026-10-17",
     "capabilityUndated": false,
     "eligibility": {
-     "value": "unknown",
-     "code": "unresolved",
-     "reason": "Eligibility unresolved — not yet documented: 24/7 emergency department"
+     "value": "eligible",
+     "code": "eligible",
+     "reason": "Active campus with a general 24/7 emergency department serving adults (documented for this campus)"
     },
     "located": true,
     "county": "Bannock",
@@ -27625,11 +27986,10 @@
     ],
     "needsVerification": [
      "conflicting-evidence",
-     "eligibility-unresolved",
      "location-unverified",
      "location-conflict"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -28531,7 +28891,7 @@
     "needsVerification": [
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -28866,7 +29226,7 @@
      "eligibility-unresolved",
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -30131,7 +30491,7 @@
      "location-unverified",
      "status-unknown"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -30585,12 +30945,25 @@
     }
    },
    "ed": {
-    "evidence": [],
-    "checked": null,
-    "method": null,
-    "note": null,
-    "state": "unknown",
-    "scope": "general emergency department open 24/7"
+    "evidence": [
+     {
+      "src": "stlukesonline-en-get-care-locations-emergency-ca-aadd5",
+      "excerpt": "Our emergency care departments are open 24/7",
+      "kind": "quote",
+      "supports": "System emergency care directory: Emergency Care at St. Luke’s Magic Valley, 801 Pole Line Road W., listed as open 24/7"
+     }
+    ],
+    "checked": "2026-12-12",
+    "method": "search-extract",
+    "note": "Hospital-reported: St. Luke’s emergency care directory, which lists the Magic Valley department at 801 Pole Line Road W. states a general emergency department open 24 hours (one query, December 2026 emergency-department pass; seen through a search extract, the page not opened directly).",
+    "state": "affirmative",
+    "scope": "general emergency department open 24/7",
+    "changedFrom": {
+     "state": "unknown",
+     "checked": null,
+     "method": null,
+     "edition": "v4.0.0 (data 2026.10.17.1)"
+    }
    },
    "governance": {
     "evidence": [
@@ -30753,9 +31126,9 @@
     "capabilityOldest": null,
     "capabilityUndated": true,
     "eligibility": {
-     "value": "unknown",
-     "code": "unresolved",
-     "reason": "Eligibility unresolved — not yet documented: 24/7 emergency department"
+     "value": "eligible",
+     "code": "eligible",
+     "reason": "Active campus with a general 24/7 emergency department serving adults (documented for this campus)"
     },
     "located": true,
     "county": "Twin Falls",
@@ -30768,7 +31141,6 @@
     ],
     "needsVerification": [
      "evidence-undated",
-     "eligibility-unresolved",
      "location-unverified",
      "near-county-boundary",
      "location-conflict"
@@ -31108,7 +31480,7 @@
      "location-unverified",
      "near-county-boundary"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -31446,7 +31818,7 @@
      "location-unverified",
      "status-unknown"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -31784,7 +32156,7 @@
      "location-unverified",
      "status-unknown"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -32131,7 +32503,7 @@
      "location-unverified",
      "town-not-in-gazetteer"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -32511,7 +32883,7 @@
      "location-unverified",
      "status-unknown"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -32857,7 +33229,7 @@
      "location-unverified",
      "status-unknown"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -33216,7 +33588,7 @@
      "eligibility-unresolved",
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -33366,12 +33738,25 @@
     }
    },
    "ed": {
-    "evidence": [],
-    "checked": null,
-    "method": null,
-    "note": null,
-    "state": "unknown",
-    "scope": "general emergency department open 24/7"
+    "evidence": [
+     {
+      "src": "intermountainhealthcare-locations-intermountain-db7f6",
+      "excerpt": "Intermountain provides emergency services 24/7.",
+      "kind": "quote",
+      "supports": "Hospital emergency and trauma page: emergency services 24/7"
+     }
+    ],
+    "checked": "2026-12-12",
+    "method": "search-extract",
+    "note": "Hospital-reported: the hospital’s emergency and trauma page states a general emergency department open 24 hours (one query, December 2026 emergency-department pass; seen through a search extract, the page not opened directly).",
+    "state": "affirmative",
+    "scope": "general emergency department open 24/7",
+    "changedFrom": {
+     "state": "unknown",
+     "checked": null,
+     "method": null,
+     "edition": "v4.0.0 (data 2026.10.17.1)"
+    }
    },
    "governance": {
     "evidence": [
@@ -33554,9 +33939,9 @@
     "capabilityOldest": "2026-10-17",
     "capabilityUndated": false,
     "eligibility": {
-     "value": "unknown",
-     "code": "unresolved",
-     "reason": "Eligibility unresolved — not yet documented: 24/7 emergency department"
+     "value": "eligible",
+     "code": "eligible",
+     "reason": "Active campus with a general 24/7 emergency department serving adults (documented for this campus)"
     },
     "located": true,
     "county": "Yellowstone",
@@ -33565,10 +33950,9 @@
     "nearestTown": null,
     "geoFlags": [],
     "needsVerification": [
-     "eligibility-unresolved",
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -33715,12 +34099,25 @@
     }
    },
    "ed": {
-    "evidence": [],
-    "checked": null,
-    "method": null,
-    "note": null,
-    "state": "unknown",
-    "scope": "general emergency department open 24/7"
+    "evidence": [
+     {
+      "src": "bozemanhealth-services-emergency-and-trauma-care-620dc",
+      "excerpt": "Our emergency departments are always open",
+      "kind": "quote",
+      "supports": "Emergency and trauma page: the system’s two full-service emergency departments, including Deaconess Regional Medical Center, staffed 24/7/365"
+     }
+    ],
+    "checked": "2026-12-12",
+    "method": "search-extract",
+    "note": "Hospital-reported: the Bozeman Health emergency and trauma page (Deaconess Regional Medical Center is one of its two emergency departments) states a general emergency department open 24 hours (one query, December 2026 emergency-department pass; seen through a search extract, the page not opened directly).",
+    "state": "affirmative",
+    "scope": "general emergency department open 24/7",
+    "changedFrom": {
+     "state": "unknown",
+     "checked": null,
+     "method": null,
+     "edition": "v4.0.0 (data 2026.10.17.1)"
+    }
    },
    "governance": {
     "evidence": [
@@ -33874,9 +34271,9 @@
     "capabilityOldest": null,
     "capabilityUndated": true,
     "eligibility": {
-     "value": "unknown",
-     "code": "unresolved",
-     "reason": "Eligibility unresolved — not yet documented: 24/7 emergency department"
+     "value": "eligible",
+     "code": "eligible",
+     "reason": "Active campus with a general 24/7 emergency department serving adults (documented for this campus)"
     },
     "located": true,
     "county": "Gallatin",
@@ -33886,7 +34283,6 @@
     "geoFlags": [],
     "needsVerification": [
      "evidence-undated",
-     "eligibility-unresolved",
      "location-unverified"
     ]
    }
@@ -34261,7 +34657,7 @@
      "eligibility-unresolved",
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -34578,7 +34974,7 @@
      "eligibility-unresolved",
      "location-unverified"
     ],
-    "capabilityAgeDays": 35
+    "capabilityAgeDays": 91
    }
   },
   {
@@ -34933,7 +35329,7 @@
     "needsVerification": [
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -35294,7 +35690,7 @@
     "needsVerification": [
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -35640,7 +36036,7 @@
     "needsVerification": [
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -36001,7 +36397,7 @@
      "location-unverified",
      "status-unknown"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -36356,7 +36752,7 @@
     "needsVerification": [
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -36720,7 +37116,7 @@
     "needsVerification": [
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -37061,7 +37457,7 @@
      "status-unknown",
      "town-not-in-gazetteer"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -37418,7 +37814,7 @@
     "needsVerification": [
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -37780,7 +38176,7 @@
     "needsVerification": [
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -38132,7 +38528,7 @@
      "location-unverified",
      "status-unknown"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -38482,7 +38878,7 @@
     "needsVerification": [
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -38831,7 +39227,7 @@
      "location-unverified",
      "town-not-in-gazetteer"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -39169,7 +39565,7 @@
      "location-unverified",
      "status-unknown"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -39524,7 +39920,7 @@
     "needsVerification": [
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -40136,7 +40532,7 @@
     "needsVerification": [
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -40484,7 +40880,7 @@
      "location-unverified",
      "status-unknown"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -41191,7 +41587,7 @@
     "needsVerification": [
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -41552,7 +41948,7 @@
     "needsVerification": [
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -41895,7 +42291,7 @@
      "location-unverified",
      "status-unknown"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -42262,7 +42658,7 @@
      "location-unverified",
      "town-not-in-gazetteer"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -42606,7 +43002,7 @@
     "needsVerification": [
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -42965,7 +43361,7 @@
      "conflicting-identity",
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -43628,7 +44024,7 @@
     "needsVerification": [
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -43776,12 +44172,25 @@
     }
    },
    "ed": {
-    "evidence": [],
-    "checked": null,
-    "method": null,
-    "note": null,
-    "state": "unknown",
-    "scope": "general emergency department open 24/7"
+    "evidence": [
+     {
+      "src": "logan-services-emergency-services-66a01",
+      "excerpt": "We have a board-certified emergency room physician on 24/7.",
+      "kind": "quote",
+      "supports": "Emergency services page naming the Logan Health Medical Center emergency department: board-certified emergency physician on 24/7"
+     }
+    ],
+    "checked": "2026-12-12",
+    "method": "search-extract",
+    "note": "Hospital-reported: the Logan Health emergency services page (it names the Logan Health Medical Center emergency department) states a general emergency department open 24 hours (one query, December 2026 emergency-department pass; seen through a search extract, the page not opened directly).",
+    "state": "affirmative",
+    "scope": "general emergency department open 24/7",
+    "changedFrom": {
+     "state": "unknown",
+     "checked": null,
+     "method": null,
+     "edition": "v4.0.0 (data 2026.10.17.1)"
+    }
    },
    "governance": {
     "evidence": [
@@ -43947,9 +44356,9 @@
     "capabilityOldest": null,
     "capabilityUndated": true,
     "eligibility": {
-     "value": "unknown",
-     "code": "unresolved",
-     "reason": "Eligibility unresolved — not yet documented: 24/7 emergency department"
+     "value": "eligible",
+     "code": "eligible",
+     "reason": "Active campus with a general 24/7 emergency department serving adults (documented for this campus)"
     },
     "located": true,
     "county": "Flathead",
@@ -43959,7 +44368,6 @@
     "geoFlags": [],
     "needsVerification": [
      "evidence-undated",
-     "eligibility-unresolved",
      "location-unverified"
     ]
    }
@@ -44302,7 +44710,7 @@
      "location-unverified",
      "status-unknown"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -44648,7 +45056,7 @@
     "needsVerification": [
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -45018,7 +45426,7 @@
     "needsVerification": [
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -45362,7 +45770,7 @@
      "location-unverified",
      "status-unknown"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -45702,7 +46110,7 @@
      "location-unverified",
      "status-unknown"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -46061,7 +46469,7 @@
     "needsVerification": [
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -46351,7 +46759,7 @@
      "eligibility-unresolved",
      "location-unverified"
     ],
-    "capabilityAgeDays": 35
+    "capabilityAgeDays": 91
    }
   },
   {
@@ -46498,12 +46906,25 @@
     }
    },
    "ed": {
-    "evidence": [],
-    "checked": null,
-    "method": null,
-    "note": null,
-    "state": "unknown",
-    "scope": "general emergency department open 24/7"
+    "evidence": [
+     {
+      "src": "providence-locations-mt-st-patrick-hospital-emer-9f114",
+      "excerpt": "Open 24 hours a day, 7 days a week",
+      "kind": "quote",
+      "supports": "Hospital emergency department page: open 24 hours a day, 7 days a week"
+     }
+    ],
+    "checked": "2026-12-12",
+    "method": "search-extract",
+    "note": "Hospital-reported: the hospital’s emergency department page states a general emergency department open 24 hours (one query, December 2026 emergency-department pass; seen through a search extract, the page not opened directly).",
+    "state": "affirmative",
+    "scope": "general emergency department open 24/7",
+    "changedFrom": {
+     "state": "unknown",
+     "checked": null,
+     "method": null,
+     "edition": "v4.0.0 (data 2026.10.17.1)"
+    }
    },
    "governance": {
     "evidence": [
@@ -46681,9 +47102,9 @@
     "capabilityOldest": "2026-10-17",
     "capabilityUndated": false,
     "eligibility": {
-     "value": "unknown",
-     "code": "unresolved",
-     "reason": "Eligibility unresolved — not yet documented: 24/7 emergency department"
+     "value": "eligible",
+     "code": "eligible",
+     "reason": "Active campus with a general 24/7 emergency department serving adults (documented for this campus)"
     },
     "located": true,
     "county": "Missoula",
@@ -46692,10 +47113,9 @@
     "nearestTown": null,
     "geoFlags": [],
     "needsVerification": [
-     "eligibility-unresolved",
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -47031,7 +47451,7 @@
      "location-unverified",
      "status-unknown"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -47369,7 +47789,7 @@
      "location-unverified",
      "status-unknown"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -47715,7 +48135,7 @@
     "needsVerification": [
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -48109,7 +48529,7 @@
     "needsVerification": [
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -48456,7 +48876,7 @@
      "location-unverified",
      "town-not-in-gazetteer"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -48817,7 +49237,7 @@
      "location-unverified",
      "status-unknown"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -49195,7 +49615,7 @@
      "capability-partial",
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -49533,7 +49953,7 @@
      "location-unverified",
      "status-unknown"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -49879,7 +50299,7 @@
     "needsVerification": [
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -50234,7 +50654,7 @@
     "needsVerification": [
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -50599,7 +51019,7 @@
      "location-unverified",
      "town-not-in-gazetteer"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -50949,7 +51369,7 @@
     "needsVerification": [
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -51295,7 +51715,7 @@
      "location-unverified",
      "status-unknown"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -51646,7 +52066,7 @@
     "needsVerification": [
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -52020,7 +52440,7 @@
     "needsVerification": [
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -52364,7 +52784,7 @@
     "needsVerification": [
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -52733,7 +53153,7 @@
     "needsVerification": [
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -53077,7 +53497,7 @@
     "needsVerification": [
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -60821,7 +61241,7 @@
      "conflicting-evidence",
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -72582,7 +73002,7 @@
      "location-unverified",
      "near-county-boundary"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -72735,12 +73155,25 @@
     }
    },
    "ed": {
-    "evidence": [],
-    "checked": null,
-    "method": null,
-    "note": null,
-    "state": "unknown",
-    "scope": "general emergency department open 24/7"
+    "evidence": [
+     {
+      "src": "kingcounty-search-21da972b-7b11-5029-9bb5-48765f-6ad17",
+      "excerpt": "24 hours daily.",
+      "kind": "quote",
+      "supports": "County human-services listing for the Emergency & Trauma Center at 325 9th Avenue: hours 24 hours daily"
+     }
+    ],
+    "checked": "2026-12-12",
+    "method": "search-extract",
+    "note": "Directory-reported: a King County human-services listing (data from Washington 211) states a general emergency department open 24 hours (one query, December 2026 emergency-department pass; seen through a search extract, the page not opened directly).",
+    "state": "affirmative",
+    "scope": "general emergency department open 24/7",
+    "changedFrom": {
+     "state": "unknown",
+     "checked": null,
+     "method": null,
+     "edition": "v4.0.0 (data 2026.10.17.1)"
+    }
    },
    "governance": {
     "evidence": [
@@ -72911,9 +73344,9 @@
     "capabilityOldest": "2026-10-17",
     "capabilityUndated": false,
     "eligibility": {
-     "value": "unknown",
-     "code": "unresolved",
-     "reason": "Eligibility unresolved — not yet documented: 24/7 emergency department"
+     "value": "eligible",
+     "code": "eligible",
+     "reason": "Active campus with a general 24/7 emergency department serving adults (documented for this campus)"
     },
     "located": true,
     "county": "King",
@@ -72924,11 +73357,10 @@
      "near-county-boundary"
     ],
     "needsVerification": [
-     "eligibility-unresolved",
      "location-unverified",
      "near-county-boundary"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -73758,7 +74190,7 @@
      "location-unverified",
      "near-county-boundary"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -74005,7 +74437,7 @@
      "capability-partial",
      "unlocated"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -74158,12 +74590,25 @@
     }
    },
    "ed": {
-    "evidence": [],
-    "checked": null,
-    "method": null,
-    "note": null,
-    "state": "unknown",
-    "scope": "general emergency department open 24/7"
+    "evidence": [
+     {
+      "src": "wa-search-70607690-6d13-5a5e-b35a-a182ccd31c60-238b8",
+      "excerpt": "24 hours daily.",
+      "kind": "quote",
+      "supports": "State-hosted directory listing for 500 17th Avenue: hours 24 hours daily"
+     }
+    ],
+    "checked": "2026-12-12",
+    "method": "search-extract",
+    "note": "Directory-reported: a Washington DOH Community Connections listing (data from Washington 211) states a general emergency department open 24 hours (one query, December 2026 emergency-department pass; seen through a search extract, the page not opened directly).",
+    "state": "affirmative",
+    "scope": "general emergency department open 24/7",
+    "changedFrom": {
+     "state": "unknown",
+     "checked": null,
+     "method": null,
+     "edition": "v4.0.0 (data 2026.10.17.1)"
+    }
    },
    "governance": {
     "evidence": [
@@ -74354,9 +74799,9 @@
     "capabilityOldest": "2026-10-17",
     "capabilityUndated": false,
     "eligibility": {
-     "value": "unknown",
-     "code": "unresolved",
-     "reason": "Eligibility unresolved — not yet documented: 24/7 emergency department"
+     "value": "eligible",
+     "code": "eligible",
+     "reason": "Active campus with a general 24/7 emergency department serving adults (documented for this campus)"
     },
     "located": true,
     "county": "King",
@@ -74365,10 +74810,9 @@
     "nearestTown": null,
     "geoFlags": [],
     "needsVerification": [
-     "eligibility-unresolved",
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -74882,12 +75326,25 @@
     }
    },
    "ed": {
-    "evidence": [],
-    "checked": null,
-    "method": null,
-    "note": null,
-    "state": "unknown",
-    "scope": "general emergency department open 24/7"
+    "evidence": [
+     {
+      "src": "uwmedicine-locations-emergency-department-uwmc-0b017",
+      "excerpt": "This location is open 24 hours a day, 7 days a week.",
+      "kind": "quote",
+      "supports": "Emergency department location page: open 24 hours a day, 7 days a week"
+     }
+    ],
+    "checked": "2026-12-12",
+    "method": "search-extract",
+    "note": "Hospital-reported: the UW Medicine emergency department location page states a general emergency department open 24 hours (one query, December 2026 emergency-department pass; seen through a search extract, the page not opened directly).",
+    "state": "affirmative",
+    "scope": "general emergency department open 24/7",
+    "changedFrom": {
+     "state": "unknown",
+     "checked": null,
+     "method": null,
+     "edition": "v4.0.0 (data 2026.10.17.1)"
+    }
    },
    "governance": {
     "evidence": [
@@ -75056,9 +75513,9 @@
     "capabilityOldest": null,
     "capabilityUndated": true,
     "eligibility": {
-     "value": "unknown",
-     "code": "unresolved",
-     "reason": "Eligibility unresolved — not yet documented: 24/7 emergency department"
+     "value": "eligible",
+     "code": "eligible",
+     "reason": "Active campus with a general 24/7 emergency department serving adults (documented for this campus)"
     },
     "located": true,
     "county": "King",
@@ -75069,7 +75526,6 @@
     "needsVerification": [
      "capability-partial",
      "evidence-undated",
-     "eligibility-unresolved",
      "location-unverified"
     ]
    }
@@ -75579,12 +76035,25 @@
     }
    },
    "ed": {
-    "evidence": [],
-    "checked": null,
-    "method": null,
-    "note": null,
-    "state": "unknown",
-    "scope": "general emergency department open 24/7"
+    "evidence": [
+     {
+      "src": "vmfh-our-hospitals-virginia-mason-medical-center-4d3f6",
+      "excerpt": "open 24 hours a day",
+      "kind": "quote",
+      "supports": "Hospital visitor page: the Emergency Services department doors are open 24 hours a day"
+     }
+    ],
+    "checked": "2026-12-12",
+    "method": "search-extract",
+    "note": "Hospital-reported: the hospital’s visitor page (the Emergency Services doors at Spring Street and Terry Avenue are open 24 hours a day) states a general emergency department open 24 hours (one query, December 2026 emergency-department pass; seen through a search extract, the page not opened directly).",
+    "state": "affirmative",
+    "scope": "general emergency department open 24/7",
+    "changedFrom": {
+     "state": "unknown",
+     "checked": null,
+     "method": null,
+     "edition": "v4.0.0 (data 2026.10.17.1)"
+    }
    },
    "governance": {
     "evidence": [
@@ -75762,9 +76231,9 @@
     "capabilityOldest": "2026-10-17",
     "capabilityUndated": false,
     "eligibility": {
-     "value": "unknown",
-     "code": "unresolved",
-     "reason": "Eligibility unresolved — not yet documented: 24/7 emergency department"
+     "value": "eligible",
+     "code": "eligible",
+     "reason": "Active campus with a general 24/7 emergency department serving adults (documented for this campus)"
     },
     "located": true,
     "county": "King",
@@ -75776,11 +76245,10 @@
     ],
     "needsVerification": [
      "conflicting-evidence",
-     "eligibility-unresolved",
      "location-unverified",
      "near-county-boundary"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -78237,12 +78705,25 @@
     }
    },
    "ed": {
-    "evidence": [],
-    "checked": null,
-    "method": null,
-    "note": null,
-    "state": "unknown",
-    "scope": "general emergency department open 24/7"
+    "evidence": [
+     {
+      "src": "wa-search-22da089e-b9d4-57f1-a6ac-01fcb5f2fc0e-5ce0b",
+      "excerpt": "24 hours daily.",
+      "kind": "quote",
+      "supports": "State-hosted directory listing for 101 West 8th Avenue: hours 24 hours daily"
+     }
+    ],
+    "checked": "2026-12-12",
+    "method": "search-extract",
+    "note": "Directory-reported: a Washington DOH Community Connections listing (data from Washington 211) states a general emergency department open 24 hours (one query, December 2026 emergency-department pass; seen through a search extract, the page not opened directly).",
+    "state": "affirmative",
+    "scope": "general emergency department open 24/7",
+    "changedFrom": {
+     "state": "unknown",
+     "checked": null,
+     "method": null,
+     "edition": "v4.0.0 (data 2026.10.17.1)"
+    }
    },
    "governance": {
     "evidence": [
@@ -78432,9 +78913,9 @@
     "capabilityOldest": "2026-10-17",
     "capabilityUndated": false,
     "eligibility": {
-     "value": "unknown",
-     "code": "unresolved",
-     "reason": "Eligibility unresolved — not yet documented: 24/7 emergency department"
+     "value": "eligible",
+     "code": "eligible",
+     "reason": "Active campus with a general 24/7 emergency department serving adults (documented for this campus)"
     },
     "located": true,
     "county": "Spokane",
@@ -78443,10 +78924,9 @@
     "nearestTown": null,
     "geoFlags": [],
     "needsVerification": [
-     "eligibility-unresolved",
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -79679,7 +80159,7 @@
      "location-unverified",
      "nearer-to-another-town"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -80106,12 +80586,25 @@
     }
    },
    "ed": {
-    "evidence": [],
-    "checked": null,
-    "method": null,
-    "note": null,
-    "state": "unknown",
-    "scope": "general emergency department open 24/7"
+    "evidence": [
+     {
+      "src": "wa-search-34533f1d-42e3-53dc-9362-8f24aa83a7a3-20fee",
+      "excerpt": "Provides 24 hour emergency care.",
+      "kind": "quote",
+      "supports": "State-hosted directory listing for 1901 South Union Avenue: 24-hour emergency care, hours 24 hours daily"
+     }
+    ],
+    "checked": "2026-12-12",
+    "method": "search-extract",
+    "note": "Directory-reported: a Washington DOH Community Connections listing (data from Washington 211) states a general emergency department open 24 hours (one query, December 2026 emergency-department pass; seen through a search extract, the page not opened directly).",
+    "state": "affirmative",
+    "scope": "general emergency department open 24/7",
+    "changedFrom": {
+     "state": "unknown",
+     "checked": null,
+     "method": null,
+     "edition": "v4.0.0 (data 2026.10.17.1)"
+    }
    },
    "governance": {
     "evidence": [
@@ -80283,9 +80776,9 @@
     "capabilityOldest": null,
     "capabilityUndated": true,
     "eligibility": {
-     "value": "unknown",
-     "code": "unresolved",
-     "reason": "Eligibility unresolved — not yet documented: 24/7 emergency department"
+     "value": "eligible",
+     "code": "eligible",
+     "reason": "Active campus with a general 24/7 emergency department serving adults (documented for this campus)"
     },
     "located": true,
     "county": "Pierce",
@@ -80296,7 +80789,6 @@
     "needsVerification": [
      "conflicting-evidence",
      "evidence-undated",
-     "eligibility-unresolved",
      "location-unverified",
      "address-unverified"
     ]
@@ -80433,12 +80925,25 @@
     }
    },
    "ed": {
-    "evidence": [],
-    "checked": null,
-    "method": null,
-    "note": null,
-    "state": "unknown",
-    "scope": "general emergency department open 24/7"
+    "evidence": [
+     {
+      "src": "wa-search-31ff1498-81bd-5803-8684-ceb1ae5749c7-e2e8b",
+      "excerpt": "Emergencies: 24 hours daily",
+      "kind": "quote",
+      "supports": "State-hosted directory listing for 315 Martin Luther King Jr Way: emergencies 24 hours daily"
+     }
+    ],
+    "checked": "2026-12-12",
+    "method": "search-extract",
+    "note": "Directory-reported: a Washington DOH Community Connections listing (data from Washington 211) states a general emergency department open 24 hours (one query, December 2026 emergency-department pass; seen through a search extract, the page not opened directly).",
+    "state": "affirmative",
+    "scope": "general emergency department open 24/7",
+    "changedFrom": {
+     "state": "unknown",
+     "checked": null,
+     "method": null,
+     "edition": "v4.0.0 (data 2026.10.17.1)"
+    }
    },
    "governance": {
     "evidence": [
@@ -80616,9 +81121,9 @@
     "capabilityOldest": "2026-10-17",
     "capabilityUndated": false,
     "eligibility": {
-     "value": "unknown",
-     "code": "unresolved",
-     "reason": "Eligibility unresolved — not yet documented: 24/7 emergency department"
+     "value": "eligible",
+     "code": "eligible",
+     "reason": "Active campus with a general 24/7 emergency department serving adults (documented for this campus)"
     },
     "located": true,
     "county": "Pierce",
@@ -80627,10 +81132,9 @@
     "nearestTown": null,
     "geoFlags": [],
     "needsVerification": [
-     "eligibility-unresolved",
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -80781,12 +81285,25 @@
     }
    },
    "ed": {
-    "evidence": [],
-    "checked": null,
-    "method": null,
-    "note": null,
-    "state": "unknown",
-    "scope": "general emergency department open 24/7"
+    "evidence": [
+     {
+      "src": "wa-search-b0a8dc56-ce0f-511b-aa7f-600cc57d5195-922b1",
+      "excerpt": "24 hours daily.",
+      "kind": "quote",
+      "supports": "State-hosted directory listing for the 24 Hour Emergency Center at 1717 South J Street: hours 24 hours daily"
+     }
+    ],
+    "checked": "2026-12-12",
+    "method": "search-extract",
+    "note": "Directory-reported: a Washington DOH Community Connections listing (data from Washington 211) states a general emergency department open 24 hours (one query, December 2026 emergency-department pass; seen through a search extract, the page not opened directly).",
+    "state": "affirmative",
+    "scope": "general emergency department open 24/7",
+    "changedFrom": {
+     "state": "unknown",
+     "checked": null,
+     "method": null,
+     "edition": "v4.0.0 (data 2026.10.17.1)"
+    }
    },
    "governance": {
     "evidence": [
@@ -80982,9 +81499,9 @@
     "capabilityOldest": "2026-10-17",
     "capabilityUndated": false,
     "eligibility": {
-     "value": "unknown",
-     "code": "unresolved",
-     "reason": "Eligibility unresolved — not yet documented: 24/7 emergency department"
+     "value": "eligible",
+     "code": "eligible",
+     "reason": "Active campus with a general 24/7 emergency department serving adults (documented for this campus)"
     },
     "located": true,
     "county": "Pierce",
@@ -80994,10 +81511,9 @@
     "geoFlags": [],
     "needsVerification": [
      "conflicting-evidence",
-     "eligibility-unresolved",
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -82133,12 +82649,25 @@
     }
    },
    "ed": {
-    "evidence": [],
-    "checked": null,
-    "method": null,
-    "note": null,
-    "state": "unknown",
-    "scope": "general emergency department open 24/7"
+    "evidence": [
+     {
+      "src": "peacehealth-locations-vancouver-emergency-depart-0566b",
+      "excerpt": "care 24-hours a day, seven days a week, 365 days year",
+      "kind": "quote",
+      "supports": "Emergency department and trauma center page: open 24 hours; care 24 hours a day, seven days a week"
+     }
+    ],
+    "checked": "2026-12-12",
+    "method": "search-extract",
+    "note": "Hospital-reported: the hospital’s emergency department and trauma center page states a general emergency department open 24 hours (one query, December 2026 emergency-department pass; seen through a search extract, the page not opened directly).",
+    "state": "affirmative",
+    "scope": "general emergency department open 24/7",
+    "changedFrom": {
+     "state": "unknown",
+     "checked": null,
+     "method": null,
+     "edition": "v4.0.0 (data 2026.10.17.1)"
+    }
    },
    "governance": {
     "evidence": [
@@ -82308,9 +82837,9 @@
     "capabilityOldest": null,
     "capabilityUndated": true,
     "eligibility": {
-     "value": "unknown",
-     "code": "unresolved",
-     "reason": "Eligibility unresolved — not yet documented: 24/7 emergency department"
+     "value": "eligible",
+     "code": "eligible",
+     "reason": "Active campus with a general 24/7 emergency department serving adults (documented for this campus)"
     },
     "located": true,
     "county": "Clark",
@@ -82320,7 +82849,6 @@
     "geoFlags": [],
     "needsVerification": [
      "evidence-undated",
-     "eligibility-unresolved",
      "location-unverified"
     ]
    }
@@ -83050,7 +83578,7 @@
     "nearestTown": null,
     "geoFlags": [],
     "needsVerification": [],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -83913,7 +84441,7 @@
      "location-unverified",
      "near-county-boundary"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -84589,7 +85117,7 @@
     "nearestTown": null,
     "geoFlags": [],
     "needsVerification": [],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -85281,7 +85809,7 @@
     "needsVerification": [
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -85644,7 +86172,7 @@
      "location-unverified",
      "status-unknown"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -86009,7 +86537,7 @@
     "needsVerification": [
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -86158,12 +86686,25 @@
     }
    },
    "ed": {
-    "evidence": [],
-    "checked": null,
-    "method": null,
-    "note": null,
-    "state": "unknown",
-    "scope": "general emergency department open 24/7"
+    "evidence": [
+     {
+      "src": "bannerhealth-locations-casper-banner-wyoming-med-f18d9",
+      "excerpt": "Monday Open 24 hours",
+      "kind": "quote",
+      "supports": "Emergency room location page for 1233 E. Second St.: open 24 hours every day of the week"
+     }
+    ],
+    "checked": "2026-12-12",
+    "method": "search-extract",
+    "note": "Hospital-reported: the Banner emergency room location page states a general emergency department open 24 hours (one query, December 2026 emergency-department pass; seen through a search extract, the page not opened directly).",
+    "state": "affirmative",
+    "scope": "general emergency department open 24/7",
+    "changedFrom": {
+     "state": "unknown",
+     "checked": null,
+     "method": null,
+     "edition": "v4.0.0 (data 2026.10.17.1)"
+    }
    },
    "governance": {
     "evidence": [
@@ -86341,9 +86882,9 @@
     "capabilityOldest": "2026-10-17",
     "capabilityUndated": false,
     "eligibility": {
-     "value": "unknown",
-     "code": "unresolved",
-     "reason": "Eligibility unresolved — not yet documented: 24/7 emergency department"
+     "value": "eligible",
+     "code": "eligible",
+     "reason": "Active campus with a general 24/7 emergency department serving adults (documented for this campus)"
     },
     "located": true,
     "county": "Natrona",
@@ -86353,10 +86894,9 @@
     "geoFlags": [],
     "needsVerification": [
      "capability-partial",
-     "eligibility-unresolved",
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -86706,7 +87246,7 @@
     "needsVerification": [
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -87073,7 +87613,7 @@
      "location-unverified",
      "status-unknown"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -87220,12 +87760,25 @@
     }
    },
    "ed": {
-    "evidence": [],
-    "checked": null,
-    "method": null,
-    "note": null,
-    "state": "unknown",
-    "scope": "general emergency department open 24/7"
+    "evidence": [
+     {
+      "src": "cheyenneregional-f8d20",
+      "excerpt": "The Emergency Department is located here.",
+      "kind": "quote",
+      "supports": "West Campus location page (214 E. 23rd St.): Emergency Department located here; 24 hours a day, 7 days a week"
+     }
+    ],
+    "checked": "2026-12-12",
+    "method": "search-extract",
+    "note": "Hospital-reported: the West Campus location page (214 E. 23rd St.), which houses the Emergency Department and lists 24 hours a day, 7 days a week states a general emergency department open 24 hours (one query, December 2026 emergency-department pass; seen through a search extract, the page not opened directly).",
+    "state": "affirmative",
+    "scope": "general emergency department open 24/7",
+    "changedFrom": {
+     "state": "unknown",
+     "checked": null,
+     "method": null,
+     "edition": "v4.0.0 (data 2026.10.17.1)"
+    }
    },
    "governance": {
     "evidence": [
@@ -87386,9 +87939,9 @@
     "capabilityOldest": null,
     "capabilityUndated": true,
     "eligibility": {
-     "value": "unknown",
-     "code": "unresolved",
-     "reason": "Eligibility unresolved — not yet documented: 24/7 emergency department"
+     "value": "eligible",
+     "code": "eligible",
+     "reason": "Active campus with a general 24/7 emergency department serving adults (documented for this campus)"
     },
     "located": true,
     "county": "Laramie",
@@ -87399,7 +87952,6 @@
     "needsVerification": [
      "capability-partial",
      "evidence-undated",
-     "eligibility-unresolved",
      "location-unverified"
     ]
    }
@@ -87664,7 +88216,7 @@
      "federal-ed-access",
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -88039,7 +88591,7 @@
     "needsVerification": [
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -88402,7 +88954,7 @@
      "location-unverified",
      "status-unknown"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -88761,7 +89313,7 @@
      "eligibility-unresolved",
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -89125,7 +89677,7 @@
      "eligibility-unresolved",
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -89507,7 +90059,7 @@
     "needsVerification": [
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -89872,7 +90424,7 @@
     "needsVerification": [
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -90253,7 +90805,7 @@
      "eligibility-unresolved",
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -90618,7 +91170,7 @@
      "eligibility-unresolved",
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -90983,7 +91535,7 @@
     "needsVerification": [
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -91346,7 +91898,7 @@
      "location-unverified",
      "status-unknown"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -91711,7 +92263,7 @@
     "needsVerification": [
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -91997,7 +92549,7 @@
      "eligibility-unresolved",
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -92358,7 +92910,7 @@
      "location-unverified",
      "status-unknown"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -92721,7 +93273,7 @@
     "needsVerification": [
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -93103,7 +93655,7 @@
      "eligibility-unresolved",
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -93457,7 +94009,7 @@
      "location-unverified",
      "status-unknown"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -93829,7 +94381,7 @@
      "eligibility-unresolved",
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -94189,7 +94741,7 @@
      "location-unverified",
      "status-unknown"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -94554,7 +95106,7 @@
      "location-unverified",
      "status-unknown"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -94917,7 +95469,7 @@
      "location-unverified",
      "status-unknown"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -95282,7 +95834,7 @@
     "needsVerification": [
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -95643,7 +96195,7 @@
      "location-unverified",
      "status-unknown"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {
@@ -96006,7 +96558,7 @@
     "needsVerification": [
      "location-unverified"
     ],
-    "capabilityAgeDays": 0
+    "capabilityAgeDays": 56
    }
   },
   {

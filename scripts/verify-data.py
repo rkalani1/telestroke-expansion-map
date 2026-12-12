@@ -56,6 +56,8 @@ DATE = re.compile(r'^\d{4}(-\d{2}(-\d{2})?)?$')
 IDENTITY_CLAIMS = ('status', 'ed', 'cah')
 # History labels: the previous edition's, or an earlier step of this review.
 PREV_EDITION_LABEL = 'v3 (data 2026.09.13.1)'
+# A claim changed in a pass after release 4.0.0 records the 4.0.0 value under this label.
+RELEASE_4_LABEL = 'v4.0.0 (data 2026.10.17.1)'
 EARLIER_STEP = 'this review (earlier step)'
 # Review-rule wording (METHODOLOGY section 3; docs/EVIDENCE-AUDIT-2026-10.md).
 SWEEP_ONLY = 'Statewide sweep only; no campus-specific search.'
@@ -507,7 +509,7 @@ def main():
         for k, c in claims_of(r):
             cf = c.get('changedFrom')
             if isinstance(cf, dict):
-                if cf.get('edition') not in (PREV_EDITION_LABEL, EARLIER_STEP):
+                if cf.get('edition') not in (PREV_EDITION_LABEL, EARLIER_STEP, RELEASE_4_LABEL):
                     p.append(f'{rid}.{k}.changedFrom: edition {cf.get("edition")!r}')
                 elif cf['edition'] == PREV_EDITION_LABEL and not in_prev:
                     p.append(f'{rid}.{k}.changedFrom: labelled with the previous edition, which did not contain this record')

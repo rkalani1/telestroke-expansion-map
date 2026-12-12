@@ -20,7 +20,6 @@ P2,AK-JBER-673MDG,673d Medical Group – JBER Hospital,AK,capability-unassessed,
 P2,AK-JBER-673MDG,673d Medical Group – JBER Hospital,AK,federal-ed-access,Confirm civilian emergency and EMS access at this federal emergency department,Facility policy pages; regional EMS destination protocols
 P2,020026,Alaska Native Medical Center,AK,eligibility-unresolved,Confirm active status and general 24/7 emergency department,Hospital emergency services page; state licensing roster
 P2,020026,Alaska Native Medical Center,AK,evidence-undated,Re-check capability evidence carried from the previous edition without a claim-level check date,"Issuer registries (Joint Commission Quality Check, DNV) and hospital stroke pages"
-P2,020017,Alaska Regional Hospital,AK,eligibility-unresolved,Confirm active status and general 24/7 emergency department,Hospital emergency services page; state licensing roster
 P2,020017,Alaska Regional Hospital,AK,evidence-undated,Re-check capability evidence carried from the previous edition without a claim-level check date,"Issuer registries (Joint Commission Quality Check, DNV) and hospital stroke pages"
 P2,020008,Bartlett Regional Hospital,AK,eligibility-unresolved,Confirm active status and general 24/7 emergency department,Hospital emergency services page; state licensing roster
 P2,020008,Bartlett Regional Hospital,AK,evidence-undated,Re-check capability evidence carried from the previous edition without a claim-level check date,"Issuer registries (Joint Commission Quality Check, DNV) and hospital stroke pages"
@@ -42,7 +41,6 @@ P2,021311,PeaceHealth Ketchikan Medical Center,AK,evidence-undated,Re-check capa
 P2,021304,Petersburg Medical Center,AK,eligibility-unresolved,Confirm active status and general 24/7 emergency department,Hospital emergency services page; state licensing roster
 P2,021304,Petersburg Medical Center,AK,evidence-undated,Re-check capability evidence carried from the previous edition without a claim-level check date,"Issuer registries (Joint Commission Quality Check, DNV) and hospital stroke pages"
 P2,021304,Petersburg Medical Center,AK,status-unknown,Confirm active / closed status,State hospital licensing roster; CMS Hospital General Information (current)
-P2,020001,Providence Alaska Medical Center,AK,eligibility-unresolved,Confirm active status and general 24/7 emergency department,Hospital emergency services page; state licensing roster
 P2,021314,SEARHC Mt. Edgecumbe Medical Center,AK,evidence-undated,Re-check capability evidence carried from the previous edition without a claim-level check date,"Issuer registries (Joint Commission Quality Check, DNV) and hospital stroke pages"
 P2,021305,SEARHC Wrangell Medical Center,AK,evidence-undated,Re-check capability evidence carried from the previous edition without a claim-level check date,"Issuer registries (Joint Commission Quality Check, DNV) and hospital stroke pages"
 P2,021305,SEARHC Wrangell Medical Center,AK,location-conflict,Two coordinate sources disagree by more than 1 mi,Geocode the verified street address and keep the matching point
@@ -64,7 +62,6 @@ P2,130018,Eastern Idaho Regional Medical Center,ID,eligibility-unresolved,Confir
 P2,131327,Gritman Medical Center,ID,evidence-undated,Re-check capability evidence carried from the previous edition without a claim-level check date,"Issuer registries (Joint Commission Quality Check, DNV) and hospital stroke pages"
 P2,130074,Idaho Falls Community Hospital,ID,eligibility-unresolved,Confirm active status and general 24/7 emergency department,Hospital emergency services page; state licensing roster
 P2,130074,Idaho Falls Community Hospital,ID,evidence-undated,Re-check capability evidence carried from the previous edition without a claim-level check date,"Issuer registries (Joint Commission Quality Check, DNV) and hospital stroke pages"
-P2,130049,Kootenai Health,ID,eligibility-unresolved,Confirm active status and general 24/7 emergency department,Hospital emergency services page; state licensing roster
 P2,130049,Kootenai Health,ID,evidence-undated,Re-check capability evidence carried from the previous edition without a claim-level check date,"Issuer registries (Joint Commission Quality Check, DNV) and hospital stroke pages"
 P2,131324,Lost Rivers Medical Center,ID,eligibility-unresolved,Confirm active status and general 24/7 emergency department,Hospital emergency services page; state licensing roster
 P2,131324,Lost Rivers Medical Center,ID,status-unknown,Confirm active / closed status,State hospital licensing roster; CMS Hospital General Information (current)
@@ -77,28 +74,22 @@ P2,131302,North Canyon Medical Center,ID,eligibility-unresolved,Confirm active s
 P2,131302,North Canyon Medical Center,ID,status-unknown,Confirm active / closed status,State hospital licensing roster; CMS Hospital General Information (current)
 P2,130066,Northwest Specialty Hospital,ID,eligibility-unresolved,Confirm active status and general 24/7 emergency department,Hospital emergency services page; state licensing roster
 P2,130066,Northwest Specialty Hospital,ID,evidence-undated,Re-check capability evidence carried from the previous edition without a claim-level check date,"Issuer registries (Joint Commission Quality Check, DNV) and hospital stroke pages"
-P2,130028,Portneuf Medical Center,ID,eligibility-unresolved,Confirm active status and general 24/7 emergency department,Hospital emergency services page; state licensing roster
 P2,130028,Portneuf Medical Center,ID,location-conflict,Two coordinate sources disagree by more than 1 mi,Geocode the verified street address and keep the matching point
 P2,ID-POST-FALLS-ER-HOSPITAL,Post Falls ER & Hospital,ID,capability-unassessed,"Assess stroke capability (national, state, EVT)","Joint Commission Quality Check, DNV certificate checker, state registry, hospital stroke page"
 P2,ID-POST-FALLS-ER-HOSPITAL,Post Falls ER & Hospital,ID,eligibility-unresolved,Confirm active status and general 24/7 emergency department,Hospital emergency services page; state licensing roster
 P2,ID-POST-FALLS-ER-HOSPITAL,Post Falls ER & Hospital,ID,status-unknown,Confirm active / closed status,State hospital licensing roster; CMS Hospital General Information (current)
 P2,131304,Power County Hospital District,ID,eligibility-unresolved,Confirm active status and general 24/7 emergency department,Hospital emergency services page; state licensing roster
 P2,131304,Power County Hospital District,ID,status-unknown,Confirm active / closed status,State hospital licensing roster; CMS Hospital General Information (current)
-P2,130013,Saint Alphonsus Medical Center – Nampa,ID,eligibility-unresolved,Confirm active status and general 24/7 emergency department,Hospital emergency services page; state licensing roster
 P2,130072,Saint Alphonsus Neighborhood Hospital – South Nampa,ID,eligibility-unresolved,Confirm active status and general 24/7 emergency department,Hospital emergency services page; state licensing roster
 P2,130072,Saint Alphonsus Neighborhood Hospital – South Nampa,ID,status-unknown,Confirm active / closed status,State hospital licensing roster; CMS Hospital General Information (current)
-P2,130007,Saint Alphonsus Regional Medical Center,ID,eligibility-unresolved,Confirm active status and general 24/7 emergency department,Hospital emergency services page; state licensing roster
 P2,131314,Shoshone Medical Center,ID,eligibility-unresolved,Confirm active status and general 24/7 emergency department,Hospital emergency services page; state licensing roster
 P2,131314,Shoshone Medical Center,ID,evidence-undated,Re-check capability evidence carried from the previous edition without a claim-level check date,"Issuer registries (Joint Commission Quality Check, DNV) and hospital stroke pages"
 P2,131314,Shoshone Medical Center,ID,status-unknown,Confirm active / closed status,State hospital licensing roster; CMS Hospital General Information (current)
 P2,130003,St. Joseph Regional Medical Center,ID,eligibility-unresolved,Confirm active status and general 24/7 emergency department,Hospital emergency services page; state licensing roster
 P2,130003,St. Joseph Regional Medical Center,ID,evidence-undated,Re-check capability evidence carried from the previous edition without a claim-level check date,"Issuer registries (Joint Commission Quality Check, DNV) and hospital stroke pages"
-P2,130006,St. Luke's Boise Medical Center,ID,eligibility-unresolved,Confirm active status and general 24/7 emergency department,Hospital emergency services page; state licensing roster
-P2,130002,St. Luke's Magic Valley Medical Center,ID,eligibility-unresolved,Confirm active status and general 24/7 emergency department,Hospital emergency services page; state licensing roster
 P2,130002,St. Luke's Magic Valley Medical Center,ID,evidence-undated,Re-check capability evidence carried from the previous edition without a claim-level check date,"Issuer registries (Joint Commission Quality Check, DNV) and hospital stroke pages"
 P2,130002,St. Luke's Magic Valley Medical Center,ID,location-conflict,Two coordinate sources disagree by more than 1 mi,Geocode the verified street address and keep the matching point
 P2,131312,St. Luke's McCall,ID,evidence-undated,Re-check capability evidence carried from the previous edition without a claim-level check date,"Issuer registries (Joint Commission Quality Check, DNV) and hospital stroke pages"
-P2,130006-MERIDIAN,St. Luke's Meridian Medical Center,ID,eligibility-unresolved,Confirm active status and general 24/7 emergency department,Hospital emergency services page; state licensing roster
 P2,130006-MERIDIAN,St. Luke's Meridian Medical Center,ID,evidence-undated,Re-check capability evidence carried from the previous edition without a claim-level check date,"Issuer registries (Joint Commission Quality Check, DNV) and hospital stroke pages"
 P2,130071,St. Luke's Nampa Medical Center,ID,eligibility-unresolved,Confirm active status and general 24/7 emergency department,Hospital emergency services page; state licensing roster
 P2,130071,St. Luke's Nampa Medical Center,ID,evidence-undated,Re-check capability evidence carried from the previous edition without a claim-level check date,"Issuer registries (Joint Commission Quality Check, DNV) and hospital stroke pages"
@@ -123,7 +114,6 @@ P2,271338,Big Horn County Memorial Hospital,MT,status-unknown,Confirm active / c
 P2,271389,Big Sky Medical Center,MT,eligibility-unresolved,Confirm active status and general 24/7 emergency department,Hospital emergency services page; state licensing roster
 P2,271389,Big Sky Medical Center,MT,status-unknown,Confirm active / closed status,State hospital licensing roster; CMS Hospital General Information (current)
 P2,270004,Billings Clinic,MT,eligibility-unresolved,Confirm active status and general 24/7 emergency department,Hospital emergency services page; state licensing roster
-P2,270057,Bozeman Health Deaconess Hospital,MT,eligibility-unresolved,Confirm active status and general 24/7 emergency department,Hospital emergency services page; state licensing roster
 P2,270057,Bozeman Health Deaconess Hospital,MT,evidence-undated,Re-check capability evidence carried from the previous edition without a claim-level check date,"Issuer registries (Joint Commission Quality Check, DNV) and hospital stroke pages"
 P2,271323,Clark Fork Valley Hospital,MT,eligibility-unresolved,Confirm active status and general 24/7 emergency department,Hospital emergency services page; state licensing roster
 P2,271323,Clark Fork Valley Hospital,MT,status-unknown,Confirm active / closed status,State hospital licensing roster; CMS Hospital General Information (current)
@@ -139,10 +129,8 @@ P2,271332,Glendive Medical Center,MT,status-unknown,Confirm active / closed stat
 P2,271303,Granite County Medical Center,MT,eligibility-unresolved,Confirm active status and general 24/7 emergency department,Hospital emergency services page; state licensing roster
 P2,271303,Granite County Medical Center,MT,status-unknown,Confirm active / closed status,State hospital licensing roster; CMS Hospital General Information (current)
 P2,270017,Intermountain Health St. James Healthcare,MT,eligibility-unresolved,Confirm active status and general 24/7 emergency department,Hospital emergency services page; state licensing roster
-P2,270049,Intermountain Health St. Vincent Healthcare,MT,eligibility-unresolved,Confirm active status and general 24/7 emergency department,Hospital emergency services page; state licensing roster
 P2,271317,Livingston Healthcare,MT,eligibility-unresolved,Confirm active status and general 24/7 emergency department,Hospital emergency services page; state licensing roster
 P2,271317,Livingston Healthcare,MT,status-unknown,Confirm active / closed status,State hospital licensing roster; CMS Hospital General Information (current)
-P2,270051,Logan Health Medical Center,MT,eligibility-unresolved,Confirm active status and general 24/7 emergency department,Hospital emergency services page; state licensing roster
 P2,270051,Logan Health Medical Center,MT,evidence-undated,Re-check capability evidence carried from the previous edition without a claim-level check date,"Issuer registries (Joint Commission Quality Check, DNV) and hospital stroke pages"
 P2,271331,Mineral Community Hospital,MT,eligibility-unresolved,Confirm active status and general 24/7 emergency department,Hospital emergency services page; state licensing roster
 P2,271331,Mineral Community Hospital,MT,status-unknown,Confirm active / closed status,State hospital licensing roster; CMS Hospital General Information (current)
@@ -151,7 +139,6 @@ P2,271312,Phillips County Hospital,MT,eligibility-unresolved,Confirm active stat
 P2,271312,Phillips County Hospital,MT,status-unknown,Confirm active / closed status,State hospital licensing roster; CMS Hospital General Information (current)
 P2,271313,Pioneer Medical Center,MT,eligibility-unresolved,Confirm active status and general 24/7 emergency department,Hospital emergency services page; state licensing roster
 P2,271313,Pioneer Medical Center,MT,status-unknown,Confirm active / closed status,State hospital licensing roster; CMS Hospital General Information (current)
-P2,270014,Providence St. Patrick Hospital,MT,eligibility-unresolved,Confirm active status and general 24/7 emergency department,Hospital emergency services page; state licensing roster
 P2,271308,Roosevelt Medical Center,MT,eligibility-unresolved,Confirm active status and general 24/7 emergency department,Hospital emergency services page; state licensing roster
 P2,271308,Roosevelt Medical Center,MT,status-unknown,Confirm active / closed status,State hospital licensing roster; CMS Hospital General Information (current)
 P2,271327,Rosebud Health Care Center,MT,eligibility-unresolved,Confirm active status and general 24/7 emergency department,Hospital emergency services page; state licensing roster
@@ -189,7 +176,6 @@ P2,501325,Forks Community Hospital,WA,evidence-undated,Re-check capability evide
 P2,500138,Fred Hutchinson Cancer Center,WA,eligibility-unresolved,Confirm active status and general 24/7 emergency department,Hospital emergency services page; state licensing roster
 P2,501301,Garfield County Public Hospital District #1,WA,evidence-undated,Re-check capability evidence carried from the previous edition without a claim-level check date,"Issuer registries (Joint Commission Quality Check, DNV) and hospital stroke pages"
 P2,500031,Grays Harbor Community Hospital,WA,evidence-undated,Re-check capability evidence carried from the previous edition without a claim-level check date,"Issuer registries (Joint Commission Quality Check, DNV) and hospital stroke pages"
-P2,500064,Harborview Medical Center,WA,eligibility-unresolved,Confirm active status and general 24/7 emergency department,Hospital emergency services page; state licensing roster
 P2,500007,Island Hospital,WA,evidence-undated,Re-check capability evidence carried from the previous edition without a claim-level check date,"Issuer registries (Joint Commission Quality Check, DNV) and hospital stroke pages"
 P2,501323,Jefferson Healthcare,WA,evidence-undated,Re-check capability evidence carried from the previous edition without a claim-level check date,"Issuer registries (Joint Commission Quality Check, DNV) and hospital stroke pages"
 P2,500058,Kadlec Regional Medical Center,WA,evidence-undated,Re-check capability evidence carried from the previous edition without a claim-level check date,"Issuer registries (Joint Commission Quality Check, DNV) and hospital stroke pages"
@@ -206,14 +192,12 @@ P2,WA-MADIGAN-AMC,Madigan Army Medical Center,WA,nearer-to-another-town,Coordina
 P2,503301,Mary Bridge Children's Hospital,WA,capability-unassessed,"Assess stroke capability (national, state, EVT)","Joint Commission Quality Check, DNV certificate checker, state registry, hospital stroke page"
 P2,501336,Mason General Hospital & Family of Clinics,WA,evidence-undated,Re-check capability evidence carried from the previous edition without a claim-level check date,"Issuer registries (Joint Commission Quality Check, DNV) and hospital stroke pages"
 P2,501328,Mid Valley Hospital & Clinic,WA,evidence-undated,Re-check capability evidence carried from the previous edition without a claim-level check date,"Issuer registries (Joint Commission Quality Check, DNV) and hospital stroke pages"
-P2,500129,MultiCare Allenmore Hospital,WA,eligibility-unresolved,Confirm active status and general 24/7 emergency department,Hospital emergency services page; state licensing roster
 P2,500129,MultiCare Allenmore Hospital,WA,evidence-undated,Re-check capability evidence carried from the previous edition without a claim-level check date,"Issuer registries (Joint Commission Quality Check, DNV) and hospital stroke pages"
 P2,500015,MultiCare Auburn Medical Center,WA,evidence-undated,Re-check capability evidence carried from the previous edition without a claim-level check date,"Issuer registries (Joint Commission Quality Check, DNV) and hospital stroke pages"
 P2,500154,MultiCare Covington Medical Center,WA,eligibility-unresolved,Confirm active status and general 24/7 emergency department,Hospital emergency services page; state licensing roster
 P2,500154,MultiCare Covington Medical Center,WA,evidence-undated,Re-check capability evidence carried from the previous edition without a claim-level check date,"Issuer registries (Joint Commission Quality Check, DNV) and hospital stroke pages"
 P2,500044,MultiCare Deaconess Hospital,WA,evidence-undated,Re-check capability evidence carried from the previous edition without a claim-level check date,"Issuer registries (Joint Commission Quality Check, DNV) and hospital stroke pages"
 P2,500079,MultiCare Good Samaritan Hospital,WA,evidence-undated,Re-check capability evidence carried from the previous edition without a claim-level check date,"Issuer registries (Joint Commission Quality Check, DNV) and hospital stroke pages"
-P2,500129-TACOMA-GENERAL,MultiCare Tacoma General Hospital,WA,eligibility-unresolved,Confirm active status and general 24/7 emergency department,Hospital emergency services page; state licensing roster
 P2,500119,MultiCare Valley Hospital,WA,eligibility-unresolved,Confirm active status and general 24/7 emergency department,Hospital emergency services page; state licensing roster
 P2,500119,MultiCare Valley Hospital,WA,evidence-undated,Re-check capability evidence carried from the previous edition without a claim-level check date,"Issuer registries (Joint Commission Quality Check, DNV) and hospital stroke pages"
 P2,500036,MultiCare Yakima Valley Memorial,WA,evidence-undated,Re-check capability evidence carried from the previous edition without a claim-level check date,"Issuer registries (Joint Commission Quality Check, DNV) and hospital stroke pages"
@@ -227,7 +211,6 @@ P2,500072,Olympic Medical Center,WA,evidence-undated,Re-check capability evidenc
 P2,501318,Othello Community Hospital,WA,evidence-undated,Re-check capability evidence carried from the previous edition without a claim-level check date,"Issuer registries (Joint Commission Quality Check, DNV) and hospital stroke pages"
 P2,500051,Overlake Hospital Medical Center,WA,evidence-undated,Re-check capability evidence carried from the previous edition without a claim-level check date,"Issuer registries (Joint Commission Quality Check, DNV) and hospital stroke pages"
 P2,501340,PeaceHealth Peace Island Medical Center,WA,evidence-undated,Re-check capability evidence carried from the previous edition without a claim-level check date,"Issuer registries (Joint Commission Quality Check, DNV) and hospital stroke pages"
-P2,500050,PeaceHealth Southwest Medical Center,WA,eligibility-unresolved,Confirm active status and general 24/7 emergency department,Hospital emergency services page; state licensing roster
 P2,500050,PeaceHealth Southwest Medical Center,WA,evidence-undated,Re-check capability evidence carried from the previous edition without a claim-level check date,"Issuer registries (Joint Commission Quality Check, DNV) and hospital stroke pages"
 P2,500041,PeaceHealth St. John Medical Center,WA,eligibility-unresolved,Confirm active status and general 24/7 emergency department,Hospital emergency services page; state licensing roster
 P2,500041,PeaceHealth St. John Medical Center,WA,evidence-undated,Re-check capability evidence carried from the previous edition without a claim-level check date,"Issuer registries (Joint Commission Quality Check, DNV) and hospital stroke pages"
@@ -238,7 +221,6 @@ P2,500019,Providence Centralia Hospital,WA,eligibility-unresolved,Confirm active
 P2,500019,Providence Centralia Hospital,WA,evidence-undated,Re-check capability evidence carried from the previous edition without a claim-level check date,"Issuer registries (Joint Commission Quality Check, DNV) and hospital stroke pages"
 P2,500077,Providence Holy Family Hospital,WA,evidence-undated,Re-check capability evidence carried from the previous edition without a claim-level check date,"Issuer registries (Joint Commission Quality Check, DNV) and hospital stroke pages"
 P2,501326,Providence Mount Carmel Hospital,WA,evidence-undated,Re-check capability evidence carried from the previous edition without a claim-level check date,"Issuer registries (Joint Commission Quality Check, DNV) and hospital stroke pages"
-P2,500054,Providence Sacred Heart Medical Center,WA,eligibility-unresolved,Confirm active status and general 24/7 emergency department,Hospital emergency services page; state licensing roster
 P2,501309,Providence St. Joseph Hospital,WA,evidence-undated,Re-check capability evidence carried from the previous edition without a claim-level check date,"Issuer registries (Joint Commission Quality Check, DNV) and hospital stroke pages"
 P2,500002,Providence St. Mary Medical Center,WA,evidence-undated,Re-check capability evidence carried from the previous edition without a claim-level check date,"Issuer registries (Joint Commission Quality Check, DNV) and hospital stroke pages"
 P2,500024,Providence St. Peter Hospital,WA,evidence-undated,Re-check capability evidence carried from the previous edition without a claim-level check date,"Issuer registries (Joint Commission Quality Check, DNV) and hospital stroke pages"
@@ -263,7 +245,6 @@ P2,501304,Summit Pacific Medical Center,WA,evidence-undated,Re-check capability 
 P2,500026,Swedish Edmonds Hospital,WA,evidence-undated,Re-check capability evidence carried from the previous edition without a claim-level check date,"Issuer registries (Joint Commission Quality Check, DNV) and hospital stroke pages"
 P2,500152,Swedish Issaquah,WA,evidence-undated,Re-check capability evidence carried from the previous edition without a claim-level check date,"Issuer registries (Joint Commission Quality Check, DNV) and hospital stroke pages"
 P2,500027-BALLARD,Swedish Medical Center – Ballard,WA,capability-partial,"Finish the capability assessment (some of national, state, EVT and 24/7 EVT not yet documented)",Hospital stroke and neurointerventional pages; issuer registries
-P2,500025,Swedish Medical Center – Cherry Hill,WA,eligibility-unresolved,Confirm active status and general 24/7 emergency department,Hospital emergency services page; state licensing roster
 P2,500027,Swedish Medical Center – First Hill,WA,evidence-undated,Re-check capability evidence carried from the previous edition without a claim-level check date,"Issuer registries (Joint Commission Quality Check, DNV) and hospital stroke pages"
 P2,501324,Three Rivers Hospital,WA,eligibility-unresolved,Confirm active status and general 24/7 emergency department,Hospital emergency services page; state licensing roster
 P2,501324,Three Rivers Hospital,WA,evidence-undated,Re-check capability evidence carried from the previous edition without a claim-level check date,"Issuer registries (Joint Commission Quality Check, DNV) and hospital stroke pages"
@@ -271,13 +252,10 @@ P2,501324,Three Rivers Hospital,WA,status-unknown,Confirm active / closed status
 P2,501332,Tri-State Memorial Hospital,WA,evidence-undated,Re-check capability evidence carried from the previous edition without a claim-level check date,"Issuer registries (Joint Commission Quality Check, DNV) and hospital stroke pages"
 P2,500053,Trios Health,WA,evidence-undated,Re-check capability evidence carried from the previous edition without a claim-level check date,"Issuer registries (Joint Commission Quality Check, DNV) and hospital stroke pages"
 P2,500008,UW Medical Center – Montlake,WA,capability-partial,"Finish the capability assessment (some of national, state, EVT and 24/7 EVT not yet documented)",Hospital stroke and neurointerventional pages; issuer registries
-P2,500008,UW Medical Center – Montlake,WA,eligibility-unresolved,Confirm active status and general 24/7 emergency department,Hospital emergency services page; state licensing roster
 P2,500008,UW Medical Center – Montlake,WA,evidence-undated,Re-check capability evidence carried from the previous edition without a claim-level check date,"Issuer registries (Joint Commission Quality Check, DNV) and hospital stroke pages"
 P2,500001,UW Medical Center – Northwest,WA,evidence-undated,Re-check capability evidence carried from the previous edition without a claim-level check date,"Issuer registries (Joint Commission Quality Check, DNV) and hospital stroke pages"
 P2,500088,Valley Medical Center,WA,evidence-undated,Re-check capability evidence carried from the previous edition without a claim-level check date,"Issuer registries (Joint Commission Quality Check, DNV) and hospital stroke pages"
 P2,500011,Virginia Mason Franciscan Health St. Anne Hospital,WA,evidence-undated,Re-check capability evidence carried from the previous edition without a claim-level check date,"Issuer registries (Joint Commission Quality Check, DNV) and hospital stroke pages"
-P2,500108,Virginia Mason Franciscan Health St. Joseph Medical Center,WA,eligibility-unresolved,Confirm active status and general 24/7 emergency department,Hospital emergency services page; state licensing roster
-P2,500005,Virginia Mason Medical Center,WA,eligibility-unresolved,Confirm active status and general 24/7 emergency department,Hospital emergency services page; state licensing roster
 P2,501339,WhidbeyHealth Medical Center,WA,evidence-undated,Re-check capability evidence carried from the previous edition without a claim-level check date,"Issuer registries (Joint Commission Quality Check, DNV) and hospital stroke pages"
 P2,501327,Whitman Hospital and Medical Center,WA,evidence-undated,Re-check capability evidence carried from the previous edition without a claim-level check date,"Issuer registries (Joint Commission Quality Check, DNV) and hospital stroke pages"
 P2,501303,Willapa Harbor Hospital,WA,eligibility-unresolved,Confirm active status and general 24/7 emergency department,Hospital emergency services page; state licensing roster
@@ -286,11 +264,9 @@ P2,501303,Willapa Harbor Hospital,WA,status-unknown,Confirm active / closed stat
 P2,530035,Aspen Mountain Medical Center,WY,eligibility-unresolved,Confirm active status and general 24/7 emergency department,Hospital emergency services page; state licensing roster
 P2,530035,Aspen Mountain Medical Center,WY,status-unknown,Confirm active / closed status,State hospital licensing roster; CMS Hospital General Information (current)
 P2,530012,Banner Wyoming Medical Center,WY,capability-partial,"Finish the capability assessment (some of national, state, EVT and 24/7 EVT not yet documented)",Hospital stroke and neurointerventional pages; issuer registries
-P2,530012,Banner Wyoming Medical Center,WY,eligibility-unresolved,Confirm active status and general 24/7 emergency department,Hospital emergency services page; state licensing roster
 P2,530002,Campbell County Health,WY,eligibility-unresolved,Confirm active status and general 24/7 emergency department,Hospital emergency services page; state licensing roster
 P2,530002,Campbell County Health,WY,open-item,"Does Campbell County Health (Gillette) state thrombectomy (endovascular) capability on its own stroke pages? The October 2026 searches found no thrombectomy statement, but the hospital's stroke pages were not read directly.","The hospital's own stroke or neurology service pages, read directly (Wyoming research next check (f))"
 P2,530014,Cheyenne Regional Medical Center,WY,capability-partial,"Finish the capability assessment (some of national, state, EVT and 24/7 EVT not yet documented)",Hospital stroke and neurointerventional pages; issuer registries
-P2,530014,Cheyenne Regional Medical Center,WY,eligibility-unresolved,Confirm active status and general 24/7 emergency department,Hospital emergency services page; state licensing roster
 P2,530014,Cheyenne Regional Medical Center,WY,evidence-undated,Re-check capability evidence carried from the previous edition without a claim-level check date,"Issuer registries (Joint Commission Quality Check, DNV) and hospital stroke pages"
 P2,WY-CHEYENNE-VAMC,Cheyenne VA Medical Center,WY,capability-partial,"Finish the capability assessment (some of national, state, EVT and 24/7 EVT not yet documented)",Hospital stroke and neurointerventional pages; issuer registries
 P2,WY-CHEYENNE-VAMC,Cheyenne VA Medical Center,WY,federal-ed-access,Confirm civilian emergency and EMS access at this federal emergency department,Facility policy pages; regional EMS destination protocols

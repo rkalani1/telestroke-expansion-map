@@ -63,7 +63,9 @@ jobs:
   e2e:
     # Headless browser smoke tests: lookup, detail, receiving center, modes,
     # share links, exports, accessibility (axe), keyboard and layout at 320–1920 px.
-    runs-on: ubuntu-latest
+    # Pinned: ubuntu-latest moved to 26.04, which Playwright 1.56 cannot install
+    # Chromium on ("Playwright does not support chromium on ubuntu26.04-x64").
+    runs-on: ubuntu-24.04
     needs: verify
     steps:
       - uses: actions/checkout@v4

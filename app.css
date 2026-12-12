@@ -237,7 +237,8 @@ a { color: var(--accent); }
 .brand-sub { color: var(--text-3); font-size: var(--fs-xs); margin-top: 2px; }
 
 .view-tabs { padding: 0 var(--sp-3); border-bottom: 1px solid var(--border); }
-.view-tabs [role="tablist"] { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2px; }
+/* Columns size to their labels, so a label breaks only when the row cannot hold it (never "Compar|e" at 1366 px). */
+.view-tabs [role="tablist"] { display: grid; grid-template-columns: repeat(4, minmax(0, auto)); justify-content: space-between; gap: 2px; }
 .view-tabs [role="tab"] {
   display: flex; align-items: center; justify-content: center; gap: 6px;
   min-height: var(--target); padding: 0 var(--sp-1);
@@ -718,7 +719,7 @@ table.scenario { font-size: var(--fs-xs); }
   .sidebar { position: fixed; left: 0; right: 0; top: 0; bottom: var(--tabs-h); background: transparent; border: 0; pointer-events: none; }
   .sidebar > * { pointer-events: auto; }
   .view-tabs { position: fixed; left: 0; right: 0; bottom: 0; height: var(--tabs-h); z-index: 60; background: var(--surface); border-top: 1px solid var(--border); border-bottom: 0; padding: 0 var(--sp-1) env(safe-area-inset-bottom); }
-  .view-tabs [role="tablist"] { height: 100%; }
+  .view-tabs [role="tablist"] { height: 100%; grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .view-tabs [role="tab"] { flex-direction: column; gap: 2px; font-size: 11px; border-bottom: 0; border-top: 2px solid transparent; margin: 0; }
   .view-tabs [role="tab"][aria-selected="true"] { border-top-color: var(--accent); }
   .view-tabs [role="tab"] > span { max-width: 100%; }

@@ -1,6 +1,6 @@
 # Evidence audit — October 2026
 
-<!-- counts:start -->262 facility records (WA 97, AK 24, ID 47, MT 63, WY 31): 142 in the adult emergency-stroke analysis set, 9 excluded with a documented reason, 111 with eligibility unresolved; 1 not yet located. Stroke capability: 235 assessed, 10 partly assessed, 7 not assessed, 10 with conflicting evidence; 19 with documented 24/7 thrombectomy. 8 receiving centers outside the five states are included as destinations only. Data 2026.10.17.1, evidence review 2026-10-17.<!-- counts:end -->
+<!-- counts:start -->262 facility records (WA 97, AK 24, ID 47, MT 63, WY 31): 166 in the adult emergency-stroke analysis set, 9 excluded with a documented reason, 87 with eligibility unresolved; 1 not yet located. Stroke capability: 235 assessed, 10 partly assessed, 7 not assessed, 10 with conflicting evidence; 19 with documented 24/7 thrombectomy. 8 receiving centers outside the five states are included as destinations only. Data 2026.12.12.1, evidence review 2026-12-12.<!-- counts:end -->
 
 ## Claim inventory
 
@@ -12,7 +12,7 @@ Every in-region record's thirteen audited claims, by what this review did with t
 | `status` | 8 | 0 | 207 | 0 | 0 | 0 | 47 | 0 | 0 | 0 |
 | `address` | 136 | 0 | 110 | 13 | 2 | 1 | 0 | 0 | 0 | 0 |
 | `location` | 2 | 100 | 25 | 7 | 121 | 6 | 0 | 0 | 0 | 1 |
-| `ed` | 7 | 0 | 192 | 0 | 0 | 0 | 4 | 0 | 59 | 0 |
+| `ed` | 7 | 0 | 216 | 0 | 0 | 0 | 4 | 0 | 35 | 0 |
 | `population` | 9 | 0 | 252 | 0 | 0 | 0 | 0 | 0 | 1 | 0 |
 | `serviceType` | 9 | 0 | 253 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | `cah` | 8 | 0 | 251 | 0 | 0 | 2 | 1 | 0 | 0 | 0 |
@@ -22,7 +22,7 @@ Every in-region record's thirteen audited claims, by what this review did with t
 | `stateDesignation` | 163 | 0 | 49 | 35 | 5 | 4 | 2 | 0 | 4 | 0 |
 | `evt` | 22 | 0 | 114 | 2 | 112 | 0 | 0 | 0 | 12 | 0 |
 | `evt247` | 17 | 0 | 114 | 1 | 116 | 1 | 1 | 0 | 12 | 0 |
-| **All claims** | **458** | **100** | **2016** | **59** | **427** | **20** | **58** | **0** | **267** | **1** |
+| **All claims** | **458** | **100** | **2040** | **59** | **427** | **20** | **58** | **0** | **243** | **1** |
 <!-- audit-table:end -->
 
 *confirmed* — observed in a source during this review and unchanged (method and date on the claim). *corroborated* — coordinates only: two earlier sources (the previous edition's geocode and the CMS point) agree, but neither records its match type, so the point is not verified to the campus. *established* — the previous edition had nothing (unknown, or a town with no street) and this review documented a value. *corrected* — this review changed a value the previous edition stated to another documented value (`changedFrom` keeps the old one). *carried-forward* — taken from the previous edition with that edition's date, not re-observed. *conflicting* — credible sources disagree. *searched-unresolved* — searched in this review (method, date and what was found are on the claim), but what was found does not settle it, so the claim is unknown; this includes a claim whose earlier documented value this review could not confirm (the earlier value stays in `changedFrom` and is quoted in the note), which is never counted as corrected. *inaccessible* — the needed source could not be reached. *not-assessed* — no evidence either way, and no search recorded. *missing* — no claim recorded; for `location`, a record deliberately left unlocated (its note says why).
